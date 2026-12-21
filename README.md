@@ -7,7 +7,7 @@ Data, prompts, saved model responses, grades and analysis scripts for an evaluat
 - `empirical_rerun/results/`: the fitted-model outputs (`robyn_mmm_fit.json`), the knowledge base sent to the model (`robyn_knowledge_base.json` and the degraded versions used in the 48-query experiment), every saved model response and grade, the independent re-grades, the counterfactual coding records, and `FINAL_VERIFIED_NUMBERS.json`.
 - `empirical_rerun/human_review/`: the packet given to the human reviewer and the completed review of 40 responses.
 - `empirical_rerun/scripts/`: the scripts that built the knowledge base, ran the evaluation, graded and re-graded.
-- `analysis/`: scripts that recompute headline numbers from the saved files with no API calls (`reproduce_all.py`), a sensitivity check that excludes queries depending on two knowledge-base parameter descriptions (`kb_dependency_sensitivity.py`), and a grader sensitivity analysis that compares the original automated grader, the blind independent Claude re-grade and the reported grades (`grader_sensitivity.py`).
+- `analysis/`: scripts that recompute headline numbers from the saved files with no API calls (`reproduce_all.py`), a sensitivity check that excludes queries depending on two knowledge-base parameter descriptions (`kb_dependency_sensitivity.py`), a grader sensitivity analysis that compares the original automated grader, the blind independent Claude re-grade and the reported grades (`grader_sensitivity.py`), and effect sizes (risk differences, odds ratios, Cohen's h) for the main contrasts (`effect_sizes.py`).
 
 ## Reproduce the numbers without API calls
 Run from the repository root (needs Python 3 and the standard library only):

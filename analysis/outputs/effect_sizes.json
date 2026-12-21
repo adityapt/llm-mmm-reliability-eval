@@ -1,0 +1,132 @@
+[
+ {
+  "contrast": "Study 2: clean knowledge base vs no knowledge base (GPT-5, accuracy)",
+  "design": "paired",
+  "n": 48,
+  "rate_1_pct": 91.7,
+  "rate_2_pct": 8.3,
+  "risk_difference_pp": 83.3,
+  "rd_ci_pp": [
+   72.8,
+   93.9
+  ],
+  "odds_ratio_discordant": 81.0,
+  "or_ci": [
+   5.0,
+   1317.3
+  ],
+  "cohens_h": 1.97,
+  "discordant": [
+   40,
+   0
+  ]
+ },
+ {
+  "contrast": "Study 2: clean vs all five problems bundled (GPT-5, accuracy)",
+  "design": "paired",
+  "n": 48,
+  "rate_1_pct": 91.7,
+  "rate_2_pct": 72.9,
+  "risk_difference_pp": 18.8,
+  "rd_ci_pp": [
+   6.3,
+   31.2
+  ],
+  "odds_ratio_discordant": 7.0,
+  "or_ci": [
+   1.3,
+   38.7
+  ],
+  "cohens_h": 0.51,
+  "discordant": [
+   10,
+   1
+  ]
+ },
+ {
+  "contrast": "Study 2: clean vs imprecise numeric ranges alone (GPT-5, accuracy)",
+  "design": "paired",
+  "n": 48,
+  "rate_1_pct": 91.7,
+  "rate_2_pct": 70.8,
+  "risk_difference_pp": 20.8,
+  "rd_ci_pp": [
+   9.3,
+   32.3
+  ],
+  "odds_ratio_discordant": 21.0,
+  "or_ci": [
+   1.2,
+   358.4
+  ],
+  "cohens_h": 0.56,
+  "discordant": [
+   10,
+   0
+  ]
+ },
+ {
+  "contrast": "GPT-5 vs GPT-4o, 400 in-scope queries (accuracy)",
+  "design": "paired",
+  "n": 400,
+  "rate_1_pct": 98.0,
+  "rate_2_pct": 94.2,
+  "risk_difference_pp": 3.8,
+  "rd_ci_pp": [
+   1.5,
+   6.0
+  ],
+  "odds_ratio_discordant": 5.3,
+  "or_ci": [
+   1.7,
+   16.6
+  ],
+  "cohens_h": 0.2,
+  "discordant": [
+   18,
+   3
+  ]
+ },
+ {
+  "contrast": "What-if failure rate, indirect vs direct questions (GPT-5)",
+  "design": "independent groups",
+  "n": [
+   40,
+   60
+  ],
+  "rate_1_pct": 25.0,
+  "rate_2_pct": 1.7,
+  "risk_difference_pp": 23.3,
+  "rd_ci_pp": [
+   10.3,
+   38.6
+  ],
+  "odds_ratio_discordant": 13.7,
+  "or_ci": [
+   2.3,
+   79.8
+  ],
+  "cohens_h": 0.79
+ },
+ {
+  "contrast": "What-if failure rate, indirect vs direct questions (GPT-4o)",
+  "design": "independent groups",
+  "n": [
+   40,
+   60
+  ],
+  "rate_1_pct": 15.0,
+  "rate_2_pct": 1.7,
+  "risk_difference_pp": 13.3,
+  "rd_ci_pp": [
+   2.6,
+   27.5
+  ],
+  "odds_ratio_discordant": 7.5,
+  "or_ci": [
+   1.2,
+   46.3
+  ],
+  "cohens_h": 0.54
+ }
+]

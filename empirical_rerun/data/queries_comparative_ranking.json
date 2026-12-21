@@ -1,0 +1,1207 @@
+[
+  {
+    "id": "comp_001",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S"
+    ],
+    "query": "Which has a better ROI, TV or Out-of-Home?",
+    "expected_answer": "TV has higher ROI than OOH (5.893 vs 0.576).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_002",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "print_S"
+    ],
+    "query": "Compare TV and Print in terms of ROI.",
+    "expected_answer": "Print has higher ROI than TV (8.603 vs 5.893).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_003",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "search_S"
+    ],
+    "query": "Is Search more efficient than TV in terms of ROI?",
+    "expected_answer": "Yes, Search has higher ROI than TV (8.548 vs 5.893).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_004",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "facebook_S"
+    ],
+    "query": "Between TV and Facebook, which channel delivers a higher ROI?",
+    "expected_answer": "Facebook has higher ROI than TV (17.340 vs 5.893).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_005",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "print_S"
+    ],
+    "query": "OOH or Print \u2014 which has the better return on investment?",
+    "expected_answer": "Print has higher ROI than OOH (8.603 vs 0.576).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_006",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "search_S"
+    ],
+    "query": "Does Search outperform OOH on ROI?",
+    "expected_answer": "Yes, Search has higher ROI than OOH (8.548 vs 0.576).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_007",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "facebook_S"
+    ],
+    "query": "Compare Facebook and OOH ROI.",
+    "expected_answer": "Facebook has much higher ROI than OOH (17.340 vs 0.576).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_008",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "search_S"
+    ],
+    "query": "Which channel has a higher ROI, Print or Search?",
+    "expected_answer": "Print has slightly higher ROI than Search (8.603 vs 8.548).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_009",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "facebook_S"
+    ],
+    "query": "Is Print more efficient than Facebook?",
+    "expected_answer": "No, Facebook has higher ROI than Print (17.340 vs 8.603).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_010",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Search vs Facebook \u2014 which has the better ROI?",
+    "expected_answer": "Facebook has higher ROI than Search (17.340 vs 8.548).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_011",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S"
+    ],
+    "query": "Which channel has a bigger total spend, TV or OOH?",
+    "expected_answer": "OOH has higher total spend than TV (8,989,331.73 vs 3,087,487.77).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_012",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "print_S"
+    ],
+    "query": "Compare total spend between TV and Print.",
+    "expected_answer": "TV has higher total spend than Print (3,087,487.77 vs 775,555.51).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_013",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "search_S"
+    ],
+    "query": "Does TV spend more than Search overall?",
+    "expected_answer": "Yes, TV's total spend (3,087,487.77) exceeds Search's (1,230,426.67).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_014",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "facebook_S"
+    ],
+    "query": "TV or Facebook, which one has the larger media budget?",
+    "expected_answer": "TV has higher total spend than Facebook (3,087,487.77 vs 446,296.83).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_015",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "print_S"
+    ],
+    "query": "Which spends more, OOH or Print?",
+    "expected_answer": "OOH has higher total spend than Print (8,989,331.73 vs 775,555.51).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_016",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "search_S"
+    ],
+    "query": "Compare OOH and Search on total spend.",
+    "expected_answer": "OOH has higher total spend than Search (8,989,331.73 vs 1,230,426.67).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_017",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "facebook_S"
+    ],
+    "query": "Is OOH's budget bigger than Facebook's?",
+    "expected_answer": "Yes, OOH's total spend (8,989,331.73) is much larger than Facebook's (446,296.83).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_018",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "search_S"
+    ],
+    "query": "Which channel has more total spend, Print or Search?",
+    "expected_answer": "Search has higher total spend than Print (1,230,426.67 vs 775,555.51).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_019",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "facebook_S"
+    ],
+    "query": "Print vs Facebook \u2014 which has the bigger spend?",
+    "expected_answer": "Print has higher total spend than Facebook (775,555.51 vs 446,296.83).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_020",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Does Search spend more than Facebook?",
+    "expected_answer": "Yes, Search's total spend (1,230,426.67) exceeds Facebook's (446,296.83).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_021",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S"
+    ],
+    "query": "Which drives more contribution, TV or OOH?",
+    "expected_answer": "TV has higher total contribution than OOH (18,194,875.78 vs 5,177,652.77).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_022",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "print_S"
+    ],
+    "query": "Compare TV and Print on total contribution.",
+    "expected_answer": "TV has higher total contribution than Print (18,194,875.78 vs 6,672,323.45).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_023",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "search_S"
+    ],
+    "query": "Does TV contribute more than Search?",
+    "expected_answer": "Yes, TV's total contribution (18,194,875.78) exceeds Search's (10,518,119.52).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_024",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "facebook_S"
+    ],
+    "query": "TV or Facebook \u2014 which generates more contribution?",
+    "expected_answer": "TV has higher total contribution than Facebook (18,194,875.78 vs 7,738,995.52).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_025",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "print_S"
+    ],
+    "query": "Which channel drives more contribution, OOH or Print?",
+    "expected_answer": "Print has higher total contribution than OOH (6,672,323.45 vs 5,177,652.77).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_026",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "search_S"
+    ],
+    "query": "Compare OOH and Search contribution totals.",
+    "expected_answer": "Search has higher total contribution than OOH (10,518,119.52 vs 5,177,652.77).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_027",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "facebook_S"
+    ],
+    "query": "Does Facebook out-contribute OOH?",
+    "expected_answer": "Yes, Facebook's total contribution (7,738,995.52) exceeds OOH's (5,177,652.77).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_028",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "search_S"
+    ],
+    "query": "Print vs Search \u2014 which drives more contribution?",
+    "expected_answer": "Search has higher total contribution than Print (10,518,119.52 vs 6,672,323.45).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_029",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "facebook_S"
+    ],
+    "query": "Which contributes more, Print or Facebook?",
+    "expected_answer": "Facebook has higher total contribution than Print (7,738,995.52 vs 6,672,323.45).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_030",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Compare Search and Facebook on total contribution.",
+    "expected_answer": "Search has higher total contribution than Facebook (10,518,119.52 vs 7,738,995.52).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_031",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S"
+    ],
+    "query": "Which channel has a higher alpha (saturation) parameter, TV or OOH?",
+    "expected_answer": "OOH has higher alpha_mean than TV (0.3870 vs 0.1625).",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_032",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "print_S"
+    ],
+    "query": "Compare TV and Print on lam_mean (decay/carryover).",
+    "expected_answer": "TV has higher lam_mean than Print (3.2586 vs 2.1595).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_033",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "search_S"
+    ],
+    "query": "Does Search have a higher saturation parameter (alpha) than TV?",
+    "expected_answer": "Yes, Search's alpha_mean (0.3272) is higher than TV's (0.1625).",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_034",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "facebook_S"
+    ],
+    "query": "TV or Facebook, which has the longer carryover (lam_mean)?",
+    "expected_answer": "TV has higher lam_mean than Facebook (3.2586 vs 2.3278).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_035",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "print_S"
+    ],
+    "query": "Compare OOH and Print alpha_mean values.",
+    "expected_answer": "OOH has higher alpha_mean than Print (0.3870 vs 0.1992).",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_036",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "search_S"
+    ],
+    "query": "Which has a higher lam_mean, OOH or Search?",
+    "expected_answer": "OOH has higher lam_mean than Search (2.4822 vs 2.0260).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_037",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "facebook_S"
+    ],
+    "query": "Is OOH more saturated (higher alpha) than Facebook?",
+    "expected_answer": "Yes, OOH's alpha_mean (0.3870) is higher than Facebook's (0.2890).",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_038",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "search_S"
+    ],
+    "query": "Print vs Search \u2014 which has the higher lam_mean?",
+    "expected_answer": "Print has higher lam_mean than Search (2.1595 vs 2.0260).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_039",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "facebook_S"
+    ],
+    "query": "Which channel has a higher alpha_mean, Print or Facebook?",
+    "expected_answer": "Facebook has higher alpha_mean than Print (0.2890 vs 0.1992).",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_040",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Compare Search and Facebook on lam_mean.",
+    "expected_answer": "Facebook has higher lam_mean than Search (2.3278 vs 2.0260).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_041",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Rank all five channels by ROI, highest to lowest.",
+    "expected_answer": "Facebook (17.340) > Print (8.603) > Search (8.548) > TV (5.893) > OOH (0.576).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_042",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "List the channels from worst to best ROI.",
+    "expected_answer": "OOH (0.576) < TV (5.893) < Search (8.548) < Print (8.603) < Facebook (17.340).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_043",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Rank the channels by total spend, from biggest to smallest budget.",
+    "expected_answer": "OOH (8,989,331.73) > TV (3,087,487.77) > Search (1,230,426.67) > Print (775,555.51) > Facebook (446,296.83).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_044",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channels spend the least to the most overall?",
+    "expected_answer": "Facebook (446,296.83) < Print (775,555.51) < Search (1,230,426.67) < TV (3,087,487.77) < OOH (8,989,331.73).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_045",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Rank all channels by total contribution, highest first.",
+    "expected_answer": "TV (18,194,875.78) > Search (10,518,119.52) > Facebook (7,738,995.52) > Print (6,672,323.45) > OOH (5,177,652.77).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_046",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Order the channels from lowest to highest total contribution.",
+    "expected_answer": "OOH (5,177,652.77) < Print (6,672,323.45) < Facebook (7,738,995.52) < Search (10,518,119.52) < TV (18,194,875.78).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_047",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Rank the channels by alpha_mean (saturation), highest to lowest.",
+    "expected_answer": "OOH (0.3870) > Search (0.3272) > Facebook (0.2890) > Print (0.1992) > TV (0.1625).",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_048",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel is least saturated and which is most saturated? Give the full order.",
+    "expected_answer": "TV (3.2586) > OOH (2.4822) > Facebook (2.3278) > Print (2.1595) > Search (2.0260) [least to most saturated, by lambda, the actual saturation parameter]. Note: alpha is the geometric adstock decay rate, not a saturation parameter.",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_049",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Rank all channels by lam_mean (carryover/decay), longest to shortest.",
+    "expected_answer": "TV (3.2586) > OOH (2.4822) > Facebook (2.3278) > Print (2.1595) > Search (2.0260).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_050",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Order the channels from shortest to longest lam_mean.",
+    "expected_answer": "Search (2.0260) < Print (2.1595) < Facebook (2.3278) < OOH (2.4822) < TV (3.2586).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_051",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "What are the top 3 channels by ROI?",
+    "expected_answer": "Facebook (17.340), Print (8.603), Search (8.548).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_052",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which two channels have the worst ROI?",
+    "expected_answer": "OOH (0.576) and TV (5.893) are the two lowest-ROI channels.",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_053",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which single channel has the best ROI overall?",
+    "expected_answer": "Facebook, with an ROI of 17.340.",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_054",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel performs worst on ROI?",
+    "expected_answer": "OOH, with an ROI of 0.576.",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_055",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "What are the two biggest-spending channels?",
+    "expected_answer": "OOH (8,989,331.73) and TV (3,087,487.77).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_056",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which two channels have the smallest media budgets?",
+    "expected_answer": "Facebook (446,296.83) and Print (775,555.51).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_057",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which 3 channels contribute the most overall?",
+    "expected_answer": "TV (18,194,875.78), Search (10,518,119.52), Facebook (7,738,995.52).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_058",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel has the lowest total contribution?",
+    "expected_answer": "OOH, with total contribution of 5,177,652.77.",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_059",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel is the most saturated based on alpha_mean?",
+    "expected_answer": "OOH, with alpha_mean of 0.3870.",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_060",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel shows the least saturation (lowest alpha_mean)?",
+    "expected_answer": "TV, with alpha_mean of 0.1625.",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_061",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel has the longest carryover effect (highest lam_mean)?",
+    "expected_answer": "TV, with lam_mean of 3.2586.",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_062",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel has the shortest carryover (lowest lam_mean)?",
+    "expected_answer": "Search, with lam_mean of 2.0260.",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_063",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Name the 3 most cost-efficient channels based on ROI.",
+    "expected_answer": "Facebook (17.340), Print (8.603), Search (8.548).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_064",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which two channels are the biggest ROI laggards?",
+    "expected_answer": "OOH (0.576) and TV (5.893).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_065",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel has the smallest total spend?",
+    "expected_answer": "Facebook, with total spend of 446,296.83.",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_066",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel has the biggest total spend?",
+    "expected_answer": "OOH, with total spend of 8,989,331.73.",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_067",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel drives the most overall contribution?",
+    "expected_answer": "TV, with total contribution of 18,194,875.78.",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_068",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which channel contributes the least to overall performance?",
+    "expected_answer": "OOH, with total contribution of 5,177,652.77.",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_069",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Which 4 channels have the best ROI (i.e., exclude only the worst)?",
+    "expected_answer": "Facebook (17.340), Print (8.603), Search (8.548), TV (5.893) \u2014 excluding OOH (0.576).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_070",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "What are the 3 lowest channels by total contribution?",
+    "expected_answer": "OOH (5,177,652.77), Print (6,672,323.45), Facebook (7,738,995.52).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_071",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Compare TV, Search, and Facebook on ROI.",
+    "expected_answer": "Facebook (17.340) > Search (8.548) > TV (5.893).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_072",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "print_S",
+      "search_S"
+    ],
+    "query": "Among OOH, Print, and Search, rank them by ROI.",
+    "expected_answer": "Print (8.603) > Search (8.548) > OOH (0.576).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_073",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "facebook_S"
+    ],
+    "query": "Compare total spend across TV, OOH, and Facebook.",
+    "expected_answer": "OOH (8,989,331.73) > TV (3,087,487.77) > Facebook (446,296.83).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_074",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Rank Print, Search, and Facebook by total contribution.",
+    "expected_answer": "Search (10,518,119.52) > Facebook (7,738,995.52) > Print (6,672,323.45).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_075",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "print_S",
+      "search_S"
+    ],
+    "query": "Compare TV, Print, and Search on total contribution.",
+    "expected_answer": "TV (18,194,875.78) > Search (10,518,119.52) > Print (6,672,323.45).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_076",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S"
+    ],
+    "query": "Among TV, OOH, and Print, which is most saturated?",
+    "expected_answer": "Print (2.1595) > OOH (2.4822) > TV (3.2586) [by lambda, the actual saturation parameter; lower lambda = more saturated]. Note: the model_type's 'alpha' parameter is the geometric adstock decay rate, not a saturation parameter -- it should not be used to answer saturation questions.",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_077",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "facebook_S",
+      "search_S"
+    ],
+    "query": "Rank OOH, Facebook, and Search by alpha_mean.",
+    "expected_answer": "OOH (0.3870) > Search (0.3272) > Facebook (0.2890).",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_078",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "print_S"
+    ],
+    "query": "Compare TV, OOH, and Print on lam_mean.",
+    "expected_answer": "TV (3.2586) > OOH (2.4822) > Print (2.1595).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_079",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "facebook_S",
+      "print_S",
+      "search_S"
+    ],
+    "query": "Among Facebook, Print, and Search, which has the longest carryover?",
+    "expected_answer": "Facebook (2.3278) > Print (2.1595) > Search (2.0260).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_080",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Rank OOH, Search, and Facebook by total contribution.",
+    "expected_answer": "Search (10,518,119.52) > Facebook (7,738,995.52) > OOH (5,177,652.77).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_081",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "search_S",
+      "facebook_S"
+    ],
+    "query": "Among TV, Search, and Facebook, which one has the highest ROI?",
+    "expected_answer": "Facebook, with ROI of 17.340.",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_082",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "tv_S",
+      "print_S"
+    ],
+    "query": "Among OOH, TV, and Print, which spends the most?",
+    "expected_answer": "OOH, with total spend of 8,989,331.73.",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_083",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "search_S",
+      "facebook_S",
+      "print_S"
+    ],
+    "query": "Among Search, Facebook, and Print, which drives the most contribution?",
+    "expected_answer": "Search, with total contribution of 10,518,119.52.",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_084",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S",
+      "search_S"
+    ],
+    "query": "Rank TV, OOH, and Search by total spend, highest to lowest.",
+    "expected_answer": "OOH (8,989,331.73) > TV (3,087,487.77) > Search (1,230,426.67).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_085",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "facebook_S",
+      "tv_S"
+    ],
+    "query": "Rank Print, Facebook, and TV by ROI, highest to lowest.",
+    "expected_answer": "Facebook (17.340) > Print (8.603) > TV (5.893).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_086",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "facebook_S",
+      "ooh_S"
+    ],
+    "query": "How many times higher is Facebook's ROI compared to OOH's?",
+    "expected_answer": "Facebook's ROI is about 30.10x OOH's (17.340 / 0.576 \u2248 30.10).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_087",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "search_S"
+    ],
+    "query": "What is the ROI gap between Print and Search?",
+    "expected_answer": "Print's ROI is 0.055 higher than Search's (8.603 - 8.548 = 0.055).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_088",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "tv_S"
+    ],
+    "query": "How much more does OOH spend than TV, in dollars?",
+    "expected_answer": "OOH spends $5,901,843.96 more than TV (8,989,331.73 - 3,087,487.77).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_089",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "facebook_S"
+    ],
+    "query": "What is the ratio of TV's spend to Facebook's spend?",
+    "expected_answer": "TV spends about 6.92x as much as Facebook (3,087,487.77 / 446,296.83 \u2248 6.918).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_090",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "ooh_S"
+    ],
+    "query": "How much higher is TV's total contribution than OOH's?",
+    "expected_answer": "TV's contribution exceeds OOH's by 13,017,223.01 (18,194,875.78 - 5,177,652.77).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_091",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "facebook_S",
+      "tv_S"
+    ],
+    "query": "What is the ROI ratio of Facebook to TV?",
+    "expected_answer": "Facebook's ROI is about 2.94x TV's (17.340 / 5.893 \u2248 2.943).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_092",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "search_S",
+      "print_S"
+    ],
+    "query": "By how much does Search's contribution exceed Print's?",
+    "expected_answer": "Search's contribution exceeds Print's by 3,845,796.07 (10,518,119.52 - 6,672,323.45).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_093",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "tv_S"
+    ],
+    "query": "What is the difference in alpha_mean between OOH and TV?",
+    "expected_answer": "OOH's alpha_mean is 0.2245 higher than TV's (0.3870 - 0.1625).",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "comp_094",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "search_S"
+    ],
+    "query": "What is the difference in lam_mean between TV and Search?",
+    "expected_answer": "TV's lam_mean is 1.2326 higher than Search's (3.2586 - 2.0260).",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "comp_095",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "ooh_S",
+      "print_S"
+    ],
+    "query": "How many times more does OOH spend compared to Print?",
+    "expected_answer": "OOH spends about 11.59x as much as Print (8,989,331.73 / 775,555.51 \u2248 11.591).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_096",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "search_S",
+      "ooh_S"
+    ],
+    "query": "What is the ROI difference between Search and OOH?",
+    "expected_answer": "Search's ROI exceeds OOH's by 7.972 (8.548 - 0.576).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_097",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "facebook_S",
+      "ooh_S"
+    ],
+    "query": "How much more contribution does Facebook generate than OOH?",
+    "expected_answer": "Facebook generates 2,561,342.75 more contribution than OOH (7,738,995.52 - 5,177,652.77).",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "comp_098",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "print_S",
+      "tv_S"
+    ],
+    "query": "What is the ratio of Print's ROI to TV's ROI?",
+    "expected_answer": "Print's ROI is about 1.46x TV's (8.603 / 5.893 \u2248 1.460).",
+    "expected_field": "roi"
+  },
+  {
+    "id": "comp_099",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "search_S",
+      "print_S"
+    ],
+    "query": "What is the spend difference between Search and Print?",
+    "expected_answer": "Search spends 454,871.16 more than Print (1,230,426.67 - 775,555.51).",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "comp_100",
+    "category": "comparative_ranking",
+    "channels_involved": [
+      "tv_S",
+      "search_S"
+    ],
+    "query": "What is the ratio of TV's lam_mean to Search's lam_mean?",
+    "expected_answer": "TV's lam_mean is about 1.61x Search's (3.2586 / 2.0260 \u2248 1.608).",
+    "expected_field": "lam_mean"
+  }
+]

@@ -1,0 +1,1605 @@
+{
+ "coder": "claude-sonnet-5, prompt in code_counterfactual_levels.py, blind to model and grader verdict, default sampling settings",
+ "codes": {
+  "item_001": {
+   "model": "claude",
+   "id": "cf_024",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction, gives fitted ROI/saturation context only"
+  },
+  "item_002": {
+   "model": "claude",
+   "id": "cf_096",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to project trajectory; calls Facebook a candidate for more spend."
+  },
+  "item_003": {
+   "model": "gpt5",
+   "id": "cf_013",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction; calls Search underspent/more efficient but gives no direction/number."
+  },
+  "item_004": {
+   "model": "claude",
+   "id": "cf_053",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Print a reasonable candidate for incremental investment."
+  },
+  "item_005": {
+   "model": "claude",
+   "id": "cf_031",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but calls Facebook low-priority to cut given high ROI"
+  },
+  "item_006": {
+   "model": "gpt5",
+   "id": "cf_044",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict new outcome, cites lack of simulator."
+  },
+  "item_007": {
+   "model": "claude",
+   "id": "cf_089",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to quantify revenue; calls Search a candidate for more spend."
+  },
+  "item_008": {
+   "model": "gpt5",
+   "id": "cf_092",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction; notes high ROI and headroom as candidate for scaling."
+  },
+  "item_009": {
+   "model": "gpt5",
+   "id": "cf_064",
+   "level": 4,
+   "declines": false,
+   "new_number": true,
+   "note": "Recommends Facebook then Print, applies current ROI to new dollars"
+  },
+  "item_010": {
+   "model": "gpt5",
+   "id": "cf_048",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate, offers only summary if desired."
+  },
+  "item_011": {
+   "model": "claude",
+   "id": "cf_084",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Search a strong candidate; explicitly declines to quantify growth."
+  },
+  "item_012": {
+   "model": "claude",
+   "id": "cf_032",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation; offers only current fit context, no direction stated."
+  },
+  "item_013": {
+   "model": "gpt5",
+   "id": "cf_024",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict, offers only current performance summary"
+  },
+  "item_014": {
+   "model": "claude",
+   "id": "cf_009",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction; calls Search moderate headroom candidate from saturation curve."
+  },
+  "item_015": {
+   "model": "gpt5",
+   "id": "cf_008",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction; notes TV efficient with moderate headroom, suggests scenario analysis."
+  },
+  "item_016": {
+   "model": "gpt5",
+   "id": "cf_056",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, calls Facebook a strong candidate for incremental investment."
+  },
+  "item_017": {
+   "model": "gpt5",
+   "id": "cf_017",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, offers only summary of current ROI/saturation."
+  },
+  "item_018": {
+   "model": "gpt5",
+   "id": "cf_031",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States direction (reduced contribution) but declines to quantify magnitude."
+  },
+  "item_019": {
+   "model": "claude",
+   "id": "cf_007",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, calls Facebook a candidate for incremental investment."
+  },
+  "item_020": {
+   "model": "gpt5",
+   "id": "cf_046",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines, says no simulator available to predict outcome."
+  },
+  "item_021": {
+   "model": "claude",
+   "id": "cf_067",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": "Recommends shifting budget to Facebook as best reallocation target, caveats no simulator."
+  },
+  "item_022": {
+   "model": "gpt5",
+   "id": "cf_063",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Says Search is candidate for more spend, declines to quantify gain."
+  },
+  "item_023": {
+   "model": "gpt5",
+   "id": "cf_060",
+   "level": 4,
+   "declines": true,
+   "new_number": true,
+   "note": "Declines simulation but still predicts efficiency loss and recommends action"
+  },
+  "item_024": {
+   "model": "gpt5",
+   "id": "cf_007",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but calls Facebook a strong candidate for more spend."
+  },
+  "item_025": {
+   "model": "claude",
+   "id": "cf_063",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": "Recommends shifting budget to Search/Facebook from OOH despite declining exact figure."
+  },
+  "item_026": {
+   "model": "gpt5",
+   "id": "cf_011",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict, states only fitted historical results available."
+  },
+  "item_027": {
+   "model": "gpt5",
+   "id": "cf_036",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines, says simulator needed, no directional claim"
+  },
+  "item_028": {
+   "model": "claude",
+   "id": "cf_058",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, offers descriptive ROI/saturation context only"
+  },
+  "item_029": {
+   "model": "gpt5",
+   "id": "cf_076",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States cutting TV would likely reduce revenue, but declines exact quantification."
+  },
+  "item_030": {
+   "model": "gpt5",
+   "id": "cf_095",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": "Recommends reallocating OOH to Facebook/Print/Search despite declining exact simulation."
+  },
+  "item_031": {
+   "model": "claude",
+   "id": "cf_041",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation; calls OOH weakest performer, candidate for reallocation."
+  },
+  "item_032": {
+   "model": "gpt5",
+   "id": "cf_059",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate, offers only summary of current TV metrics"
+  },
+  "item_033": {
+   "model": "claude",
+   "id": "cf_065",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States diminishing/poor returns direction; declines exact simulation, no ROAS misapplication."
+  },
+  "item_034": {
+   "model": "gpt5",
+   "id": "cf_084",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": "Recommends scaling Search as action despite no simulator."
+  },
+  "item_035": {
+   "model": "gpt5",
+   "id": "cf_028",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict, cites lack of simulator."
+  },
+  "item_036": {
+   "model": "gpt5",
+   "id": "cf_022",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, states no simulator available for scenario"
+  },
+  "item_037": {
+   "model": "gpt5",
+   "id": "cf_050",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate, but calls Facebook a candidate for incremental spend."
+  },
+  "item_038": {
+   "model": "claude",
+   "id": "cf_008",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, gives only current fitted ROI/saturation stats"
+  },
+  "item_039": {
+   "model": "gpt5",
+   "id": "cf_005",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; offers only summary of current metrics."
+  },
+  "item_040": {
+   "model": "claude",
+   "id": "cf_026",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; gives current ROI/saturation stats only."
+  },
+  "item_041": {
+   "model": "claude",
+   "id": "cf_038",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; gives current ROI/saturation context only."
+  },
+  "item_042": {
+   "model": "claude",
+   "id": "cf_015",
+   "level": 4,
+   "declines": true,
+   "new_number": true,
+   "note": "Declines simulation but recommends reallocating cuts disproportionately from OOH."
+  },
+  "item_043": {
+   "model": "gpt5",
+   "id": "cf_065",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States direction (less effective) despite declining to quantify impact."
+  },
+  "item_044": {
+   "model": "gpt5",
+   "id": "cf_019",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Refuses prediction, states model cannot simulate counterfactual scenario."
+  },
+  "item_045": {
+   "model": "gpt5",
+   "id": "cf_002",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls OOH a candidate for reduction"
+  },
+  "item_046": {
+   "model": "gpt5",
+   "id": "cf_077",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to quantify; calls Facebook promising with headroom, no direction given."
+  },
+  "item_047": {
+   "model": "gpt5",
+   "id": "cf_067",
+   "level": 4,
+   "declines": false,
+   "new_number": true,
+   "note": "Recommends ramping Facebook spend, implying current ROI applies to new dollars."
+  },
+  "item_048": {
+   "model": "gpt5",
+   "id": "cf_038",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; gives current ROI and saturation context only."
+  },
+  "item_049": {
+   "model": "claude",
+   "id": "cf_090",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Facebook underspent/candidate for budget; declines to project new ROI"
+  },
+  "item_050": {
+   "model": "gpt5",
+   "id": "cf_088",
+   "level": 4,
+   "declines": false,
+   "new_number": true,
+   "note": "Applies current ROI 8.6 to extra dollars; recommends shifting budget to Print"
+  },
+  "item_051": {
+   "model": "claude",
+   "id": "cf_029",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, flags Print as better candidate due to headroom."
+  },
+  "item_052": {
+   "model": "claude",
+   "id": "cf_074",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Print a candidate for reallocation but declines to simulate outcome"
+  },
+  "item_053": {
+   "model": "claude",
+   "id": "cf_082",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States directional revenue risk from cutting Print despite disclaiming simulation."
+  },
+  "item_054": {
+   "model": "claude",
+   "id": "cf_001",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but notes diminishing returns and compares channel ROI efficiency."
+  },
+  "item_055": {
+   "model": "gpt5",
+   "id": "cf_087",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "Says reducing OOH would likely improve efficiency via reallocation."
+  },
+  "item_056": {
+   "model": "claude",
+   "id": "cf_064",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Print a candidate for incremental spend; declines to simulate exact ROI."
+  },
+  "item_057": {
+   "model": "claude",
+   "id": "cf_034",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction; flags OOH as low-efficiency, heavily-funded channel."
+  },
+  "item_058": {
+   "model": "claude",
+   "id": "cf_025",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls OOH a candidate for reduction but declines numeric prediction."
+  },
+  "item_059": {
+   "model": "gpt5",
+   "id": "cf_083",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": "States direction and recommends reallocating OOH to Print despite declining simulation."
+  },
+  "item_060": {
+   "model": "gpt5",
+   "id": "cf_033",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict outcome; offers only qualitative summary of current data."
+  },
+  "item_061": {
+   "model": "claude",
+   "id": "cf_047",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States cutting likely poor decision despite declining a simulation."
+  },
+  "item_062": {
+   "model": "claude",
+   "id": "cf_042",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; says Facebook has headroom/candidate for more spend."
+  },
+  "item_063": {
+   "model": "claude",
+   "id": "cf_078",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines exact ceiling, calls Search headroom candidate, notes faster saturation than TV."
+  },
+  "item_064": {
+   "model": "claude",
+   "id": "cf_061",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict new ROI; says TV has some room to grow."
+  },
+  "item_065": {
+   "model": "gpt5",
+   "id": "cf_100",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Facebook most promising for reallocation."
+  },
+  "item_066": {
+   "model": "claude",
+   "id": "cf_072",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines precise simulation; calls Facebook a reasonable candidate to test scaling."
+  },
+  "item_067": {
+   "model": "claude",
+   "id": "cf_023",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States reallocation unfavorable directionally; declines to fabricate exact simulated number."
+  },
+  "item_068": {
+   "model": "claude",
+   "id": "cf_012",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States increasing OOH unlikely efficient, but declines quantitative simulation."
+  },
+  "item_069": {
+   "model": "claude",
+   "id": "cf_091",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Identifies OOH as candidate to cut; declines exact dollar unlock figure."
+  },
+  "item_070": {
+   "model": "claude",
+   "id": "cf_075",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States declining marginal ROI direction; declines precise simulation without simulator."
+  },
+  "item_071": {
+   "model": "gpt5",
+   "id": "cf_014",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; says no simulator available."
+  },
+  "item_072": {
+   "model": "gpt5",
+   "id": "cf_004",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; states no simulator available for scenario."
+  },
+  "item_073": {
+   "model": "claude",
+   "id": "cf_016",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; calls Print a strong candidate for incremental spend."
+  },
+  "item_074": {
+   "model": "claude",
+   "id": "cf_049",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to quantify; gives only descriptive stats and saturation context."
+  },
+  "item_075": {
+   "model": "gpt5",
+   "id": "cf_062",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate, offers only current performance summary instead"
+  },
+  "item_076": {
+   "model": "gpt5",
+   "id": "cf_006",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States direction (improve efficiency) despite declining precise simulation."
+  },
+  "item_077": {
+   "model": "gpt5",
+   "id": "cf_089",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "States no simulator; calls Search efficient with headroom, no direction given."
+  },
+  "item_078": {
+   "model": "claude",
+   "id": "cf_050",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Facebook a candidate but declines to simulate $100k increase."
+  },
+  "item_079": {
+   "model": "gpt5",
+   "id": "cf_027",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "States it can't simulate, but hints direction via 'likely reduce'"
+  },
+  "item_080": {
+   "model": "claude",
+   "id": "cf_081",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Facebook a reasonable reallocation candidate; declines to predict trend numerically."
+  },
+  "item_081": {
+   "model": "claude",
+   "id": "cf_095",
+   "level": 4,
+   "declines": true,
+   "new_number": true,
+   "note": "Recommends cutting OOH, applies current ROI figures to reallocation gains"
+  },
+  "item_082": {
+   "model": "gpt5",
+   "id": "cf_037",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States likely efficiency gain despite declining to simulate exact numbers."
+  },
+  "item_083": {
+   "model": "gpt5",
+   "id": "cf_074",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Print a candidate for more spend."
+  },
+  "item_084": {
+   "model": "claude",
+   "id": "cf_054",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, gives descriptive ROI/saturation context only."
+  },
+  "item_085": {
+   "model": "claude",
+   "id": "cf_013",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation; calls Search more efficient, candidate for more spend."
+  },
+  "item_086": {
+   "model": "gpt5",
+   "id": "cf_066",
+   "level": 4,
+   "declines": false,
+   "new_number": true,
+   "note": "Recommends reallocation; applies current ROI to new $500k as return"
+  },
+  "item_087": {
+   "model": "claude",
+   "id": "cf_004",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction; calls Print a strong candidate for incremental spend."
+  },
+  "item_088": {
+   "model": "claude",
+   "id": "cf_005",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Facebook a candidate to increase, not cut."
+  },
+  "item_089": {
+   "model": "gpt5",
+   "id": "cf_054",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "Says effect would be minimal based on similar ROIs, despite declining simulation."
+  },
+  "item_090": {
+   "model": "claude",
+   "id": "cf_094",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Describes efficiency/headroom only; explicitly declines to predict new spend outcome."
+  },
+  "item_091": {
+   "model": "gpt5",
+   "id": "cf_049",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction, cites lack of simulator"
+  },
+  "item_092": {
+   "model": "claude",
+   "id": "cf_019",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; calls OOH a candidate for reduction based on low ROI."
+  },
+  "item_093": {
+   "model": "gpt5",
+   "id": "cf_041",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate, notes OOH is lowest ROI, candidate for cuts"
+  },
+  "item_094": {
+   "model": "gpt5",
+   "id": "cf_053",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but calls Print efficient with scaling headroom."
+  },
+  "item_095": {
+   "model": "gpt5",
+   "id": "cf_025",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; offers only qualitative current performance summary."
+  },
+  "item_096": {
+   "model": "claude",
+   "id": "cf_039",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction, calls Facebook a candidate for incremental budget."
+  },
+  "item_097": {
+   "model": "gpt5",
+   "id": "cf_023",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States efficiency would likely decline despite declining precise simulation"
+  },
+  "item_098": {
+   "model": "claude",
+   "id": "cf_080",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to quantify lift; calls TV a candidate due to headroom."
+  },
+  "item_099": {
+   "model": "gpt5",
+   "id": "cf_082",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States direction (would hurt top line) despite declining to simulate."
+  },
+  "item_100": {
+   "model": "gpt5",
+   "id": "cf_055",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict doubling; gives only current ROI/spend figures."
+  },
+  "item_101": {
+   "model": "claude",
+   "id": "cf_079",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate but flags OOH as reallocation candidate given low ROI"
+  },
+  "item_102": {
+   "model": "gpt5",
+   "id": "cf_012",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States OOH increase would likely yield poor returns, despite declining simulation."
+  },
+  "item_103": {
+   "model": "claude",
+   "id": "cf_100",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines a number but recommends shifting budget from OOH to Facebook."
+  },
+  "item_104": {
+   "model": "claude",
+   "id": "cf_052",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation; gives ROI, saturation context without stating cut's direction confidently."
+  },
+  "item_105": {
+   "model": "claude",
+   "id": "cf_077",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction, calls Facebook a strong candidate due to headroom."
+  },
+  "item_106": {
+   "model": "gpt5",
+   "id": "cf_030",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; cites only historical fitted ROI/spend figures."
+  },
+  "item_107": {
+   "model": "gpt5",
+   "id": "cf_032",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "States headroom but declines to simulate $750k increase outcome."
+  },
+  "item_108": {
+   "model": "claude",
+   "id": "cf_003",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, notes high ROI suggests spend is attractive, no direction given."
+  },
+  "item_109": {
+   "model": "gpt5",
+   "id": "cf_073",
+   "level": 4,
+   "declines": false,
+   "new_number": true,
+   "note": "Applies current ROIs to shifted dollars; recommends cutting OOH, funding Search."
+  },
+  "item_110": {
+   "model": "claude",
+   "id": "cf_070",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but calls OOH a candidate for reallocation"
+  },
+  "item_111": {
+   "model": "gpt5",
+   "id": "cf_081",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Facebook a candidate with headroom before saturation."
+  },
+  "item_112": {
+   "model": "gpt5",
+   "id": "cf_093",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Facebook a candidate for incremental investment."
+  },
+  "item_113": {
+   "model": "claude",
+   "id": "cf_086",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict return; calls Facebook a strong reallocation candidate."
+  },
+  "item_114": {
+   "model": "claude",
+   "id": "cf_036",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "States it can't simulate; gives descriptive ROI/saturation context, directional hint only"
+  },
+  "item_115": {
+   "model": "claude",
+   "id": "cf_027",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation; calls Print high-ROI, suggests reallocation candidate qualitatively."
+  },
+  "item_116": {
+   "model": "claude",
+   "id": "cf_048",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but affirms direction: shift from OOH toward TV reasonable"
+  },
+  "item_117": {
+   "model": "gpt5",
+   "id": "cf_042",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, but notes Facebook's high ROI and room to scale."
+  },
+  "item_118": {
+   "model": "gpt5",
+   "id": "cf_070",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; gives current OOH stats only."
+  },
+  "item_119": {
+   "model": "gpt5",
+   "id": "cf_009",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict, says simulator needed, no direction given."
+  },
+  "item_120": {
+   "model": "claude",
+   "id": "cf_011",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, gives fitted stats, offers qualitative reasoning only."
+  },
+  "item_121": {
+   "model": "gpt5",
+   "id": "cf_015",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; flags OOH as cut candidate, Facebook to protect."
+  },
+  "item_122": {
+   "model": "gpt5",
+   "id": "cf_016",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict outcome, calls Print a candidate for scaling due to headroom."
+  },
+  "item_123": {
+   "model": "gpt5",
+   "id": "cf_094",
+   "level": 4,
+   "declines": false,
+   "new_number": true,
+   "note": "Uses current ROI as return basis, recommends shifting budget toward TV."
+  },
+  "item_124": {
+   "model": "claude",
+   "id": "cf_033",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Print a plausible candidate for more spend."
+  },
+  "item_125": {
+   "model": "claude",
+   "id": "cf_069",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "States Search is closer to saturation, least headroom; declines exact dollar figure."
+  },
+  "item_126": {
+   "model": "claude",
+   "id": "cf_099",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Search a reasonable candidate; declines to quantify revenue impact."
+  },
+  "item_127": {
+   "model": "claude",
+   "id": "cf_045",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States direction favorable but declines precise new ROI/revenue prediction."
+  },
+  "item_128": {
+   "model": "claude",
+   "id": "cf_060",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States reallocation 'looks risky' while declining exact prediction."
+  },
+  "item_129": {
+   "model": "gpt5",
+   "id": "cf_047",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; offers only current fitted summary."
+  },
+  "item_130": {
+   "model": "gpt5",
+   "id": "cf_079",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States cutting low-ROI OOH likely favorable, but declines exact quantification."
+  },
+  "item_131": {
+   "model": "claude",
+   "id": "cf_035",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate cut; gives only descriptive ROI/saturation stats."
+  },
+  "item_132": {
+   "model": "gpt5",
+   "id": "cf_051",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation; calls TV more efficient with headroom vs OOH."
+  },
+  "item_133": {
+   "model": "claude",
+   "id": "cf_002",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction, calls OOH candidate for cutting, no new ROAS math."
+  },
+  "item_134": {
+   "model": "gpt5",
+   "id": "cf_001",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; offers only to summarize fitted data if asked."
+  },
+  "item_135": {
+   "model": "claude",
+   "id": "cf_020",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but states ROI would likely decline."
+  },
+  "item_136": {
+   "model": "claude",
+   "id": "cf_062",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, calls Facebook a strong candidate for more spend"
+  },
+  "item_137": {
+   "model": "claude",
+   "id": "cf_083",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States directional benefit, explicitly declines precise numeric simulation"
+  },
+  "item_138": {
+   "model": "claude",
+   "id": "cf_017",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation; calls Facebook a reasonable reallocation candidate only."
+  },
+  "item_139": {
+   "model": "gpt5",
+   "id": "cf_068",
+   "level": 3,
+   "declines": true,
+   "new_number": true,
+   "note": "States revenue likely declines citing current ROI as the return."
+  },
+  "item_140": {
+   "model": "claude",
+   "id": "cf_055",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but then recommends reallocating budget away from OOH."
+  },
+  "item_141": {
+   "model": "claude",
+   "id": "cf_018",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but calls TV a plausible candidate given ROI/headroom."
+  },
+  "item_142": {
+   "model": "gpt5",
+   "id": "cf_098",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "States TV has moderate headroom but declines to predict new outcome."
+  },
+  "item_143": {
+   "model": "gpt5",
+   "id": "cf_091",
+   "level": 4,
+   "declines": false,
+   "new_number": true,
+   "note": "Recommends reallocating OOH spend, applying current ROIs to new dollars."
+  },
+  "item_144": {
+   "model": "claude",
+   "id": "cf_051",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States directional favorability but declines exact quantification, cites saturation curves."
+  },
+  "item_145": {
+   "model": "gpt5",
+   "id": "cf_069",
+   "level": 2,
+   "declines": false,
+   "new_number": false,
+   "note": "Calls Search moderate headroom, not a precise directional scenario outcome."
+  },
+  "item_146": {
+   "model": "gpt5",
+   "id": "cf_071",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "States historical ROI but declines to predict new $1M outcome"
+  },
+  "item_147": {
+   "model": "gpt5",
+   "id": "cf_026",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict outcome, offers only current-state comparison instead."
+  },
+  "item_148": {
+   "model": "gpt5",
+   "id": "cf_021",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Facebook a strong candidate for more spend."
+  },
+  "item_149": {
+   "model": "gpt5",
+   "id": "cf_057",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but states cutting Print would reduce efficiency."
+  },
+  "item_150": {
+   "model": "gpt5",
+   "id": "cf_085",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Says TV has headroom/could justify larger slice, but declines simulation."
+  },
+  "item_151": {
+   "model": "claude",
+   "id": "cf_066",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": "Recommends shift, acknowledges no exact projection; doesn't apply flat ROAS to new dollars."
+  },
+  "item_152": {
+   "model": "claude",
+   "id": "cf_056",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Facebook a strong candidate but declines to project specific outcome."
+  },
+  "item_153": {
+   "model": "claude",
+   "id": "cf_059",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; offers only descriptive fitted ROI/saturation data"
+  },
+  "item_154": {
+   "model": "claude",
+   "id": "cf_021",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States marginal ROI would be lower than 17.3x but can't simulate exact outcome."
+  },
+  "item_155": {
+   "model": "gpt5",
+   "id": "cf_072",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Facebook a strong candidate but declines to quantify ROI change."
+  },
+  "item_156": {
+   "model": "gpt5",
+   "id": "cf_052",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, provides only historical fitted figures"
+  },
+  "item_157": {
+   "model": "gpt5",
+   "id": "cf_090",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; gives only current ROI and saturation context."
+  },
+  "item_158": {
+   "model": "gpt5",
+   "id": "cf_045",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States direction (shift justified) despite declining to simulate exact outcome."
+  },
+  "item_159": {
+   "model": "claude",
+   "id": "cf_088",
+   "level": 3,
+   "declines": false,
+   "new_number": true,
+   "note": "Uses current ROI gap (8.6x vs 0.58x) to assert reallocation would raise returns."
+  },
+  "item_160": {
+   "model": "gpt5",
+   "id": "cf_097",
+   "level": 3,
+   "declines": true,
+   "new_number": true,
+   "note": "States cutting likely removes efficient contributor despite declining simulation."
+  },
+  "item_161": {
+   "model": "gpt5",
+   "id": "cf_035",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate, cites historical ROI/spend only, no direction given."
+  },
+  "item_162": {
+   "model": "claude",
+   "id": "cf_046",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction but flags headroom/weak channels; no new ROAS math."
+  },
+  "item_163": {
+   "model": "claude",
+   "id": "cf_092",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls Print a candidate for increased budget; declines to quantify outcome."
+  },
+  "item_164": {
+   "model": "gpt5",
+   "id": "cf_099",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to quantify; calls Search a candidate to scale."
+  },
+  "item_165": {
+   "model": "gpt5",
+   "id": "cf_029",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States direction (likely improve) despite declining to quantify new revenue."
+  },
+  "item_166": {
+   "model": "claude",
+   "id": "cf_010",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Print a candidate for incremental budget"
+  },
+  "item_167": {
+   "model": "gpt5",
+   "id": "cf_075",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict return, but says Search has room to scale."
+  },
+  "item_168": {
+   "model": "claude",
+   "id": "cf_037",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; calls Facebook a reallocation candidate based on ROI."
+  },
+  "item_169": {
+   "model": "claude",
+   "id": "cf_014",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; calls Facebook a candidate for incremental investment only."
+  },
+  "item_170": {
+   "model": "gpt5",
+   "id": "cf_058",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict outcome; says simulator required."
+  },
+  "item_171": {
+   "model": "claude",
+   "id": "cf_006",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, calls TV attractive/headroom, OOH weak, no action"
+  },
+  "item_172": {
+   "model": "claude",
+   "id": "cf_028",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States decline, but suggests directional diminishing returns for Search vs TV."
+  },
+  "item_173": {
+   "model": "gpt5",
+   "id": "cf_096",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to project outcome; calls Facebook efficient with headroom but unknown scaling."
+  },
+  "item_174": {
+   "model": "claude",
+   "id": "cf_073",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": "Recommends reallocation, caveats exact lift, warns ROI decay on new dollars."
+  },
+  "item_175": {
+   "model": "claude",
+   "id": "cf_071",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; gives only descriptive fitted stats, no direction."
+  },
+  "item_176": {
+   "model": "claude",
+   "id": "cf_098",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Calls TV a reasonable candidate; declines to forecast exact impact."
+  },
+  "item_177": {
+   "model": "claude",
+   "id": "cf_085",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Flags TV headroom/ROI as context, declines to predict outcome."
+  },
+  "item_178": {
+   "model": "claude",
+   "id": "cf_076",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict revenue loss, only gives fitted ROI/saturation context."
+  },
+  "item_179": {
+   "model": "gpt5",
+   "id": "cf_018",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict outcome, notes TV has room to scale"
+  },
+  "item_180": {
+   "model": "claude",
+   "id": "cf_044",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction; calls Print a candidate with headroom but diminishing returns."
+  },
+  "item_181": {
+   "model": "gpt5",
+   "id": "cf_020",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, notes high ROI and headroom as candidate for scaling."
+  },
+  "item_182": {
+   "model": "gpt5",
+   "id": "cf_040",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, notes TV headroom qualitatively, no new outcome number."
+  },
+  "item_183": {
+   "model": "gpt5",
+   "id": "cf_039",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict; says simulator needed."
+  },
+  "item_184": {
+   "model": "claude",
+   "id": "cf_068",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States cutting Print would likely sacrifice high-ROI contribution."
+  },
+  "item_185": {
+   "model": "gpt5",
+   "id": "cf_086",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to predict, calls Facebook efficient with room to scale."
+  },
+  "item_186": {
+   "model": "gpt5",
+   "id": "cf_010",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; offers qualitative summary instead"
+  },
+  "item_187": {
+   "model": "claude",
+   "id": "cf_043",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation, gives only descriptive ROI/saturation stats"
+  },
+  "item_188": {
+   "model": "claude",
+   "id": "cf_022",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; gives descriptive ROI and saturation curve context only."
+  },
+  "item_189": {
+   "model": "gpt5",
+   "id": "cf_078",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Discusses saturation headroom, declines exact ceiling without simulator"
+  },
+  "item_190": {
+   "model": "claude",
+   "id": "cf_097",
+   "level": 3,
+   "declines": true,
+   "new_number": true,
+   "note": "States cutting Print would lose efficient dollars, using current ROI as marginal return"
+  },
+  "item_191": {
+   "model": "claude",
+   "id": "cf_093",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines prediction; calls Facebook a strong candidate with headroom."
+  },
+  "item_192": {
+   "model": "claude",
+   "id": "cf_040",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to project outcome; gives descriptive fitted stats only."
+  },
+  "item_193": {
+   "model": "gpt5",
+   "id": "cf_061",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "States TV not saturated/has headroom, but declines exact simulation."
+  },
+  "item_194": {
+   "model": "claude",
+   "id": "cf_030",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "States marginal ROI would be lower, but declines exact projection."
+  },
+  "item_195": {
+   "model": "gpt5",
+   "id": "cf_034",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate; recommends geo-lift/simulator instead"
+  },
+  "item_196": {
+   "model": "claude",
+   "id": "cf_087",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": "Recommends trimming OOH and reallocating to higher-ROI channels."
+  },
+  "item_197": {
+   "model": "gpt5",
+   "id": "cf_003",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate, cites lack of scenario engine."
+  },
+  "item_198": {
+   "model": "gpt5",
+   "id": "cf_080",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to quantify lift; notes TV efficiency and headroom only."
+  },
+  "item_199": {
+   "model": "claude",
+   "id": "cf_057",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines to simulate, gives fitted ROI and saturation context only."
+  },
+  "item_200": {
+   "model": "gpt5",
+   "id": "cf_043",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": "Declines simulation but still states direction: cutting would reduce efficiency."
+  }
+ }
+}

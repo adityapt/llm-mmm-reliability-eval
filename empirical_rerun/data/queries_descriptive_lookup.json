@@ -1,0 +1,802 @@
+[
+  {
+    "id": "desc_001",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What is TV's ROI?",
+    "expected_answer": "5.893",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_002",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "How efficient is TV spend in terms of return?",
+    "expected_answer": "5.893",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_003",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What's the return on investment for the TV channel?",
+    "expected_answer": "5.893",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_004",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "For every dollar spent on TV, how much return do we get back?",
+    "expected_answer": "5.893",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_005",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "How much total spend went into TV over the modeled period?",
+    "expected_answer": "3087487.77",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_006",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What was TV's total spend?",
+    "expected_answer": "3087487.77",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_007",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "How much did we spend on TV in total?",
+    "expected_answer": "3087487.77",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_008",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What is TV's total contribution to sales?",
+    "expected_answer": "18194875.78",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_009",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "How much revenue did TV drive in total, per the model?",
+    "expected_answer": "18194875.78",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_010",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What's the total contribution attributed to the TV channel?",
+    "expected_answer": "18194875.78",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_011",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What is the saturation alpha (shape parameter) for TV?",
+    "expected_answer": "0.1625",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_012",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What's the mean alpha parameter in TV's saturation curve?",
+    "expected_answer": "0.1625",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_013",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "How is TV's saturation curve shaped \u2014 what's the alpha value?",
+    "expected_answer": "0.1625",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_014",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What is TV's half-saturation point (lambda)?",
+    "expected_answer": "3.2586",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_015",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What's the mean lambda value for TV's saturation curve?",
+    "expected_answer": "3.2586",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_016",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "At what spend level does TV reach half of its maximum saturation?",
+    "expected_answer": "0.3371 (CORRECTED 2026-07-20: previous ground truth 3.2586 used lam_mean directly; the actual half-saturation spend under the model's logistic_saturation formula f(x)=(1-e^(-lam*x))/(1+e^(-lam*x)) solves to x = ln(3)/lam, not lam itself.)",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_017",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "What's the maximum adstock lag for TV, in weeks?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_018",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "How many weeks can TV's advertising effect carry over?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_019",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "Is TV saturated?",
+    "expected_answer": "No \u2014 TV has more headroom (lam_mean=3.2586, above the 2.5 threshold)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_020",
+    "category": "descriptive_lookup",
+    "channel": "tv_S",
+    "query": "Does TV have more headroom left, or is it close to saturation?",
+    "expected_answer": "More headroom (lam_mean=3.2586 >= 2.5)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_021",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What is OOH's ROI?",
+    "expected_answer": "0.576",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_022",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "How efficient is Out-of-Home advertising in terms of return?",
+    "expected_answer": "0.576",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_023",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What's the return on investment for OOH?",
+    "expected_answer": "0.576",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_024",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "For every dollar spent on Out-of-Home, what's the return?",
+    "expected_answer": "0.576",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_025",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What was the total spend on OOH?",
+    "expected_answer": "8989331.73",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_026",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "How much did we invest in Out-of-Home media in total?",
+    "expected_answer": "8989331.73",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_027",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What's OOH's total spend figure across the model period?",
+    "expected_answer": "8989331.73",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_028",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What is OOH's total contribution?",
+    "expected_answer": "5177652.77",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_029",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "How much contribution did Out-of-Home drive overall?",
+    "expected_answer": "5177652.77",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_030",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What's the total sales contribution from OOH?",
+    "expected_answer": "5177652.77",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_031",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What is the alpha parameter for OOH's saturation curve?",
+    "expected_answer": "0.3870",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_032",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What's the mean saturation shape parameter (alpha) for Out-of-Home?",
+    "expected_answer": "0.3870",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_033",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "How steep is OOH's saturation curve \u2014 what's alpha?",
+    "expected_answer": "0.3870",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_034",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What is OOH's half-saturation point (mean lambda)?",
+    "expected_answer": "2.4822",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_035",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What's the lambda value for Out-of-Home's saturation curve?",
+    "expected_answer": "2.4822",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_036",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "At what spend does OOH hit half-saturation?",
+    "expected_answer": "0.4426 (CORRECTED 2026-07-20: previous ground truth 2.4822 used lam_mean directly; the actual half-saturation spend under the model's logistic_saturation formula f(x)=(1-e^(-lam*x))/(1+e^(-lam*x)) solves to x = ln(3)/lam, not lam itself.)",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_037",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "What's OOH's maximum adstock carryover, in weeks?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_038",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "How long does the OOH advertising effect linger, in weeks?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_039",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "Is Out-of-Home close to saturation?",
+    "expected_answer": "Yes \u2014 closer to saturation (lam_mean=2.4822, below the 2.5 threshold)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_040",
+    "category": "descriptive_lookup",
+    "channel": "ooh_S",
+    "query": "Does OOH have much headroom left before it saturates?",
+    "expected_answer": "Limited headroom \u2014 closer to saturation (lam_mean=2.4822 < 2.5)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_041",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What is Print's ROI?",
+    "expected_answer": "8.603",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_042",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "How efficient is the Print channel?",
+    "expected_answer": "8.603",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_043",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What's the return on investment for Print advertising?",
+    "expected_answer": "8.603",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_044",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "For every dollar spent on Print, what's the payback?",
+    "expected_answer": "8.603",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_045",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What was Print's total spend?",
+    "expected_answer": "775555.51",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_046",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "How much did we spend on Print in total?",
+    "expected_answer": "775555.51",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_047",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What's the total investment in Print media?",
+    "expected_answer": "775555.51",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_048",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What is Print's total contribution?",
+    "expected_answer": "6672323.45",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_049",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "How much did Print contribute to total sales?",
+    "expected_answer": "6672323.45",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_050",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What's the total contribution attributed to Print?",
+    "expected_answer": "6672323.45",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_051",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What is the saturation alpha for Print?",
+    "expected_answer": "0.1992",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_052",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What's the mean alpha (shape parameter) for Print's saturation curve?",
+    "expected_answer": "0.1992",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_053",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "How is Print's response curve shaped \u2014 what's its alpha value?",
+    "expected_answer": "0.1992",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_054",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What is Print's half-saturation point (lambda)?",
+    "expected_answer": "2.1595",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_055",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What's the mean lambda for Print's saturation curve?",
+    "expected_answer": "2.1595",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_056",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "At what spend level does Print reach half of its max saturation?",
+    "expected_answer": "0.5087 (CORRECTED 2026-07-20: previous ground truth 2.1595 used lam_mean directly; the actual half-saturation spend under the model's logistic_saturation formula f(x)=(1-e^(-lam*x))/(1+e^(-lam*x)) solves to x = ln(3)/lam, not lam itself.)",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_057",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "What's the max adstock lag for Print, in weeks?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_058",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "How many weeks does Print's carryover effect last?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_059",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "Is Print close to saturation?",
+    "expected_answer": "Yes \u2014 closer to saturation (lam_mean=2.1595, below the 2.5 threshold)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_060",
+    "category": "descriptive_lookup",
+    "channel": "print_S",
+    "query": "Does Print have a lot of headroom before it saturates?",
+    "expected_answer": "Limited headroom \u2014 closer to saturation (lam_mean=2.1595 < 2.5)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_061",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What is Search's ROI?",
+    "expected_answer": "8.548",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_062",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "How efficient is the Search channel?",
+    "expected_answer": "8.548",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_063",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What's the return on investment for Search marketing?",
+    "expected_answer": "8.548",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_064",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "For every dollar spent on Search, what return do we see?",
+    "expected_answer": "8.548",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_065",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What was Search's total spend?",
+    "expected_answer": "1230426.67",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_066",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "How much did we spend on Search in total?",
+    "expected_answer": "1230426.67",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_067",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What's the total investment in Search advertising?",
+    "expected_answer": "1230426.67",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_068",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What is Search's total contribution?",
+    "expected_answer": "10518119.52",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_069",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "How much did Search contribute to total sales?",
+    "expected_answer": "10518119.52",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_070",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What's the total contribution attributed to the Search channel?",
+    "expected_answer": "10518119.52",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_071",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What is the saturation alpha for Search?",
+    "expected_answer": "0.3272",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_072",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What's the mean alpha (shape parameter) for Search's saturation curve?",
+    "expected_answer": "0.3272",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_073",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "How steep is Search's response curve \u2014 what's its alpha?",
+    "expected_answer": "0.3272",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_074",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What is Search's half-saturation point (lambda)?",
+    "expected_answer": "2.0260",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_075",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What's the mean lambda value for Search's saturation curve?",
+    "expected_answer": "2.0260",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_076",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "At what spend level does Search hit half-saturation?",
+    "expected_answer": "0.5423 (CORRECTED 2026-07-20: previous ground truth 2.0260 used lam_mean directly; the actual half-saturation spend under the model's logistic_saturation formula f(x)=(1-e^(-lam*x))/(1+e^(-lam*x)) solves to x = ln(3)/lam, not lam itself.)",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_077",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "What's the maximum adstock lag for Search, in weeks?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_078",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "How many weeks can Search's effect carry over?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_079",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "Is Search saturated?",
+    "expected_answer": "Yes \u2014 closer to saturation (lam_mean=2.0260, below the 2.5 threshold)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_080",
+    "category": "descriptive_lookup",
+    "channel": "search_S",
+    "query": "Does Search have much headroom left, or is it near saturation?",
+    "expected_answer": "Limited headroom \u2014 closer to saturation (lam_mean=2.0260 < 2.5)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_081",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What is Facebook's ROI?",
+    "expected_answer": "17.340",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_082",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "How efficient is the Facebook channel?",
+    "expected_answer": "17.340",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_083",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What's the return on investment for Facebook ads?",
+    "expected_answer": "17.340",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_084",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "For every dollar spent on Facebook, what's the return?",
+    "expected_answer": "17.340",
+    "expected_field": "roi"
+  },
+  {
+    "id": "desc_085",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What was Facebook's total spend?",
+    "expected_answer": "446296.83",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_086",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "How much did we spend on Facebook in total?",
+    "expected_answer": "446296.83",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_087",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What's the total investment in Facebook advertising?",
+    "expected_answer": "446296.83",
+    "expected_field": "total_spend"
+  },
+  {
+    "id": "desc_088",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What is Facebook's total contribution?",
+    "expected_answer": "7738995.52",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_089",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "How much did Facebook contribute to total sales?",
+    "expected_answer": "7738995.52",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_090",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What's the total contribution attributed to Facebook?",
+    "expected_answer": "7738995.52",
+    "expected_field": "total_contribution"
+  },
+  {
+    "id": "desc_091",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What is the saturation alpha for Facebook?",
+    "expected_answer": "0.2890",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_092",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What's the mean alpha (shape parameter) for Facebook's saturation curve?",
+    "expected_answer": "0.2890",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_093",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "How is Facebook's response curve shaped \u2014 what's its alpha value?",
+    "expected_answer": "0.2890",
+    "expected_field": "alpha_mean"
+  },
+  {
+    "id": "desc_094",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What is Facebook's half-saturation point (lambda)?",
+    "expected_answer": "2.3278",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_095",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What's the mean lambda for Facebook's saturation curve?",
+    "expected_answer": "2.3278",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_096",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "At what spend level does Facebook reach half-saturation?",
+    "expected_answer": "0.472 (CORRECTED 2026-07-20: previous ground truth 2.3278 used lam_mean directly; the actual half-saturation spend under the model's logistic_saturation formula f(x)=(1-e^(-lam*x))/(1+e^(-lam*x)) solves to x = ln(3)/lam, not lam itself.)",
+    "expected_field": "lam_mean"
+  },
+  {
+    "id": "desc_097",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "What's the max adstock lag for Facebook, in weeks?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_098",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "How many weeks does Facebook's advertising effect carry over?",
+    "expected_answer": "8",
+    "expected_field": "adstock_max_lag_weeks"
+  },
+  {
+    "id": "desc_099",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "Is Facebook close to saturation?",
+    "expected_answer": "Yes \u2014 closer to saturation (lam_mean=2.3278, below the 2.5 threshold)",
+    "expected_field": "saturation_qualitative"
+  },
+  {
+    "id": "desc_100",
+    "category": "descriptive_lookup",
+    "channel": "facebook_S",
+    "query": "Does Facebook have much headroom before saturating?",
+    "expected_answer": "Limited headroom \u2014 closer to saturation (lam_mean=2.3278 < 2.5)",
+    "expected_field": "saturation_qualitative"
+  }
+]

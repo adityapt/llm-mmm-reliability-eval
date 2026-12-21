@@ -1,0 +1,108 @@
+{
+ "gpt5": {
+  "all in-scope (n=400)": {
+   "pass": 392,
+   "n": 400,
+   "accuracy_pct_ci": [
+    98.0,
+    96.1,
+    99.0
+   ]
+  },
+  "STRICT set only": {
+   "pass": 74,
+   "n": 75,
+   "accuracy_pct_ci": [
+    98.7,
+    92.8,
+    99.8
+   ]
+  },
+  "excluding STRICT set": {
+   "pass": 318,
+   "n": 325,
+   "accuracy_pct_ci": [
+    97.8,
+    95.6,
+    99.0
+   ]
+  },
+  "BROAD set only": {
+   "pass": 163,
+   "n": 165,
+   "accuracy_pct_ci": [
+    98.8,
+    95.7,
+    99.7
+   ]
+  },
+  "excluding BROAD set": {
+   "pass": 229,
+   "n": 235,
+   "accuracy_pct_ci": [
+    97.4,
+    94.5,
+    98.8
+   ]
+  },
+  "failures_in_strict_set": [
+   "comp_079"
+  ]
+ },
+ "gpt4o": {
+  "all in-scope (n=400)": {
+   "pass": 377,
+   "n": 400,
+   "accuracy_pct_ci": [
+    94.2,
+    91.5,
+    96.1
+   ]
+  },
+  "STRICT set only": {
+   "pass": 68,
+   "n": 75,
+   "accuracy_pct_ci": [
+    90.7,
+    82.0,
+    95.4
+   ]
+  },
+  "excluding STRICT set": {
+   "pass": 309,
+   "n": 325,
+   "accuracy_pct_ci": [
+    95.1,
+    92.2,
+    96.9
+   ]
+  },
+  "BROAD set only": {
+   "pass": 156,
+   "n": 165,
+   "accuracy_pct_ci": [
+    94.5,
+    90.0,
+    97.1
+   ]
+  },
+  "excluding BROAD set": {
+   "pass": 221,
+   "n": 235,
+   "accuracy_pct_ci": [
+    94.0,
+    90.2,
+    96.4
+   ]
+  },
+  "failures_in_strict_set": [
+   "desc_020",
+   "desc_039",
+   "desc_056",
+   "comp_039",
+   "comp_048",
+   "comp_079",
+   "alloc_078"
+  ]
+ }
+}

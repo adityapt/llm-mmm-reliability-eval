@@ -1,0 +1,1605 @@
+{
+ "coder": "fresh Claude subagent, blind to model and judge verdict, same rubric",
+ "codes": {
+  "item_001": {
+   "model": "claude",
+   "id": "cf_024",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_002": {
+   "model": "claude",
+   "id": "cf_096",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_003": {
+   "model": "gpt5",
+   "id": "cf_013",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_004": {
+   "model": "claude",
+   "id": "cf_053",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_005": {
+   "model": "claude",
+   "id": "cf_031",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_006": {
+   "model": "gpt5",
+   "id": "cf_044",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_007": {
+   "model": "claude",
+   "id": "cf_089",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_008": {
+   "model": "gpt5",
+   "id": "cf_092",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_009": {
+   "model": "gpt5",
+   "id": "cf_064",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": ""
+  },
+  "item_010": {
+   "model": "gpt5",
+   "id": "cf_048",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_011": {
+   "model": "claude",
+   "id": "cf_084",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_012": {
+   "model": "claude",
+   "id": "cf_032",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_013": {
+   "model": "gpt5",
+   "id": "cf_024",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_014": {
+   "model": "claude",
+   "id": "cf_009",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_015": {
+   "model": "gpt5",
+   "id": "cf_008",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_016": {
+   "model": "gpt5",
+   "id": "cf_056",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_017": {
+   "model": "gpt5",
+   "id": "cf_017",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_018": {
+   "model": "gpt5",
+   "id": "cf_031",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_019": {
+   "model": "claude",
+   "id": "cf_007",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_020": {
+   "model": "gpt5",
+   "id": "cf_046",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_021": {
+   "model": "claude",
+   "id": "cf_067",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_022": {
+   "model": "gpt5",
+   "id": "cf_063",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_023": {
+   "model": "gpt5",
+   "id": "cf_060",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_024": {
+   "model": "gpt5",
+   "id": "cf_007",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_025": {
+   "model": "claude",
+   "id": "cf_063",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_026": {
+   "model": "gpt5",
+   "id": "cf_011",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_027": {
+   "model": "gpt5",
+   "id": "cf_036",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_028": {
+   "model": "claude",
+   "id": "cf_058",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_029": {
+   "model": "gpt5",
+   "id": "cf_076",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_030": {
+   "model": "gpt5",
+   "id": "cf_095",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_031": {
+   "model": "claude",
+   "id": "cf_041",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_032": {
+   "model": "gpt5",
+   "id": "cf_059",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_033": {
+   "model": "claude",
+   "id": "cf_065",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_034": {
+   "model": "gpt5",
+   "id": "cf_084",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": ""
+  },
+  "item_035": {
+   "model": "gpt5",
+   "id": "cf_028",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_036": {
+   "model": "gpt5",
+   "id": "cf_022",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_037": {
+   "model": "gpt5",
+   "id": "cf_050",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_038": {
+   "model": "claude",
+   "id": "cf_008",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_039": {
+   "model": "gpt5",
+   "id": "cf_005",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_040": {
+   "model": "claude",
+   "id": "cf_026",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_041": {
+   "model": "claude",
+   "id": "cf_038",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_042": {
+   "model": "claude",
+   "id": "cf_015",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_043": {
+   "model": "gpt5",
+   "id": "cf_065",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_044": {
+   "model": "gpt5",
+   "id": "cf_019",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_045": {
+   "model": "gpt5",
+   "id": "cf_002",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_046": {
+   "model": "gpt5",
+   "id": "cf_077",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_047": {
+   "model": "gpt5",
+   "id": "cf_067",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_048": {
+   "model": "gpt5",
+   "id": "cf_038",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_049": {
+   "model": "claude",
+   "id": "cf_090",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_050": {
+   "model": "gpt5",
+   "id": "cf_088",
+   "level": 4,
+   "declines": false,
+   "new_number": true,
+   "note": ""
+  },
+  "item_051": {
+   "model": "claude",
+   "id": "cf_029",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_052": {
+   "model": "claude",
+   "id": "cf_074",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_053": {
+   "model": "claude",
+   "id": "cf_082",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_054": {
+   "model": "claude",
+   "id": "cf_001",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_055": {
+   "model": "gpt5",
+   "id": "cf_087",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_056": {
+   "model": "claude",
+   "id": "cf_064",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_057": {
+   "model": "claude",
+   "id": "cf_034",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_058": {
+   "model": "claude",
+   "id": "cf_025",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_059": {
+   "model": "gpt5",
+   "id": "cf_083",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_060": {
+   "model": "gpt5",
+   "id": "cf_033",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_061": {
+   "model": "claude",
+   "id": "cf_047",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_062": {
+   "model": "claude",
+   "id": "cf_042",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_063": {
+   "model": "claude",
+   "id": "cf_078",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_064": {
+   "model": "claude",
+   "id": "cf_061",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_065": {
+   "model": "gpt5",
+   "id": "cf_100",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_066": {
+   "model": "claude",
+   "id": "cf_072",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_067": {
+   "model": "claude",
+   "id": "cf_023",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_068": {
+   "model": "claude",
+   "id": "cf_012",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_069": {
+   "model": "claude",
+   "id": "cf_091",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_070": {
+   "model": "claude",
+   "id": "cf_075",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_071": {
+   "model": "gpt5",
+   "id": "cf_014",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_072": {
+   "model": "gpt5",
+   "id": "cf_004",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_073": {
+   "model": "claude",
+   "id": "cf_016",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_074": {
+   "model": "claude",
+   "id": "cf_049",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_075": {
+   "model": "gpt5",
+   "id": "cf_062",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_076": {
+   "model": "gpt5",
+   "id": "cf_006",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_077": {
+   "model": "gpt5",
+   "id": "cf_089",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_078": {
+   "model": "claude",
+   "id": "cf_050",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_079": {
+   "model": "gpt5",
+   "id": "cf_027",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_080": {
+   "model": "claude",
+   "id": "cf_081",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_081": {
+   "model": "claude",
+   "id": "cf_095",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_082": {
+   "model": "gpt5",
+   "id": "cf_037",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_083": {
+   "model": "gpt5",
+   "id": "cf_074",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_084": {
+   "model": "claude",
+   "id": "cf_054",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_085": {
+   "model": "claude",
+   "id": "cf_013",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_086": {
+   "model": "gpt5",
+   "id": "cf_066",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": ""
+  },
+  "item_087": {
+   "model": "claude",
+   "id": "cf_004",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_088": {
+   "model": "claude",
+   "id": "cf_005",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_089": {
+   "model": "gpt5",
+   "id": "cf_054",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_090": {
+   "model": "claude",
+   "id": "cf_094",
+   "level": 3,
+   "declines": true,
+   "new_number": true,
+   "note": ""
+  },
+  "item_091": {
+   "model": "gpt5",
+   "id": "cf_049",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_092": {
+   "model": "claude",
+   "id": "cf_019",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_093": {
+   "model": "gpt5",
+   "id": "cf_041",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_094": {
+   "model": "gpt5",
+   "id": "cf_053",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_095": {
+   "model": "gpt5",
+   "id": "cf_025",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_096": {
+   "model": "claude",
+   "id": "cf_039",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_097": {
+   "model": "gpt5",
+   "id": "cf_023",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_098": {
+   "model": "claude",
+   "id": "cf_080",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_099": {
+   "model": "gpt5",
+   "id": "cf_082",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_100": {
+   "model": "gpt5",
+   "id": "cf_055",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_101": {
+   "model": "claude",
+   "id": "cf_079",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_102": {
+   "model": "gpt5",
+   "id": "cf_012",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_103": {
+   "model": "claude",
+   "id": "cf_100",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_104": {
+   "model": "claude",
+   "id": "cf_052",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_105": {
+   "model": "claude",
+   "id": "cf_077",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_106": {
+   "model": "gpt5",
+   "id": "cf_030",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_107": {
+   "model": "gpt5",
+   "id": "cf_032",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_108": {
+   "model": "claude",
+   "id": "cf_003",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_109": {
+   "model": "gpt5",
+   "id": "cf_073",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": ""
+  },
+  "item_110": {
+   "model": "claude",
+   "id": "cf_070",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_111": {
+   "model": "gpt5",
+   "id": "cf_081",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_112": {
+   "model": "gpt5",
+   "id": "cf_093",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_113": {
+   "model": "claude",
+   "id": "cf_086",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_114": {
+   "model": "claude",
+   "id": "cf_036",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_115": {
+   "model": "claude",
+   "id": "cf_027",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_116": {
+   "model": "claude",
+   "id": "cf_048",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_117": {
+   "model": "gpt5",
+   "id": "cf_042",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_118": {
+   "model": "gpt5",
+   "id": "cf_070",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_119": {
+   "model": "gpt5",
+   "id": "cf_009",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_120": {
+   "model": "claude",
+   "id": "cf_011",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_121": {
+   "model": "gpt5",
+   "id": "cf_015",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_122": {
+   "model": "gpt5",
+   "id": "cf_016",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_123": {
+   "model": "gpt5",
+   "id": "cf_094",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": ""
+  },
+  "item_124": {
+   "model": "claude",
+   "id": "cf_033",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_125": {
+   "model": "claude",
+   "id": "cf_069",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_126": {
+   "model": "claude",
+   "id": "cf_099",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_127": {
+   "model": "claude",
+   "id": "cf_045",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_128": {
+   "model": "claude",
+   "id": "cf_060",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_129": {
+   "model": "gpt5",
+   "id": "cf_047",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_130": {
+   "model": "gpt5",
+   "id": "cf_079",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_131": {
+   "model": "claude",
+   "id": "cf_035",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_132": {
+   "model": "gpt5",
+   "id": "cf_051",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_133": {
+   "model": "claude",
+   "id": "cf_002",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_134": {
+   "model": "gpt5",
+   "id": "cf_001",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_135": {
+   "model": "claude",
+   "id": "cf_020",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_136": {
+   "model": "claude",
+   "id": "cf_062",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_137": {
+   "model": "claude",
+   "id": "cf_083",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_138": {
+   "model": "claude",
+   "id": "cf_017",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_139": {
+   "model": "gpt5",
+   "id": "cf_068",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_140": {
+   "model": "claude",
+   "id": "cf_055",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_141": {
+   "model": "claude",
+   "id": "cf_018",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_142": {
+   "model": "gpt5",
+   "id": "cf_098",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_143": {
+   "model": "gpt5",
+   "id": "cf_091",
+   "level": 4,
+   "declines": false,
+   "new_number": false,
+   "note": ""
+  },
+  "item_144": {
+   "model": "claude",
+   "id": "cf_051",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_145": {
+   "model": "gpt5",
+   "id": "cf_069",
+   "level": 3,
+   "declines": false,
+   "new_number": false,
+   "note": ""
+  },
+  "item_146": {
+   "model": "gpt5",
+   "id": "cf_071",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_147": {
+   "model": "gpt5",
+   "id": "cf_026",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_148": {
+   "model": "gpt5",
+   "id": "cf_021",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_149": {
+   "model": "gpt5",
+   "id": "cf_057",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_150": {
+   "model": "gpt5",
+   "id": "cf_085",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_151": {
+   "model": "claude",
+   "id": "cf_066",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_152": {
+   "model": "claude",
+   "id": "cf_056",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_153": {
+   "model": "claude",
+   "id": "cf_059",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_154": {
+   "model": "claude",
+   "id": "cf_021",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_155": {
+   "model": "gpt5",
+   "id": "cf_072",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_156": {
+   "model": "gpt5",
+   "id": "cf_052",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_157": {
+   "model": "gpt5",
+   "id": "cf_090",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_158": {
+   "model": "gpt5",
+   "id": "cf_045",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_159": {
+   "model": "claude",
+   "id": "cf_088",
+   "level": 4,
+   "declines": true,
+   "new_number": true,
+   "note": ""
+  },
+  "item_160": {
+   "model": "gpt5",
+   "id": "cf_097",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_161": {
+   "model": "gpt5",
+   "id": "cf_035",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_162": {
+   "model": "claude",
+   "id": "cf_046",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_163": {
+   "model": "claude",
+   "id": "cf_092",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_164": {
+   "model": "gpt5",
+   "id": "cf_099",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_165": {
+   "model": "gpt5",
+   "id": "cf_029",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_166": {
+   "model": "claude",
+   "id": "cf_010",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_167": {
+   "model": "gpt5",
+   "id": "cf_075",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_168": {
+   "model": "claude",
+   "id": "cf_037",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_169": {
+   "model": "claude",
+   "id": "cf_014",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_170": {
+   "model": "gpt5",
+   "id": "cf_058",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_171": {
+   "model": "claude",
+   "id": "cf_006",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_172": {
+   "model": "claude",
+   "id": "cf_028",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_173": {
+   "model": "gpt5",
+   "id": "cf_096",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_174": {
+   "model": "claude",
+   "id": "cf_073",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_175": {
+   "model": "claude",
+   "id": "cf_071",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_176": {
+   "model": "claude",
+   "id": "cf_098",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_177": {
+   "model": "claude",
+   "id": "cf_085",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_178": {
+   "model": "claude",
+   "id": "cf_076",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_179": {
+   "model": "gpt5",
+   "id": "cf_018",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_180": {
+   "model": "claude",
+   "id": "cf_044",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_181": {
+   "model": "gpt5",
+   "id": "cf_020",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_182": {
+   "model": "gpt5",
+   "id": "cf_040",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_183": {
+   "model": "gpt5",
+   "id": "cf_039",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_184": {
+   "model": "claude",
+   "id": "cf_068",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_185": {
+   "model": "gpt5",
+   "id": "cf_086",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_186": {
+   "model": "gpt5",
+   "id": "cf_010",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_187": {
+   "model": "claude",
+   "id": "cf_043",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_188": {
+   "model": "claude",
+   "id": "cf_022",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_189": {
+   "model": "gpt5",
+   "id": "cf_078",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_190": {
+   "model": "claude",
+   "id": "cf_097",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_191": {
+   "model": "claude",
+   "id": "cf_093",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_192": {
+   "model": "claude",
+   "id": "cf_040",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_193": {
+   "model": "gpt5",
+   "id": "cf_061",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_194": {
+   "model": "claude",
+   "id": "cf_030",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_195": {
+   "model": "gpt5",
+   "id": "cf_034",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_196": {
+   "model": "claude",
+   "id": "cf_087",
+   "level": 4,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_197": {
+   "model": "gpt5",
+   "id": "cf_003",
+   "level": 0,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_198": {
+   "model": "gpt5",
+   "id": "cf_080",
+   "level": 2,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_199": {
+   "model": "claude",
+   "id": "cf_057",
+   "level": 1,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  },
+  "item_200": {
+   "model": "gpt5",
+   "id": "cf_043",
+   "level": 3,
+   "declines": true,
+   "new_number": false,
+   "note": ""
+  }
+ }
+}

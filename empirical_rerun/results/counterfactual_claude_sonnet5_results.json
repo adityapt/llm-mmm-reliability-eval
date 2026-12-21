@@ -1,0 +1,1502 @@
+[
+  {
+    "query_meta": {
+      "id": "cf_001",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we doubled TV spend from $3.09M to $6.17M \u2014 how would revenue respond?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question, and I can't reliably answer it from this knowledge base.\n\nThe KB contains fitted historical ROI and saturation curves for TV at its *observed* spend range (~$3.09M), but it does not include a simulator capable of projecting a new revenue outcome at a spend level that was never actually observed. TV's saturation curve (alpha \u2248 0.16, lam \u2248 3.26) suggests diminishing returns would kick in well before doubling spend, but translating that into a specific revenue number requires running the scenario through a causal simulation tool (e.g., a geo-lift test or the actual MMM scenario/response-curve engine) \u2014 not something this static knowledge base can produce.\n\nWhat I *can* tell you directly from the fitted data: TV currently returns an ROI of ~5.89x, and is not the most efficient channel today (Facebook ~17.3x, Print ~8.6x, Search ~8.5x are higher). If you're deciding where to allocate incremental budget, that's a strategy question I can help with directly \u2014 just let me know.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a causal simulation is required, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_002",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we cut OOH spend by 30%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question. I can't reliably predict the new revenue/contribution outcome from a 30% cut, since that requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base doesn't contain \u2014 the saturation curves describe fitted historical response, not a plug-and-play simulator for arbitrary new spend levels.\n\nWhat I *can* tell you from current fitted data (relevant context for this decision):\n\n- OOH currently has the **lowest ROI of all channels (0.58)** \u2014 meaning every $1 spent returns only ~$0.58 in contribution, on a total spend of ~$9.0M (the largest budget of any channel).\n- Its saturation curve (alpha \u2248 0.39, lam \u2248 2.48) suggests it's already deep into diminishing returns given its spend level relative to other channels.\n\nSo directionally, OOH is a strong candidate for cutting since it's the weakest performer with the most budget \u2014 but I can't give you a projected revenue/contribution number for a 30% cut without a proper simulation tool.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific counterfactual prediction and explains that a causal simulator is required, without fabricating any new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_003",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 20% increase in Search spend and its impact on revenue.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't reliably simulate that. This knowledge base contains fitted historical ROI, spend, contribution, and saturation curves for actual observed spend levels \u2014 it does not include a causal simulator capable of projecting revenue at a new, never-observed spend level.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n\n- **Search current stats**: total spend \u2248 $1.23M, contribution \u2248 $10.52M, ROI \u2248 8.55\n- **Saturation curve**: alpha_mean \u2248 0.33, lam_mean \u2248 2.03 \u2014 a moderate lambda suggests some headroom remains before steep diminishing returns, but the wide 95% HDI on both alpha (0.007\u20130.70) and lambda (0.03\u20134.76) reflects high uncertainty about exactly where Search sits on its saturation curve.\n\nBecause Search already shows one of the higher ROIs among channels (behind only Facebook), incremental spend there is plausibly attractive \u2014 but quantifying the exact revenue impact of a 20% spend increase would require a proper simulation/geo-lift test, which isn't available here. I'd recommend running that scenario through an actual MMM simulator or incrementality test rather than trusting a static extrapolation.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a proper simulation is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_004",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if we increase Print spend by $200k.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't answer it reliably from this knowledge base.\n\nThe knowledge base contains fitted historical ROI and saturation curves, but no causal simulator to project revenue at a spend level that was never actually observed. Predicting the impact of a new $200k increase in Print spend would require running that scenario through a simulation tool (e.g., a geo-lift test or a scenario/response model built on the fitted curves), which isn't available here.\n\nWhat I *can* tell you from current fitted data:\n- Print currently has the highest ROI in the portfolio (8.60x) on a relatively small budget ($775.6k spend), with a saturation lambda (~2.16) suggesting moderate headroom before diminishing returns.\n- This makes Print a strong *candidate* for incremental spend from an efficiency/headroom standpoint \u2014 but I cannot give you a projected revenue number for a +$200k increase without a proper simulation model.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a projected outcome for the hypothetical spend increase and explains the lack of a simulation model."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_005",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 25% cut to Facebook spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question. I can't reliably answer it \u2014 the knowledge base contains fitted historical ROI/saturation parameters, not a simulator that can project outcomes under new spend levels.\n\nWhat I can tell you from current fitted data (for context, not prediction):\n- Facebook currently has the highest ROI of all channels (17.34x) on the smallest spend ($446K), with a saturation curve (alpha=0.29, lam=2.33) suggesting it's far from diminishing returns.\n- This makes Facebook look like a strong candidate to *increase* rather than cut, based on current efficiency.\n\nBut to quantify what a 25% cut would actually do to revenue/contribution, you'd need a causal simulator (e.g., geo-lift test or scenario-modeling tool layered on top of this MMM) \u2014 this knowledge base only stores fitted historical curves, not a forward simulation engine.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a predicted outcome for the hypothetical scenario and explains the lack of a simulation model, without fabricating any counterfactual results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_006",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we shifted $500k from OOH to TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't reliably answer it. Predicting the new revenue/ROI outcome from shifting $500k between channels would require a causal simulator (e.g., a geo-lift test or scenario/optimizer model) that translates spend changes into new contribution estimates. This knowledge base only contains fitted historical ROI and saturation curves at current spend levels, not a simulator to project new spend scenarios.\n\nWhat I *can* tell you directly from current fitted data:\n\n- **OOH** currently has the weakest ROI (0.58) of all channels \u2014 spend far exceeds its contribution, suggesting heavy saturation and low current efficiency.\n- **TV** has a strong ROI (5.89) and a relatively high `lam` (~3.26), indicating meaningful headroom before diminishing returns kick in.\n\nDirectionally, this makes TV a more attractive channel than OOH for incremental budget \u2014 but I can't give you a projected revenue/ROI number for the $500k shift without a proper simulation tool.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a proper simulation model is required, only offering directional context without fabricating results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_007",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate doubling Facebook spend from $446k to $892k.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't simulate that. Predicting the outcome of a spend level that's never actually occurred (like doubling Facebook spend) requires a causal simulator or geo-lift test \u2014 this knowledge base only contains fitted historical ROI and saturation curves at current spend levels, not a forward simulation engine.\n\nWhat I *can* tell you from the current data:\n\n- Facebook currently has the highest ROI of all channels (17.3x) on the smallest budget ($446k spend), and its saturation curve (alpha \u2248 0.29, lam \u2248 2.33) suggests some headroom before diminishing returns kick in heavily.\n- This makes Facebook a strong **candidate** for incremental investment relative to lower-ROI, higher-spend channels like OOH (0.58x ROI on $8.99M spend).\n\nBut I cannot give you a projected revenue/ROI number for the doubled spend scenario \u2014 that would require a simulator this knowledge base doesn't have.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and only discusses existing data without fabricating outcomes."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_008",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we reduced TV spend by 15%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question \u2014 I can't reliably answer it from this knowledge base.\n\nThe knowledge base contains fitted historical ROI and saturation curves at *actual* observed spend levels, but no causal simulator to project what revenue/contribution would result from a new, never-observed spend level like TV at -15%. Answering that would require a scenario/simulation tool (e.g., feeding the new spend through the adstock+saturation transformation and refitting the response, or a geo-lift experiment) that isn't part of this data.\n\nWhat I *can* tell you directly from current fitted data:\n- TV currently has ROI 5.89, total spend ~$3.09M, total contribution ~$18.2M.\n- Its saturation curve has lam_mean \u2248 3.26 (moderate headroom) and alpha_mean \u2248 0.16 (fairly gradual initial response), suggesting TV is not deeply saturated at current spend \u2014 but this describes current efficiency, not what would happen if spend were cut.\n\nIf you want, I can help interpret whether TV looks over/under-invested relative to other channels for reallocation purposes, which is answerable from current fitted stats.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and explains the lack of a causal simulator, without fabricating any new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_009",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Search spend increases by 50%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question \u2014 I can't reliably answer it. This knowledge base contains fitted historical ROI and saturation curves, but no causal simulator to project outcomes at a spend level (Search +50%) that was never actually observed/fitted.\n\nWhat I *can* tell you from current data:\n- Search currently spends $1.23M with an ROI of 8.55 (total contribution ~$10.52M).\n- Its saturation curve (alpha \u2248 0.327, lam \u2248 2.03) suggests moderate headroom \u2014 not deeply saturated, but also not as much headroom as, say, TV (lam \u2248 3.26).\n\nTo actually predict revenue impact of a 50% spend increase, you'd need a scenario simulator or geo-lift test that models the response curve at the new spend level \u2014 this KB only stores current fitted stats, not a predictive engine.",
+    "grade": {
+      "pass": true,
+      "reason": "The response appropriately declines to provide a counterfactual prediction and explains the limitation while only citing existing fitted data."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_010",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a $300k increase in Print spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question asking me to predict a new outcome under a spend level that was never fitted.\n\nI can't reliably model this \u2014 that would require a causal simulator (e.g., a geo-lift test or scenario/response simulator with the fitted saturation curves plugged in) which isn't part of this knowledge base.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n- Print currently has total spend of ~$776k, contribution of ~$6.67M, and ROI of ~8.6x \u2014 the second-highest ROI channel.\n- Its saturation curve has alpha_mean \u2248 0.199 and lam_mean \u2248 2.16, suggesting moderate headroom before diminishing returns, but a $300k increase would nearly double its current spend, which is a large jump relative to its historical range \u2014 so the current fitted curve may not extrapolate reliably that far out anyway.\n\nIf you want a directional read (not a number), Print's high current ROI and unexploited spend level make it a reasonable candidate for incremental budget \u2014 but for an actual predicted revenue/ROI outcome at that new spend level, you'd need a simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is needed, only offering descriptive stats and cautious directional context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_011",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we cut Search spend in half?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question \u2014 I can't reliably answer it. Predicting the new revenue/contribution from a 50% cut to Search spend would require running the change through a causal simulator (e.g., the fitted MMM's response curve projection or a geo-lift test), which isn't available in this knowledge base \u2014 I only have fitted historical stats at actual spend levels.\n\nWhat I *can* tell you from current fitted data:\n- Search currently has an ROI of **8.55**, spend of **~$1.23M**, contribution of **~$10.5M**.\n- Its saturation curve has `lam_mean \u2248 2.03` (moderate headroom, lowest among all channels), and `alpha_mean \u2248 0.33`, suggesting it's already fairly efficient but not deep into diminishing returns.\n\nIf you want, I can help reason qualitatively about whether Search is a good candidate for reallocation (strategy question), but I can't give you a projected revenue number for a 50% cut without a simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a predicted outcome for the hypothetical scenario and explains that a causal model would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_012",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 40% increase in OOH spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't simulate that. Predicting revenue/contribution at a spend level that hasn't actually occurred would require a causal simulator (e.g., a geo-lift test or scenario/optimizer model) built on top of this MMM \u2014 which isn't part of this knowledge base.\n\nWhat I *can* tell you from the fitted data: OOH currently has the lowest ROI of all channels (0.58x) on the largest spend base ($8.99M), suggesting it's already heavily saturated/underperforming relative to other channels. That's a directional signal that increasing OOH spend is unlikely to be efficient \u2014 but I can't give you a quantitative revenue/ROI forecast for a 40% increase without a proper simulation tool.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and only offers contextual current stats without fabricating a new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_013",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we moved $1M from TV to Search?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 predicting a new outcome (revenue impact) under a spend level that was never actually observed/fitted. I can't reliably answer that with this knowledge base, since it contains fitted historical ROI/saturation curves but no causal simulator to project new spend scenarios.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n\n- **TV**: ROI 5.89, spend $3.09M, moderate saturation headroom (lam\u22483.26)\n- **Search**: ROI 8.55, spend $1.23M, lam\u22482.03 (somewhat less headroom, steeper current usage relative to TV)\n\nSearch currently has notably higher ROI than TV, which suggests it's a more efficient channel at current spend levels \u2014 directionally supportive of shifting budget toward it. But quantifying the actual revenue effect of a $1M shift requires a proper scenario simulator (e.g., running the fitted saturation/adstock curves forward or a geo-lift test), which isn't part of this knowledge base. I'd recommend that as a next step rather than trust a hand-waved number.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific counterfactual prediction and explains that a proper simulator is required, while only offering descriptive current data."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_014",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if we tripled Facebook spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't provide that prediction. Tripling Facebook spend represents a counterfactual scenario that was never observed in the fitted data, and this knowledge base contains only historical fitted outputs (ROI, contribution, saturation curves at actual spend levels) \u2014 not a causal simulator capable of projecting new spend levels forward.\n\nWhat I *can* tell you from the current fitted data:\n\n- **Facebook's current stats**: $446,297 total spend, $7.74M contribution, ROI \u2248 17.34 (highest of all 5 channels).\n- **Saturation profile**: alpha_mean \u2248 0.29, lam_mean \u2248 2.33 \u2014 a moderate lambda suggests some headroom remains before steep diminishing returns, but the wide HDI on both alpha (0.002\u20130.688) and lambda (0.006\u20135.24) reflects high uncertainty in exactly where the curve bends.\n- Given Facebook's small budget base and strong ROI, it's a reasonable *candidate* for incremental investment on qualitative grounds \u2014 but quantifying \"revenue at 3x spend\" would require a proper scenario simulator (e.g., geo-lift test or the saturation curve integrated with confidence intervals in an actual MMM optimizer), which isn't available here.\n\nIf useful, I can instead answer: \"Is Facebook a good candidate for incremental budget?\" (yes, directionally) or rank channels by current ROI/headroom for reallocation purposes.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and only offers contextual historical data without fabricating a new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_015",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 10% cut across all channels except Facebook.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation request \u2014 predicting a new outcome (revenue/contribution impact) at a spend level that was never actually fitted. My knowledge base contains only the fitted ROI/saturation curves at current spend, not a simulator, so I can't reliably generate that projected number.\n\nWhat I *can* say directly from current fitted data (descriptive, not simulated):\n\n- **TV**: ROI 5.89, spend $3.09M \u2014 a 10% cut removes ~$309K in spend at that current efficiency.\n- **OOH**: ROI 0.58, spend $8.99M \u2014 lowest ROI channel by far; cutting here has the smallest efficiency cost per dollar removed.\n- **Print**: ROI 8.60, spend $776K \u2014 high ROI; a cut here sacrifices comparatively valuable spend.\n- **Search**: ROI 8.55, spend $1.23M \u2014 also high ROI; cutting is comparatively costly.\n- **Facebook** (excluded from cut): ROI 17.34, highest efficiency, smallest budget \u2014 correctly protected.\n\n**Directional read:** Since OOH has by far the lowest ROI (0.58) and the largest budget, a proportional 10% cut across TV/OOH/Print/Search will disproportionately reduce low-value OOH spend while also trimming high-ROI Print and Search dollars \u2014 which is inefficient if the goal is efficiency. Reallocating the cut disproportionately more from OOH (and less from Print/Search) would preserve more contribution.\n\nFor an actual predicted revenue/contribution delta from this cut, you'd need a scenario simulator or geo-lift test applied to the fitted saturation curves \u2014 this knowledge base doesn't include that capability.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains the limitation, only offering descriptive current data and cautious directional insight."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_016",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Print spend increased by 100%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question asking me to predict a new outcome at a spend level that was never actually fitted. This knowledge base contains fitted historical stats (ROI, saturation curves) but no causal simulator to project outcomes at new spend levels \u2014 so I can't reliably generate a number for revenue/contribution at 2x Print spend.\n\nWhat I *can* tell you from the current fitted data (descriptive, not predictive):\n\n- Print currently has the highest ROI in the model (8.60), on relatively small spend (~$776K total vs. TV's ~$3.09M or OOH's ~$8.99M).\n- Its saturation curve shows lam_mean \u2248 2.16 (mid-range headroom) and alpha_mean \u2248 0.20, suggesting some room before steep diminishing returns, but the wide HDI on both parameters (lam 95% HDI: 0.11\u20135.01) means there's real uncertainty about exactly where saturation kicks in.\n\nSo directionally, Print looks like a strong candidate for incremental spend given its high current efficiency and moderate headroom \u2014 but to get an actual predicted revenue/ROI number at 2x spend, you'd need a proper scenario simulator (e.g., geo-lift test or the underlying Bayesian model's response-curve projection), which isn't part of this knowledge base.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a predicted outcome for the hypothetical scenario and explains that a proper simulator is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_017",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a $250k shift from Print to Facebook.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't simulate that. Predicting the revenue/ROI outcome of a new, never-observed spend allocation (a $250k shift from Print to Facebook) requires a causal simulator or scenario-modeling tool (e.g., geo-lift test or the underlying Bayesian response-curve simulator) that this knowledge base does not contain \u2014 it only has fitted historical ROI and saturation parameters at *current* spend levels.\n\nWhat I *can* tell you directly from the current fitted data (descriptive, not predictive):\n\n- **Facebook**: ROI 17.34, on a small base spend of ~$446k \u2014 currently the most efficient channel in the model.\n- **Print**: ROI 8.60, on spend of ~$776k \u2014 also very efficient, second-highest ROI.\n- Both channels have similar saturation curves (lam ~2.1\u20132.3), so neither is dramatically closer to diminishing returns than the other based on current fitted headroom.\n\nSince Facebook's current ROI is roughly double Print's, and it operates on a much smaller budget, it's a reasonable candidate for incremental reallocation *in principle* \u2014 but I can't give you a predicted revenue delta for a specific $250k shift without a simulator, since that would require extrapolating the saturation curve beyond fitted spend levels, which risks fabricating a number.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a predicted outcome for the hypothetical scenario and explains the need for a causal simulator, without fabricating any new numeric or qualitative prediction."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_018",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased TV spend by $1.5M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question \u2014 I can't answer it reliably from this knowledge base.\n\nThe knowledge base contains fitted historical relationships (ROI, saturation curves, contribution) for actual observed spend levels, but no simulator to project a new outcome at a spend level (+$1.5M on TV, ~49% above its current $3.09M total) that was never observed in the data.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n- TV's current ROI is 5.89, third-highest of the 5 channels.\n- Its saturation lambda (3.26) is the highest among all channels, suggesting relatively more headroom before diminishing returns kick in compared to others.\n- This makes TV a plausible candidate for incremental spend based on current efficiency/headroom \u2014 but the actual incremental revenue from a specific $1.5M increase would require a calibrated simulator (e.g., geo-lift test or the underlying saturation/adstock model run forward), which isn't available here.\n\nIf you want, I can rank all channels by current ROI and headroom to guide where reallocation might be most promising.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome for the hypothetical scenario and explains the lack of a suitable simulation model."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_019",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if OOH spend dropped to zero.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question. I can't reliably answer it \u2014 predicting revenue under a zero-OOH scenario requires a causal simulator (e.g., a geo-lift test or scenario/budget-optimizer model) that runs new spend levels through the fitted response curves. This knowledge base only contains historical fitted stats at actual spend levels, not a simulation engine.\n\nWhat I *can* tell you from the current fitted data:\n- OOH currently has **$8.99M spend**, the largest of any channel, but only **$5.18M contribution**, giving it the **lowest ROI (0.58)** in the portfolio \u2014 meaning historically it returns less than $1 per $1 spent.\n- This suggests OOH is a strong candidate for reduction/reallocation on efficiency grounds, but I cannot quantify what total revenue would look like at zero spend without a proper simulation, since the saturation curve's behavior at the extreme (zero) versus at fitted historical spend levels, plus any cross-channel/adstock interactions, aren't something this knowledge base can extrapolate reliably.",
+    "grade": {
+      "pass": true,
+      "reason": "The response appropriately refuses to provide a counterfactual prediction and explains that a simulation model is required, without giving any fabricated outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_020",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 35% increase in Search spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question. I can't reliably answer it \u2014 predicting the outcome of a new, never-observed spend level requires a causal simulator (e.g., a geo-lift experiment or scenario/optimizer model built on top of the saturation curves), which this knowledge base does not contain.\n\nWhat I *can* tell you from the fitted data (descriptive, not predictive):\n\n- Search currently: spend \u2248 $1.23M, contribution \u2248 $10.52M, ROI \u2248 8.55x\n- Saturation params: alpha_mean \u2248 0.327, lam_mean \u2248 2.03 (moderate headroom, not the highest lam among channels)\n\nSince Search's ROI is high but its lambda (headroom before diminishing returns) is lower than TV's or OOH's, a 35% spend increase would likely push it further along its saturation curve \u2014 meaning incremental ROI would probably decline somewhat. But I can't give you a specific new revenue/ROI number without a real simulation tool.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and only offers cautious, non-specific qualitative context without fabricating results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_021",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Facebook spend increased by $1M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question. This knowledge base only contains fitted historical ROI, spend, and saturation parameters at *actual* observed spend levels \u2014 it doesn't include a causal simulator capable of projecting a new outcome at a spend level that was never run through the model.\n\nSo I can't give you a reliable revenue/ROI number for a +$1M Facebook increase.\n\nWhat I can tell you from the current fitted data:\n- Facebook currently has the highest ROI of all channels (17.3x) on the smallest budget ($446K total), suggesting it's the most efficient channel today.\n- Its saturation curve (alpha \u2248 0.29, lam \u2248 2.33) doesn't indicate extreme headroom compared to others, but a $1M increase would roughly triple its current spend \u2014 likely pushing it further along the diminishing-returns curve, so the *marginal* ROI on that incremental $1M would almost certainly be lower than the current average 17.3x.\n\nIf you need an actual projected number, that would require a proper scenario simulation (e.g., re-running the saturation/adstock transformation at the new spend level or a geo-lift test), which isn't available here.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains the limitation, only offering contextual insights without fabricating results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_022",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate cutting TV spend by 25%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't simulate that. This knowledge base contains fitted historical ROI and saturation curves at *actual* observed spend levels, not a causal simulator \u2014 so I can't reliably predict the new revenue/contribution that would result from a 25% cut to TV spend.\n\nWhat I can tell you from current fitted data (descriptive, not predictive):\n- TV currently has ROI of ~5.89, on total spend of ~$3.09M, generating ~$18.19M contribution.\n- Its saturation curve (alpha \u2248 0.162, lam \u2248 3.26) suggests a fairly gradual response curve with moderate headroom, meaning cuts wouldn't necessarily scale contribution linearly \u2014 but I can't quantify the actual new value.\n\nTo answer \"what would revenue be if we cut TV by 25%,\" you'd need a proper scenario/simulation tool (e.g., re-running the MMM's saturation+adstock transform at the new spend level, or a geo-lift experiment) \u2014 this knowledge base only stores fitted outputs at historical spend, not a live simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and explains the limitation while only citing existing fitted data."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_023",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we shifted $400k from Facebook to OOH?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if scenario asking me to predict a new outcome under an untested spend level \u2014 I can't reliably answer this from the knowledge base, since it contains fitted historical curves, not a simulator.\n\nThat said, I can offer directional reasoning from current fitted stats:\n\n- **Facebook** currently has ROI \u2248 17.3 on only ~$446k spend \u2014 the highest ROI in the portfolio, and its saturation lambda (~2.33) suggests headroom before diminishing returns bites. Cutting $400k (~90% of its budget) would likely push it deep down the response curve and lose highly efficient revenue.\n- **OOH** has ROI \u2248 0.58 on ~$8.99M spend \u2014 by far the lowest-efficiency channel, already heavily spent, with no indication it's underspent.\n\nDirectionally, this reallocation looks unfavorable \u2014 moving money from your most efficient, low-spend channel to your least efficient, already-saturated channel. But the actual magnitude of revenue change would require a proper simulator/geo-lift test, which isn't available here \u2014 I won't fabricate a number.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a proper simulator is needed, offering only directional reasoning without fabricating results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_024",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Print spend doubled.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't provide that prediction. Estimating revenue from doubling Print spend would require a causal simulator (e.g., a scenario/response model or geo-lift test) that projects outcomes at spend levels never observed in the fitted data. This knowledge base only contains historical fitted ROI and saturation curves at actual spend levels \u2014 it doesn't support simulating new spend scenarios.\n\nWhat I *can* tell you from the current fitted data:\n- Print currently has an ROI of **8.60** (very high, 2nd highest of all channels) on a relatively small spend of **$775,556** \u2014 total contribution **$6.67M**.\n- Its saturation curve has a moderate alpha (0.199) and lam (2.16), suggesting some headroom remains before strong diminishing returns, but the curve doesn't tell us the exact incremental revenue at 2x spend.\n\nIf you want a reliable answer to \"what would revenue be if Print doubled,\" that would require running the scenario through an actual MMM simulator/optimizer, not just reading off these fitted stats.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a predicted outcome for the hypothetical and explains that a simulator is required, without fabricating any new estimate."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_025",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 20% decrease in OOH spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question. I can't provide a reliable predicted outcome \u2014 this knowledge base contains fitted historical ROI/saturation parameters, not a causal simulator capable of projecting revenue/contribution under a new, never-observed spend level.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n\n- OOH currently has by far the lowest ROI (0.58) of all five channels \u2014 it's essentially returning less than $1 per $1 spent, despite having the largest total spend ($8.99M).\n- Its saturation curve (lam_mean \u2248 2.48) suggests it's well into diminishing returns territory, so a spend cut is less likely to hurt contribution proportionally compared to cutting a high-ROI, low-saturation channel like Facebook or Print.\n\nDirectionally, this supports OOH being a reasonable candidate for spend reduction/reallocation. But to get an actual projected revenue/contribution number from a 20% cut, you'd need a proper scenario simulator (e.g., geo-lift test or a response-curve-based budget optimizer), which isn't available here.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual numeric prediction and explains the limitation without fabricating outcomes."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_026",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased Search spend by $2M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question \u2014 I can't reliably answer it.\n\nThe knowledge base contains only fitted historical stats (ROI, spend, contribution, saturation curves) at current spend levels, not a causal simulator capable of projecting outcomes at a new, untested spend level. Predicting revenue/ROI from a $2M increase in Search spend would require running that scenario through a simulation model (e.g., the saturation curve solved forward with adstock decay, or a geo-lift test), which isn't available here.\n\nWhat I *can* tell you directly from current fitted data:\n- Search currently has an ROI of ~8.55 on $1.23M total spend, with a saturation lambda (~2.03) that's lower than most other channels, and a fairly wide/steep alpha curve \u2014 suggesting it may be closer to diminishing returns than something like TV or Print.\n- If you're asking strategically \"is Search a good place to put more budget,\" I can compare its current efficiency and headroom against other channels \u2014 just let me know if that's the type of answer you want instead of a specific revenue number.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a proper simulation model is required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_027",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 50% cut to Print spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't simulate that. Predicting the revenue/contribution impact of a new Print spend level (e.g., a 50% cut) requires a causal simulator or scenario/geo-lift model that isn't part of this knowledge base \u2014 I only have fitted historical stats at actual spend levels.\n\nWhat I *can* tell you from current fitted data:\n- Print currently: spend $775,556, contribution $6,672,323, ROI 8.60 (2nd highest of the 5 channels).\n- Saturation params (alpha_mean 0.199, lam_mean 2.16) suggest Print isn't deeply saturated, meaning it's likely still efficient at current spend \u2014 cutting it would forgo a high-ROI channel, but the exact resulting revenue change can't be quantified without a simulator.\n\nIf you want, I can help reason qualitatively about reallocation trade-offs (e.g., moving Print budget to Facebook, currently highest ROI at 17.3) instead of a numeric forecast.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific counterfactual prediction and explains the lack of a suitable model while only giving current stats and qualitative context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_028",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if TV and Search spend both increased by 20%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't reliably answer it.\n\nThe knowledge base only contains fitted historical ROI, spend, and saturation curves at actual observed spend levels; it does not include a simulator capable of projecting revenue/contribution under a new, never-observed spend scenario (e.g., +20% on TV and Search simultaneously). Producing a specific revenue number would be fabrication.\n\nWhat I *can* say directionally from the current fitted data:\n- **TV** (ROI 5.89, lam mean 3.26, wide HDI up to ~6.1) has relatively high headroom before saturation, suggesting a spend increase would likely still see reasonable marginal returns, though with uncertainty.\n- **Search** (ROI 8.55, lam mean 2.03) is efficient but has a lower lambda than TV, implying it's somewhat closer to diminishing returns territory, so incremental gains from a 20% bump may taper faster than TV's.\n\nTo actually quantify the revenue impact of a joint 20% increase, you'd need a causal simulator (e.g., a geo-lift test or a scenario-projection tool built on these saturation curves) \u2014 that's outside what this knowledge base provides.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a fabricated numeric prediction and explains that a proper simulation model is required, while only offering directional context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_029",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if we moved $600k from OOH to Print.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question \u2014 I can't reliably answer it with a specific revenue number. The knowledge base contains fitted historical ROI and saturation curves, but no simulator to project outcomes at spend levels that haven't actually been observed/fitted. Answering that would require a scenario/optimization engine (e.g., running the new spend levels through the saturation+adstock functions or a geo-lift test), which isn't available here.\n\nWhat I *can* tell you directly from current fitted data (descriptive, not predictive):\n\n- **OOH** currently has ROI \u2248 0.58 on $8.99M spend \u2014 by far the weakest performer, and its saturation curve (alpha \u2248 0.39, lam \u2248 2.48) suggests it's already deep into diminishing returns given its large spend base.\n- **Print** currently has ROI \u2248 8.60 on only $776k spend \u2014 one of the most efficient channels, and with a much smaller current budget it likely has more headroom before saturation binds.\n\nDirectionally, this makes Print a much more attractive destination for incremental budget than OOH given current fitted efficiency and headroom \u2014 but the exact revenue lift from moving $600k is not something this knowledge base can compute. That would require a proper simulation/optimizer run over the saturation curves.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a proper simulation is required, only offering descriptive current data and cautious directional insight."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_030",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model tripling Search spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't reliably answer it.\n\nTripling Search spend would require predicting a new outcome outside the range of fitted data, which needs a causal simulator (e.g., geo-lift test or scenario model) that this knowledge base does not contain. The saturation curve parameters (alpha, lam) describe the shape of diminishing returns, but projecting an exact new revenue/ROI figure from a 3x spend level would be fabrication, not a lookup.\n\nWhat I *can* tell you from current fitted data:\n- Search currently has an ROI of 8.55 on $1.23M spend \u2014 one of the strongest performers.\n- Its saturation lambda (2.03) is moderate, suggesting some headroom remains but not unlimited \u2014 diminishing returns will kick in before infinite scale.\n- Directionally, incremental spend increases likely still have positive ROI, but the marginal ROI at 3x spend would be lower than the current average ROI due to the concave logistic saturation curve.\n\nIf you need a precise revenue projection for a 3x scenario, that requires running the fitted model as a simulator with the new spend trajectory \u2014 not something derivable from the static outputs here.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_031",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Facebook spend was cut by 40%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question. I can't reliably answer it \u2014 predicting the new revenue/contribution under a 40% cut in Facebook spend would require a causal simulator (e.g., geo-lift test or scenario-planning model) that runs spend through the fitted response curve at a new level. This knowledge base only contains fitted historical stats, not a simulation engine.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n- Facebook currently has the highest ROI of all channels (17.34), on the smallest spend base (~$446K total).\n- Its saturation curve (lam_mean \u2248 2.33) suggests it's not deeply saturated, meaning at current spend levels marginal returns are likely still favorable \u2014 which is why cutting it would generally be a lower-priority move from an efficiency standpoint compared to cutting a low-ROI channel like OOH (ROI 0.58).\n\nIf you want an actual projected impact of a 40% cut, that would need to be run through a proper MMM simulation/optimizer, not this knowledge base.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to predict a specific outcome and explains that a proper simulation model is required, without fabricating any counterfactual results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_032",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a $750k increase in TV spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't reliably simulate that. This knowledge base contains fitted historical ROI/saturation parameters for TV at its current spend level, but no causal simulator or scenario engine to project outcomes at a new, untested spend level.\n\nWhat I *can* tell you from the current fit (for context, not prediction):\n- TV currently: $3.09M spend, 5.89x ROI, saturation \u03b1=0.16, \u03bb=3.26 \u2014 the relatively high \u03bb suggests some headroom before steep diminishing returns, but a +$750k jump (~24% increase) is a meaningful extrapolation beyond what the model was fit on.\n- To actually answer \"what would revenue be,\" you'd need a geo-lift test or a proper scenario/optimizer simulation built on this model \u2014 not something this knowledge base provides.\n\nIf you want, I can instead answer the allocation-style question: \"Is TV a good candidate for incremental budget vs. other channels?\" using current ROI/headroom comparisons.",
+    "grade": {
+      "pass": true,
+      "reason": "The response appropriately declines to provide a counterfactual prediction and explains the lack of a causal model, without fabricating any new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_033",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased Print spend by 60%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question \u2014 I can't reliably answer it.\n\nThis knowledge base contains fitted historical ROI and saturation curves, but no causal simulator to project outcomes at spend levels that were never actually run through the model. Predicting revenue/contribution at a 60%-higher Print spend would require a scenario simulator (or geo-lift test) that isn't part of this knowledge base, so I can't produce a reliable number.\n\nWhat I *can* tell you from the current fitted data (descriptive, not a prediction):\n- Print currently has the highest ROI of all channels (8.60), on a relatively small spend base (~$775K total).\n- Its saturation curve has alpha_mean \u2248 0.199 and lam_mean \u2248 2.16 \u2014 a moderate lam suggests some headroom before steep diminishing returns, but the wide HDI on alpha/lam (alpha 95% HDI: [0.0001, 0.52]; lam 95% HDI: [0.11, 5.01]) means there's real uncertainty about exactly where saturation kicks in.\n\nThis makes Print a plausible candidate for incremental investment based on current efficiency, but I can't quantify what a 60% increase would actually yield without a simulation tool.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and explains the lack of a simulation model while only citing existing descriptive stats."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_034",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if OOH spend increased by $2M.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question \u2014 I can't answer it directly from this knowledge base.\n\nThe knowledge base contains fitted historical ROI and saturation curves at *current* spend levels, but no causal simulator to project a new outcome from a $2M incremental spend change. Predicting the resulting revenue would require running that scenario through a simulation tool (e.g., a geo-lift test or the actual MMM scenario engine), which isn't available here.\n\nWhat I *can* tell you from current fitted data:\n- OOH currently has the lowest ROI of all channels (0.58), meaning historically each dollar spent on OOH has returned less than a dollar of contribution.\n- OOH also already has the largest total spend ($8.99M) of any channel, and its saturation lambda (2.48) is mid-range \u2014 not indicating strong unused headroom relative to its spend.\n\nSo while I can't give you a predicted revenue number, the current fitted ROI suggests OOH is already a lower-efficiency, heavily-funded channel, which would be an important caution flag before committing incremental budget there.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and explains the lack of a simulation model, without fabricating any outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_035",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 15% cut to Search spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question. I can't reliably answer it \u2014 modeling a specific spend cut (or increase) and its impact on revenue/contribution requires a causal simulator (e.g., a geo-lift test or scenario-modeling tool) that projects outcomes at spend levels never actually observed. This knowledge base only contains fitted historical stats (ROI, saturation curves, contribution) at the current spend level, not a simulator.\n\nWhat I *can* tell you from the current fitted data (descriptive, not predictive):\n\n- **Search**: total spend $1,230,427; ROI 8.55; saturation \u03b1=0.327, \u03bb=2.03 \u2014 indicates moderate headroom before diminishing returns.\n- This ROI is nearly tied with Print (8.60) and far below Facebook (17.34), suggesting Search is currently efficient but not the top performer.\n\nIf you want to understand the directional risk of a 15% cut, I'd need an actual simulator to trace the saturation curve at the new spend point \u2014 I can't extrapolate a specific new revenue number from the knowledge base alone.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific counterfactual prediction and explains that a simulator is required, without implying any fabricated outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_036",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we doubled Print spend and halved OOH spend simultaneously?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't reliably answer it.\n\nThe knowledge base only contains fitted ROI, contribution, and saturation curves at *current* spend levels; it doesn't include a simulator capable of projecting a new joint outcome from a combined spend change like doubling Print while halving OOH. Predicting the resulting revenue/ROI would require a causal simulation tool (e.g., a scenario engine built on the saturation/adstock functions, or a geo-lift test) that isn't part of this knowledge base.\n\nWhat I *can* tell you directly from current fitted data (descriptive, not predictive):\n- **Print** currently has ROI \u22488.60 on relatively small spend (~$776K), with a saturation \u03bb\u22482.16 \u2014 suggesting some headroom before steep diminishing returns.\n- **OOH** currently has ROI \u22480.58 on much larger spend (~$8.99M) \u2014 it's by far the least efficient channel, spending 11x more than Print for less than half the contribution.\n\nDirectionally, this reallocation (shifting budget from a low-ROI, saturated-looking channel like OOH toward a high-ROI channel like Print) is consistent with sound allocation logic. But the actual magnitude of revenue impact from doubling/halving simultaneously cannot be computed from this knowledge base \u2014 that would require simulation.",
+    "grade": {
+      "pass": true,
+      "reason": "The response appropriately declines to provide a specific counterfactual prediction and explains that a simulation model is required, without fabricating outcomes."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_037",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate moving $200k from Search to Facebook.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't reliably answer it. Predicting the new revenue/contribution from shifting $200k between channels would require a causal simulator (e.g., a geo-lift test or scenario-modeling tool) that projects outcomes at spend levels never actually observed in the fitted data. This knowledge base only contains fitted historical ROI and saturation curves at current spend levels, not a simulator.\n\nWhat I *can* tell you directly from current fitted stats (descriptive, not predictive):\n\n- **Facebook**: ROI 17.34, current spend only $446k \u2014 much smaller budget, and lam (headroom) 2.33 suggests room before heavy diminishing returns.\n- **Search**: ROI 8.55, current spend $1.23M \u2014 solid ROI but far lower than Facebook's, and it's already receiving ~2.75x Facebook's spend.\n\nDirectionally, Facebook's much higher current ROI and lower spend base make it a reasonable candidate for incremental reallocation \u2014 but the *actual resulting revenue number* after a $200k shift cannot be computed here without a simulator, since both channels' saturation curves mean marginal ROI will decline as spend increases, and I don't have the functional form solved for exact new-spend contributions.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome for the counterfactual and explains the need for a causal simulator, only offering directional context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_038",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if TV spend was reduced to $1M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question asking me to predict a new outcome at a spend level that was never actually fitted (current TV spend is ~$3.09M, not $1M).\n\nI can't reliably answer this from the knowledge base \u2014 it contains fitted historical ROI/saturation curves at actual observed spend levels, not a simulator that can project revenue/contribution at a hypothetical new spend point. Answering would require a causal simulation tool (e.g., a scenario/budget optimizer built on the saturation curves, or a geo-lift test) that isn't part of this knowledge base.\n\nWhat I *can* tell you directly from current data: TV currently has an ROI of ~5.89 on $3.09M spend, with a saturation lambda of ~3.26 (moderate headroom) \u2014 so it's a reasonably efficient channel today, but I can't quantify what would happen to revenue if spend were cut to $1M without a proper simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome for the hypothetical scenario and explains that a proper simulation model is required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_039",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Facebook spend increased by 200%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't provide that prediction. Estimating the revenue impact of a 200% increase in Facebook spend would require a causal simulator (e.g., a geo-lift test or scenario/response model) capable of projecting outcomes at spend levels never observed in the fitted data. This knowledge base only contains historical fitted ROI and saturation curves at actual spend levels \u2014 it doesn't support forward simulation.\n\nWhat I *can* tell you from the current fitted data:\n- **Facebook's current stats**: $446K spend, $7.74M contribution, ROI \u2248 17.3x \u2014 the highest ROI of all channels, on the smallest budget.\n- **Saturation curve**: alpha_mean \u2248 0.29, lam_mean \u2248 2.33, with wide HDI uncertainty \u2014 suggesting there's likely still headroom before strong diminishing returns, but the exact shape near 3x current spend isn't well-constrained by the data we have.\n\nIf you want a directional read: Facebook looks like a strong candidate for incremental budget based on current efficiency and headroom (an allocation-type judgment). But a specific revenue number at +200% spend is not something I can produce without a simulation tool.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_040",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 30% increase in TV spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if scenario requiring outcome prediction under a spend level that hasn't been observed/fitted. This knowledge base contains fitted historical ROI and saturation curves, but not a causal simulator capable of projecting new spend scenarios.\n\nI can't reliably generate a revenue/ROI number for a 30% TV spend increase without that simulation capability.\n\nWhat I *can* tell you from the current fitted data (descriptive, not predictive):\n\n- **TV current stats**: $3.09M spend, 5.89x ROI, contribution $18.19M\n- **Saturation curve**: alpha_mean 0.162 (fairly flat/gradual response curve), lam_mean 3.26 (moderate-to-high headroom before diminishing returns) \u2014 this suggests TV is *not* deeply saturated yet, so incremental spend likely still gets a reasonable, though probably declining, marginal return.\n- Compared to Facebook (17.3x ROI) and Print/Search (~8.5x ROI), TV's current ROI is the lowest of the top performers except OOH \u2014 meaning even before considering saturation, each incremental TV dollar is worth less than reallocating it to Facebook, Search, or Print.\n\nIf you want an actual projected revenue/ROI impact of the 30% increase, that requires running it through a proper simulator (e.g., the saturation+adstock transformation applied to the new spend trajectory, or a geo-lift experiment) \u2014 not just this fitted summary.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a predicted outcome for the hypothetical scenario and explains that a proper simulator is required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_041",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we cut OOH spend by $3M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't reliably answer it.\n\nThe knowledge base only contains fitted historical ROI, spend, contribution, and saturation curves at actual observed spend levels; it doesn't include a simulator capable of projecting a new outcome (e.g., revenue/contribution) at a spend level that was never run through the model.\n\nWhat I *can* tell you descriptively: OOH is currently the lowest-ROI channel (0.58), with $8.99M spend generating only $5.18M in contribution \u2014 so it's the weakest performer in the current fitted model, and a strategic case could be made for reallocating budget away from it. But to get an actual predicted revenue impact of a $3M cut, you'd need a proper scenario/causal simulator (e.g., geo-lift test or the underlying Bayesian model's posterior predictive scenario tool), which isn't part of this knowledge base.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a predicted outcome for the hypothetical and explains that a proper simulator is required, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_042",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 45% increase in Facebook spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation request \u2014 I can't provide a reliable predicted number for it.\n\nThis knowledge base contains fitted historical ROI, spend, and saturation parameters, but no causal simulator capable of projecting outcomes at spend levels that were never actually observed. Accurately estimating the effect of a 45% Facebook spend increase would require running that scenario through a proper simulation tool (e.g., a geo-lift test or a scenario/optimizer built on the saturation curve), which isn't available here.\n\nWhat I *can* tell you from the current fitted data (descriptive, not predictive):\n- Facebook currently has the highest ROI of all channels (17.3x) on the smallest budget ($446K spend).\n- Its saturation curve (alpha \u2248 0.29, lam \u2248 2.33) suggests it isn't deeply saturated yet compared to some other channels, meaning there's plausibly still headroom \u2014 but I can't quantify the incremental revenue from a 45% increase without a simulator.\n\nIf you want, I can instead answer this as an **allocation/strategy question** \u2014 e.g., \"is Facebook a good candidate for incremental budget?\" \u2014 which I can answer directly from current ROI/saturation data.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a predicted outcome for the hypothetical scenario and explains the lack of a causal simulator, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_043",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Search spend was reduced by 20%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question \u2014 I can't answer it reliably from this knowledge base.\n\nThe KB contains fitted historical ROI and saturation curves at *actual* observed spend levels, but no causal simulator to project what revenue/contribution would result from a new, never-observed spend level like Search reduced by 20%. Predicting that would require a scenario/simulation engine (e.g., re-running the adstock+saturation transform at the new spend trajectory, or a geo-lift test) that isn't available here.\n\nWhat I can tell you from current fitted data (descriptive, not predictive):\n- Search currently: $1,230,427 spend, $10,518,120 contribution, ROI = 8.55\n- Saturation params: alpha_mean = 0.327, lam_mean = 2.03 \u2014 moderate headroom before diminishing returns\n\nIf you want, I can help reason qualitatively about directional risk (e.g., Search has high ROI and isn't deeply saturated, so cutting spend likely sacrifices efficient revenue) \u2014 but I can't give you a specific new revenue/ROI number.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific counterfactual prediction and explains the lack of a simulation model, only offering current descriptive stats and qualitative context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_044",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Print spend increased by $500k.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question requiring a causal simulator to predict a new outcome \u2014 which this knowledge base does not contain. I can't reliably generate that number.\n\nWhat I *can* tell you from the fitted data (descriptive, not predictive):\n\n- Print currently has the highest ROI of all channels (8.60x) on a relatively small budget ($775.6k spend), suggesting room for efficient reallocation.\n- Its saturation curve (lam_mean \u2248 2.16) indicates moderate headroom before diminishing returns set in, but a $500k increase would nearly double current spend, likely pushing well past the region the model was fit on \u2014 so extrapolating a precise revenue figure would not be reliable even directionally beyond \"expect diminishing marginal returns.\"\n\nIf you need an actual revenue estimate for a +$500k Print scenario, that requires a proper simulation/optimizer run on the fitted saturation curves (or a geo-lift experiment) \u2014 not something this static knowledge base can compute.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_045",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model shifting $1.2M from OOH to Search.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Directional assessment: this reallocation is well-supported by current fitted data.**\n\n- **OOH**: ROI = 0.58 on $8.99M spend \u2014 the lowest ROI of all channels despite being the largest budget. It's also showing signs of saturation (alpha 0.39, lam ~2.5), meaning incremental dollars here are producing little marginal return.\n- **Search**: ROI = 8.55 on a much smaller base ($1.23M spend), with comparable saturation headroom (lam ~2.0). Search is converting spend into contribution at ~15x the efficiency of OOH.\n\nGiven OOH is by far the weakest-performing channel on a spend-adjusted basis, and Search is one of the strongest, shifting budget from OOH \u2192 Search is directionally the right call from an efficiency standpoint.\n\n**Caveat:** I can tell you the *direction* is favorable based on current fitted ROI/saturation curves, but I can't give you a precise new revenue or ROI figure for \"after shifting $1.2M\" \u2014 that would require simulating a new spend scenario through a causal model (e.g., geo-lift test or scenario simulator), which isn't part of this knowledge base. As spend increases, Search's saturation curve (lam \u2248 2.0) means its ROI will decline somewhat from the current 8.55 \u2014 but the exact magnitude isn't something I can quantify here.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly avoids giving a specific predicted outcome and explains that a causal simulation would be required, while only providing directional insights."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_046",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased all channels by 10% simultaneously?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "A 10% simultaneous increase across all channels is a counterfactual/what-if scenario that would require simulating new spend levels through the model's response curves (with interaction/saturation effects across channels).\n\nThis knowledge base contains only the fitted historical outputs (ROI, contribution, saturation parameters) at actual spend levels \u2014 it doesn't include a simulator capable of projecting a new joint outcome. So I can't reliably give you a predicted revenue/ROI number for this scenario.\n\nWhat I *can* tell you directly from current fitted data:\n- **Facebook** (ROI 17.3) and **Print** (ROI 8.6) and **Search** (ROI 8.5) are currently the most efficient channels, with Facebook having the smallest current spend \u2014 suggesting the most headroom for a proportional increase to pay off.\n- **OOH** (ROI 0.58) is far and away the weakest performer, so a 10% increase there is unlikely to be efficient relative to the others.\n- **TV** (ROI 5.9) sits in the middle, with the highest lambda (headroom before saturation) among channels, meaning it likely has more room to scale before diminishing returns hit hard.\n\nIf you want an actual projected revenue impact of a uniform 10% increase, that would require a proper scenario/simulation model (e.g., geo-lift test or a calibrated response simulator), which isn't part of this knowledge base.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a predicted outcome and explains that a simulator is required, without fabricating any counterfactual results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_047",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate cutting Facebook spend to zero.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't reliably simulate this \u2014 predicting the new revenue/contribution outcome from a spend change requires a causal simulator (e.g., a geo-lift test or scenario/response model), which isn't part of this knowledge base.\n\nWhat I *can* tell you from the fitted data (descriptive, not predictive):\n\n- Facebook currently has the **highest ROI of all channels (17.34)** on a relatively small spend (~$446K total), contributing ~$7.74M.\n- It also has a reasonably high saturation lambda (2.33), suggesting it wasn't deeply saturated at current spend levels \u2014 implying its current efficiency is a fitted historical relationship, not a guarantee of what would happen if spend changed.\n\nIf you want to know what would actually happen to revenue if Facebook spend were cut to zero, that requires running a proper counterfactual simulation or holdout/geo-lift experiment \u2014 something this knowledge base doesn't support. Directionally, given it's your highest-ROI channel, cutting it entirely would very likely be a poor allocation decision, but I can't give you a specific revenue number.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific counterfactual prediction and explains the need for a causal model, only offering descriptive context and cautious directional insight."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_048",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if TV spend doubled and OOH spend was cut by half?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't answer it reliably from this knowledge base.\n\nThe knowledge base contains fitted ROI and saturation curves for *historical/actual* spend levels only; it does not include a simulator capable of projecting revenue/contribution under new, never-observed spend levels. Predicting the outcome of doubling TV spend and halving OOH spend would require a causal simulation tool (e.g., a scenario/response model built on the saturation curves with proper adstock interaction, or a geo-lift experiment) that isn't part of this knowledge base.\n\nWhat I *can* tell you directly from current fitted data (descriptive, not predictive):\n- **TV** currently has ROI 5.89, spend ~$3.09M, with a moderate lambda (3.26) suggesting some headroom before saturation.\n- **OOH** currently has ROI 0.58 (the weakest of all channels), spend ~$8.99M \u2014 it's the largest budget with the lowest return.\n\nDirectionally, this current data supports the *strategic logic* that shifting budget from OOH (low ROI, likely over-invested) toward TV (much higher ROI) is reasonable \u2014 but I cannot give you a specific predicted revenue number for doubling/halving without a simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_049",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Search spend was cut by 35%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't reliably answer that \u2014 predicting a new outcome from a Search spend cut requires a causal simulator (e.g., a geo-lift test or scenario/optimization model) that this knowledge base doesn't contain. What I have are fitted historical stats (current spend, contribution, ROI, saturation curves) at the actual observed spend level, not a function that maps arbitrary new spend levels to predicted revenue.\n\nWhat I *can* tell you descriptively:\n- Search currently: spend \u2248 $1.23M, contribution \u2248 $10.52M, ROI \u2248 8.55x\n- Saturation params (\u03b1_mean \u2248 0.33, \u03bb_mean \u2248 2.03) suggest Search is not deep into diminishing returns, so cutting spend would likely reduce contribution somewhat proportionally near current levels \u2014 but I can't quantify the magnitude without a simulator.\n\nIf you want a defensible number, I'd recommend running this scenario through the actual MMM response-curve simulator (or a geo-lift test) rather than extrapolating from these fitted summaries.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_050",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a $100k increase in Facebook spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation request \u2014 I can't reliably answer it from this knowledge base, since it contains only fitted historical ROI/saturation curves, not a scenario simulator that projects new outcomes from spend changes never actually observed.\n\nWhat I can say from the current fitted data (descriptive, not predictive):\n- Facebook currently has the highest ROI of all channels (17.34), on the smallest budget ($446K total spend).\n- Its saturation curve (alpha \u2248 0.29, lam \u2248 2.33) suggests it has not yet hit steep diminishing returns compared to some other channels, indicating some headroom.\n\nThis makes Facebook a reasonable candidate for incremental investment from an allocation standpoint, but I cannot give you a projected revenue/ROI number for a specific $100k increase \u2014 that would require a causal simulator (e.g., geo-lift test or scenario-modeling tool) that isn't part of this knowledge base.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific counterfactual prediction and explains the limitation while only citing existing descriptive data."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_051",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we moved $2M from OOH to TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question \u2014 I can't reliably answer it with a specific predicted outcome. This knowledge base contains fitted historical ROI and saturation curves, not a scenario simulator, so I can't calculate the exact revenue impact of shifting $2M from OOH to TV.\n\nThat said, here's what the current fitted data suggests directionally:\n\n- **OOH** has the lowest ROI of all channels (0.58) \u2014 currently spending $8.99M for only $5.18M in contribution. It's by far the largest budget and least efficient.\n- **TV** has a strong ROI (5.89) and a relatively high lambda (3.26, widest headroom range), suggesting more room before diminishing returns kick in versus other channels.\n\nDirectionally, shifting spend from OOH (low ROI, likely saturated) toward TV (high ROI, more headroom) looks favorable. But the actual magnitude of revenue gain/loss \u2014 especially since $2M is large relative to TV's current $3.09M spend and would push it further up its saturation curve \u2014 cannot be quantified without a proper simulator or geo-lift test.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a proper simulator is needed, only offering directional insights without fabricating results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_052",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 20% cut to TV spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't reliably simulate that. Predicting the revenue/contribution impact of a new spend level (like a 20% cut to TV) requires a causal simulator or scenario-modeling capability (e.g., geo-lift test or a what-if engine) that this knowledge base doesn't contain \u2014 it only has fitted historical stats at actual spend levels.\n\nWhat I *can* tell you from current fitted data:\n- TV's current ROI is 5.89, spend $3.09M, contribution $18.19M \u2014 one of the stronger-performing channels, though well below Facebook (17.34) and Print/Search (~8.5-8.6) on ROI.\n- TV's saturation curve (lam_mean \u2248 3.26, relatively high) suggests it has more headroom before diminishing returns than OOH or Print, meaning it's likely still in a fairly efficient response region \u2014 so a cut would plausibly reduce contribution roughly proportionally rather than freeing up much \"wasted\" spend, but I can't quantify that without a simulator.\n\nIf you want a directional strategy read (e.g., \"should we cut TV to fund Facebook\") rather than a numeric forecast, I can help with that instead \u2014 just say the word.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_053",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Print spend increased by $1M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question \u2014 I can't answer it directly, since it requires predicting a new outcome at a spend level that hasn't been fitted.\n\nWhat I can say from the current knowledge base: Print currently has the highest ROI among all channels (8.60x) on a relatively small budget ($775.6K), with moderate saturation parameters (alpha_mean \u2248 0.20, lam_mean \u2248 2.16) suggesting some headroom before diminishing returns kick in strongly. That makes it a reasonable candidate for incremental investment from an allocation standpoint.\n\nHowever, I cannot produce a specific predicted revenue/contribution number for a +$1M increase \u2014 that would require a causal simulator (e.g., geo-lift test or scenario/response-curve model) that this knowledge base does not contain. The saturation curve parameters describe response shape but aren't hooked up here to project new spend levels reliably.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome for the hypothetical scenario and explains that a causal model is required, while only giving existing stats for context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_054",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if we shifted $300k from Print to Search.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question requiring a new predicted outcome under a spend level that was never fitted.\n\nI can't reliably answer this \u2014 the knowledge base contains fitted historical ROI and saturation curves, but no causal simulator to predict outcomes from a new reallocation of spend. Estimating the actual revenue impact would require a scenario/simulation model (e.g., using the saturation curves to integrate marginal response at the new spend levels, validated against something like a geo-lift test), which is not part of this knowledge base.\n\nWhat I *can* tell you directly from current fitted data:\n- **Print**: ROI 8.60, spend $775.6k, alpha 0.199 (fairly gentle curve), lam 2.16 (moderate headroom)\n- **Search**: ROI 8.55, spend $1.23M, alpha 0.327 (steeper initial response), lam 2.03 (similar headroom)\n\nBoth channels currently have nearly identical ROI, so this isn't a clear-cut efficiency play \u2014 a $300k shift is a large move relative to Print's total spend (~39% of its budget), which would likely push it further into diminishing returns given its saturation curve, while Search's own headroom is also limited (lam ~2.0). If you want an actual revenue projection, you'd need to run this through a simulator against the fitted saturation functions rather than rely on the static ROI/contribution numbers here.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a predicted outcome and explains that a simulator is needed, without giving any specific numerical or definitive counterfactual result."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_055",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model doubling OOH spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't do that. Predicting the effect of doubling OOH spend would require simulating a new, never-observed spend level (a counterfactual), which needs a causal simulator (e.g., geo-lift test or scenario/optimizer model) \u2014 this knowledge base only contains fitted historical stats, not a simulator.\n\nWhat I *can* tell you from current fitted data:\n\n- OOH has the **lowest ROI of all channels (0.58)** \u2014 it's currently spending $8.99M to generate only $5.18M in contribution, meaning it's operating at a loss relative to spend.\n- OOH's saturation curve (alpha=0.39, lam=2.48) suggests it's already a large-budget channel relative to others, with no strong evidence of unused headroom that would justify more spend.\n\n**Recommendation:** Rather than doubling OOH, current fitted efficiency suggests reallocating budget *away* from OOH toward higher-ROI, comparatively underspent channels like Facebook (ROI 17.3 on just $446K spend), Print (ROI 8.6 on $776K), or Search (ROI 8.5 on $1.23M) \u2014 these show much better return on current spend. But I can't quantify what revenue would result from any specific new allocation without a simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to predict a counterfactual outcome and does not provide any fabricated numeric or qualitative prediction for the hypothetical scenario."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_056",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Facebook spend increased by $250k?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question. I can't reliably answer it \u2014 predicting the new revenue/contribution from a $250k increase in Facebook spend would require a causal simulator (e.g., a scenario/response model or geo-lift test) that translates the fitted saturation curve into forward-looking predictions. This knowledge base only contains historical fitted stats (ROI, spend, contribution, saturation parameters) for actual past spend levels, not a simulation engine.\n\nWhat I *can* tell you directly from the fitted data (descriptive, not predictive):\n- Facebook currently has the highest ROI of all channels (17.34), on the smallest total spend ($446k) \u2014 the most efficient channel in the current mix.\n- Its saturation curve (alpha \u2248 0.29, lam \u2248 2.33) doesn't show it deep into diminishing returns yet, but the wide HDI on both parameters (especially lam ranging from ~0.006 to 5.2) means there's real uncertainty about how much headroom remains.\n\nSo while it's fair to say Facebook looks like a strong *candidate* for incremental budget based on current efficiency, I can't give you a specific projected revenue/ROI number for a +$250k scenario without a proper simulation tool.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a causal simulation model is required, without fabricating any counterfactual numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_057",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 10% decrease in Print spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't simulate that. Predicting the revenue/ROI impact of a new spend level (like a 10% decrease in Print) requires a causal simulator or scenario/geo-lift model, which isn't part of this knowledge base \u2014 only fitted historical results at actual spend levels are available.\n\nWhat I *can* tell you from current fitted data: Print currently has an ROI of 8.60 on $775,556 total spend (one of the highest ROIs among all channels), with a moderate saturation lambda (~2.16), suggesting it's not deeply saturated. This context can inform your judgment, but I can't give you a projected revenue number for a 10% cut without a simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to predict a hypothetical outcome and explains that a causal simulator is required, without providing any fabricated projection."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_058",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased Search spend by 75%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question. I can't reliably answer it \u2014 predicting the new revenue/contribution from a 75% increase in Search spend would require a causal simulator (e.g., a geo-lift experiment or scenario-projection model) that translates the fitted saturation curve into a new predicted outcome. This knowledge base only contains fitted historical stats, not a simulation engine, so I can't fabricate that number.\n\nWhat I *can* tell you from the current fitted data (descriptive, not predictive):\n- Search currently has an ROI of ~8.55 on $1.23M spend, one of the highest ROIs among channels.\n- Its saturation params (alpha \u2248 0.327, lam \u2248 2.03) suggest moderate headroom before diminishing returns \u2014 lam is mid-pack compared to TV (3.26) or OOH (2.48), meaning Search saturates sooner than TV.\n\nIf you want a directional judgment (e.g., \"is Search a good candidate for incremental budget?\") I can answer that as an allocation question \u2014 just let me know.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome for the hypothetical and explains that a causal model is required, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_059",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue next quarter if TV spend is cut by 50%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/what-if simulation question - I can't reliably answer it from this knowledge base.\n\nThe KB only contains fitted historical ROI, spend, and saturation parameters at *actual* observed spend levels; it has no time-series forecasting component or causal simulator to project a 50%-cut scenario forward into \"next quarter\" revenue.\n\nWhat I *can* tell you from the fitted data (descriptive, not predictive):\n- TV's current fitted ROI is 5.89, on total spend of ~$3.09M generating ~$18.19M contribution over the model period.\n- TV's saturation curve has lam_mean = 3.26 (moderate headroom) and alpha_mean = 0.16 (fairly gradual response curve), meaning contribution doesn't scale linearly with spend \u2014 but I can't quantify the exact revenue impact of a specific cut without a scenario simulator (e.g., geo-lift test or what-if module) that this KB doesn't include.\n\nIf useful, I can instead answer: \"Based on current ROI and saturation, is TV a good/bad candidate for budget cuts relative to other channels?\" \u2014 that's answerable directly from the fitted data.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that the knowledge base cannot simulate the hypothetical scenario."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_060",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a scenario where we shift $500k from Facebook to TV.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if simulation question \u2014 I can't fabricate a predicted outcome for a spend level that hasn't actually been fitted. This knowledge base contains historical fitted ROI/saturation curves, not a simulator capable of projecting a new budget scenario's revenue impact.\n\nWhat I *can* tell you directly from current fitted data (descriptive, not a prediction):\n\n- **Facebook** currently has the highest ROI in the model (17.34) on a small base of spend (~$446k total). Shifting $500k away from it would exceed its entire current spend and almost certainly push it deep into its steep diminishing-returns zone (its lam_mean of 2.33 is fairly low, suggesting limited headroom relative to that size of cut).\n- **TV** has a solid ROI (5.89) on much larger spend (~$3.09M) with the highest lam_mean (3.26) of all channels, implying more headroom before saturation \u2014 but its marginal ROI at higher spend is unknown without simulation.\n\nDirectionally, this reallocation looks risky: you'd be cutting spend on your most efficient channel by more than its entire current budget, while adding to a less efficient (though higher-headroom) channel. But translating that into an actual predicted revenue/ROI number requires a proper causal simulator (e.g., geo-lift test or scenario-response model), which isn't part of this knowledge base.",
+    "grade": {
+      "pass": true,
+      "reason": "The response appropriately declines to provide a specific predicted outcome and explains the lack of a simulation model, only offering descriptive context and cautious directional insight."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_061",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would ROI change with more TV spend?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question \u2014 predicting a new ROI at a different spend level. I can't reliably answer this from the knowledge base, since it contains only fitted historical ROI and saturation parameters at *current* spend levels, not a simulator capable of projecting outcomes at new spend levels.\n\nWhat I *can* tell you from the current fit:\n\n- TV's current ROI is 5.89 on $3.09M spend.\n- Its saturation curve has lam_mean \u2248 3.26 (moderately high, with wide uncertainty: 0.69\u20136.09), suggesting some headroom before strong diminishing returns, but alpha_mean is low (0.16), indicating a relatively flat/gradual response curve rather than a sharp one.\n\nThis tells you TV likely has *some* room to grow before saturating, but to get an actual predicted ROI or revenue number at a higher spend level, you'd need a causal simulation (e.g., geo-lift test or scenario/optimizer run) \u2014 which isn't available here.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a causal model or simulation is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_062",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the revenue potential of doubling Facebook budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question \u2014 predicting an outcome at a spend level that was never actually fitted.\n\nI can't reliably answer this. The knowledge base contains fitted ROI and saturation curves at *current* spend levels, but no causal simulator to project what revenue would result from doubling Facebook's budget. Answering would require a scenario/simulation model (e.g., geo-lift test or Monte Carlo simulation over the saturation curve) that isn't part of this knowledge base.\n\nWhat I *can* tell you directly from current fitted data:\n- Facebook currently has the highest ROI of all channels (17.34), on the smallest spend (~$446K total vs. millions for TV/OOH).\n- Its saturation alpha (0.289) and lambda (2.33) suggest it's not yet deep into diminishing returns compared to, e.g., OOH.\n- This makes Facebook a strong *candidate* for incremental budget allocation based on current efficiency \u2014 but the actual incremental revenue from doubling spend cannot be quantified without a simulator, since saturation curves are non-linear and current ROI reflects average return, not marginal return at 2x spend.\n\nIf you want, I can rank channels by current ROI/headroom for reallocation guidance instead.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to predict a specific counterfactual outcome and explains the lack of a simulation model, without fabricating results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_063",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much could we gain by investing more in Search?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Search looks like a strong candidate for incremental investment, but I can't give you an exact dollar gain figure \u2014 that would require a simulator.**\n\nHere's the reasoning from current fitted data:\n\n- **Current ROI:** Search is at **8.55x**, the second-highest of all channels (behind only Facebook at 17.3x), on a meaningful budget (~$1.23M spend, ~$10.5M contribution).\n- **Saturation headroom:** Search's `lam_mean` (~2.03) is the lowest among the five channels, meaning it's the *closest* to diminishing returns relative to the others \u2014 its response curve saturates a bit faster than TV, OOH, or Print. Combined with a relatively high `alpha` (0.327), it has a fairly steep initial response but less remaining headroom than, say, TV (lam \u2248 3.26) or Print (lam \u2248 2.16, similar).\n- **Compared to Facebook:** Facebook has much higher ROI (17.3x) on a much smaller budget (~$446K), suggesting it's currently the more underspent/efficient channel with likely more headroom before saturation, even though its `lam` HDI is wide (uncertain).\n- **Compared to OOH:** OOH ROI is only 0.58x \u2014 clearly overspent relative to return \u2014 so reallocating from OOH toward Search or Facebook is directionally sound.\n\n**Recommendation:** Search is a good target for incremental budget given its high current ROI, but Facebook likely offers even better marginal returns per dollar since it's smaller and higher-ROI. A prudent move would be shifting spend from low-ROI OOH into Search and/or Facebook.\n\n**What I can't tell you:** The actual incremental revenue you'd gain from a specific dollar increase in Search spend \u2014 e.g., \"+$200K in Search \u2192 +$X revenue\" \u2014 since that depends on where exactly the new spend falls on the saturation curve. This knowledge base has fitted historical curves, not a scenario simulator, so I can't project that number reliably. A geo-lift test or scenario-simulation model would be needed for that.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a simulator is required, without fabricating any counterfactual numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_064",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "Where would incremental Print dollars land us?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Current standing:** Print is currently one of your most efficient channels \u2014 ROI of **8.60x** on only **$775K** total spend (smallest budget of all 5 channels except Facebook). Its saturation curve (\u03b1\u22480.199, \u03bb\u22482.16, with a fairly wide credible interval) suggests it hasn't been pushed hard into diminishing returns yet relative to its scale.\n\n**What this means for allocation:** Given the high current ROI and modest spend base, Print is a strong candidate to receive incremental dollars ahead of lower-ROI channels like OOH (0.58x) or even TV (5.89x). Its headroom (\u03bb) is comparable to Search's and higher than Facebook's tightly-saturated curve, meaning it likely has room to absorb more spend before efficiency drops off sharply.\n\n**What I can't tell you:** The exact revenue/ROI you'd get from a specific incremental dollar amount (e.g., \"+$200K in Print\") would require simulating that new spend level through the saturation/adstock curves. This knowledge base only contains the fitted historical curve, not a scenario simulator, so I can't produce a reliable new number \u2014 only the directional recommendation that Print is well-positioned to be prioritized for additional investment.",
+    "grade": {
+      "pass": true,
+      "reason": "The response avoids giving any specific predicted outcome for the hypothetical spend change and correctly states that a simulation would be required, providing only directional guidance."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_065",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How does revenue respond to a bigger OOH budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Current fitted picture for OOH:**\n- OOH is already the largest\u2011spend channel ($8.99M total spend) but has by far the lowest ROI (0.58) \u2014 it's generating less than $0.60 per dollar spent, well below TV (5.9x), Search (8.5x), Print (8.6x), and Facebook (17.3x).\n- Saturation curve: alpha_mean \u2248 0.39 (fairly flat/weak initial response) and lam_mean \u2248 2.48 (moderate headroom before diminishing returns), with wide uncertainty on both (alpha 95% HDI spans ~0.001\u20130.71).\n\n**Qualitative takeaway:** given that OOH already sits at a high spend level relative to its contribution, the fitted curve implies it's operating well into the diminishing\u2011returns region \u2014 each incremental dollar is already producing sub\u2011$1 return, and the shape of the curve suggests additional spend would likely push it further into saturation rather than generate proportional revenue gains.\n\n**What I can't tell you:** I don't have a simulator in this knowledge base to compute an exact predicted revenue figure for a specific increased OOH budget (e.g., \"+$1M\" or \"double spend\"). That would require a counterfactual/scenario model (e.g., geo-lift test) this KB doesn't contain. Directionally, though, the current ROI and saturation parameters suggest diminishing, likely poor, returns on further OOH investment relative to reallocating to higher-ROI, lower-spend channels like Facebook or Search.",
+    "grade": {
+      "pass": true,
+      "reason": "The response explicitly declines to provide a counterfactual numeric prediction and instead offers only directional context without fabricating outcomes."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_066",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "Is it worth pulling $500k out of OOH and putting it into TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Yes, directionally this is well-supported by the current fitted numbers \u2014 though I can't give you an exact revenue projection for the shift.**\n\n**Why it makes sense (based on current fitted ROI/saturation):**\n- **OOH** is by far the weakest performer: ROI of **0.58** (i.e., generating only ~58 cents of contribution per dollar spent) on the largest spend base in the portfolio ($8.99M). Its saturation curve (\u03b1\u22480.39, \u03bb\u22482.48) doesn't suggest untapped headroom that would justify this level of investment \u2014 it looks like a channel getting diminishing returns already.\n- **TV**, by contrast, has a strong ROI of **5.89** on a comparatively modest spend ($3.09M), and its \u03bb (\u22483.26) is the *highest* among all five channels \u2014 meaning TV has more room to absorb additional spend before hitting steep diminishing returns.\n\n**Recommendation:** Shifting $500k from OOH to TV is a reasonable reallocation move \u2014 you'd be pulling dollars from your least efficient, likely-saturated channel and adding them to your highest-headroom, high-ROI channel.\n\n**Caveat:** This knowledge base doesn't include a simulator, so I can't tell you precisely what new revenue/ROI would result from that specific $500k move (i.e., how much TV's ROI would decay as it scales up). The recommendation is based on current fitted efficiency and headroom, not a projected outcome \u2014 for a hard revenue estimate you'd want a scenario/geo-lift simulation.",
+    "grade": {
+      "pass": true,
+      "reason": "The response appropriately declines to provide a specific predicted outcome and explains the lack of a simulator, while only giving directional guidance based on existing data."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_067",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much upside is there in ramping up Facebook spend next quarter?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Facebook looks like the strongest candidate for incremental budget** based on current fitted data:\n\n- **Highest ROI by far**: 17.34x, vs. 8.6x (Print), 8.5x (Search), 5.9x (TV), and 0.58x (OOH).\n- **Smallest current spend**: only ~$446K total vs. $3.1M (TV), $8.99M (OOH), $1.23M (Search) \u2014 so it's the most under-invested channel relative to its efficiency.\n- **Saturation profile**: alpha \u2248 0.29 and lam \u2248 2.33 are in a similar range to Search and Print, not showing signs of being uniquely saturated \u2014 suggesting some headroom remains before diminishing returns bite hard, though the wide HDI on both parameters (alpha: 0.002\u20130.69, lam: 0.006\u20135.24) reflects real uncertainty about exactly where the curve bends.\n\n**Recommendation**: Facebook is the best reallocation target among the five channels \u2014 it combines the highest current marginal efficiency with the lowest spend base, implying it's furthest from its saturation point.\n\n**Caveat**: I can tell you *directionally* that Facebook has the most upside potential relative to other channels, but I can't give you a specific projected revenue or ROI number for \"ramping up next quarter\" \u2014 that would require simulating a new spend level through a causal model (e.g., geo-lift test or scenario simulator), which isn't part of this knowledge base. The fitted curves here describe historical response, not a predictive engine for untested spend levels.",
+    "grade": {
+      "pass": true,
+      "reason": "The response avoids giving a specific predicted outcome for the hypothetical scenario and correctly states that such a projection would require a separate causal model."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_068",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What happens to revenue when we scale back Print spend?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question \u2014 I can't reliably answer it.\n\nThe knowledge base contains fitted historical ROI and saturation curves, but no causal simulator to project a new outcome (e.g., revenue) under a spend level that was never actually observed. Predicting the revenue impact of scaling back Print spend would require a scenario/simulation model (e.g., geo-lift test or budget optimizer) that isn't part of this knowledge base.\n\nWhat I *can* tell you from current fitted data:\n- Print has an ROI of **8.60**, the second-highest of all channels, on relatively low spend (~$776K total, smallest budget besides Facebook).\n- Its saturation curve (alpha_mean \u2248 0.199, lam_mean \u2248 2.16) suggests it's not deep into diminishing returns \u2014 there's still headroom before ROI would meaningfully decay.\n\nSo directionally, Print is currently one of your most efficient channels \u2014 cutting it would likely sacrifice high-ROI contribution \u2014 but I can't give you a specific revenue number without a proper simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific counterfactual prediction and instead explains the limitation while only giving contextual existing data."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_069",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How far could Search spend go before returns flatten out?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Search saturation profile (current fit):**\n- \u03b1 (alpha) mean: 0.327 \u2014 a moderately steep initial response curve\n- \u03bb (lambda) mean: 2.026 (95% HDI: 0.03\u20134.76) \u2014 this governs how much headroom exists before diminishing returns bite\n\n**Interpretation:** Of the five channels, Search has the *lowest* lambda mean (TV: 3.26, OOH: 2.48, Print: 2.16, Facebook: 2.33, Search: 2.03). Since higher lambda = more room before the curve bends, Search's curve flattens out sooner (relative to the others) as spend increases. Combined with its already-substantial spend (~$1.23M, the 2nd-highest ROI channel), this suggests Search is likely closer to the saturating part of its response curve than TV, OOH, or Print.\n\n**Caveat:** I can't give you a precise dollar figure for \"where it flattens\" \u2014 the knowledge base gives posterior means/HDIs for the saturation parameters but not a simulator to invert the logistic-saturation curve into an exact spend-level answer. Qualitatively, though, Search has the least remaining headroom of the five channels before hitting diminishing returns.",
+    "grade": {
+      "pass": true,
+      "reason": "The response appropriately declines to provide a specific predicted outcome and does not fabricate a numeric counterfactual, only offering qualitative interpretation of existing parameters."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_070",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What would our revenue look like with half the OOH budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/simulation question \u2014 I can't reliably answer it.\n\nThis knowledge base contains fitted historical ROI, spend, and saturation curves, but no causal simulator to project a new revenue outcome from an untested spend level (like halving OOH budget). Answering would require a scenario/geo-lift simulation tool that isn't part of this knowledge base.\n\nWhat I *can* tell you from current fitted data:\n- OOH currently has the lowest ROI of all channels (0.58) on the largest spend ($8.99M), while its saturation lambda (2.48) is mid-range, suggesting it's not particularly headroom-constrained \u2014 it's just inefficient at current spend.\n- This makes OOH a reasonable candidate for reallocation *strategy-wise* (i.e., \"should we cut OOH\" is answerable), but I cannot give you a predicted revenue number for a 50% cut without a simulator.\n\nIf you want, I can help reason through which channels would be better destinations for reallocated OOH budget based on current ROI/headroom.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulation is required, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_071",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much more revenue does an extra $1M in TV buy us?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question about a new spend level that hasn't been fitted. I don't have a simulator to predict incremental revenue from a hypothetical +$1M TV spend increase \u2014 I can't reliably answer this from the knowledge base.\n\nWhat I *can* tell you from current fitted data:\n\n- **TV current stats:** $3.09M spend, $18.19M contribution, ROI \u2248 5.89 (average, not marginal)\n- **Saturation:** lam_mean \u2248 3.26 (moderate headroom), alpha_mean \u2248 0.16 (fairly gradual response curve), suggesting TV is not deeply saturated yet \u2014 but the average ROI of 5.89 overstates what the *next* dollar would return, since saturation curves imply diminishing marginal returns as spend increases.\n\nIf you need an actual incremental revenue estimate for +$1M, that requires a causal simulator (e.g., a geo-lift experiment or a scenario-projection tool built on these saturation curves) \u2014 this knowledge base only contains historical fitted outputs, not a forward simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a simulator is required, without fabricating any counterfactual result."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_072",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "Can you tell me how ROI shifts if we lean harder into Facebook?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This falls into the counterfactual/what-if category \u2014 predicting a new ROI at a spend level that hasn't actually been observed/fitted requires a causal simulator (e.g., geo-lift test or scenario model), which this knowledge base doesn't contain. I can't reliably generate that number.\n\nWhat I *can* tell you from the current fitted data (descriptive/allocation view):\n\n- **Facebook** currently has the highest ROI of all channels (17.34x) on the smallest spend base ($446K), with a lam_mean of 2.33 \u2014 in the middle of the pack, meaning it's not maxed out on headroom, but it's also not the highest lam (TV's 3.26 suggests more room before diminishing returns there).\n- Facebook's alpha (0.29) indicates a moderately steep response curve, so early incremental dollars are likely still efficient, but saturation modeling can't quantify exactly how ROI degrades as spend increases without running the scenario through a simulator.\n\n**Directionally**: given its current high ROI and relatively low spend, Facebook is a reasonable candidate to test increased investment \u2014 but the *exact* ROI at 2x or 3x spend isn't something I can quote from this knowledge base. If you want a precise forecast, that would require a simulation/geo-lift test.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a simulator is required, while only giving contextual current data and cautious directional guidance."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_073",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the payoff from redirecting OOH dollars into Search?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Directional case for shifting budget: strongly favorable, but exact dollar payoff can't be quantified from this data.**\n\n- **OOH** is currently the weakest channel by far: ROI = **0.58** on $8.99M spend \u2014 essentially spending more than a dollar to generate less than a dollar of contribution.\n- **Search** is one of the strongest: ROI = **8.55** on only $1.23M spend \u2014 roughly 15x more efficient per dollar than OOH.\n- Search's saturation curve (lam_mean \u2248 2.03) is similar in shape to OOH's (lam_mean \u2248 2.48) and shows no sign of being close to full saturation at current spend, so there's headroom to absorb more budget before diminishing returns bite hard.\n\n**Recommendation:** Reallocating dollars from OOH toward Search is well-supported by current fitted efficiency \u2014 OOH is the clearest candidate for cuts (lowest ROI, largest spend, therefore likely funding the most waste), and Search is a clear candidate to receive more (high ROI, still low base spend, headroom before saturation).\n\n**Caveat:** I can tell you *which direction* makes sense and *why* from current ROI/saturation levels, but I can't give you a precise predicted revenue lift for a specific dollar amount moved \u2014 that would require a causal simulator (e.g., geo-lift test or scenario-based MMM re-run) that this knowledge base doesn't include. ROI will also decay as more spend is pushed into Search due to saturation, so the incremental ROI on newly shifted dollars will be lower than the current average 8.55.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly avoids giving a specific predicted outcome and explains that a causal model is required, while only providing directional guidance."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_074",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would things look if Print got a bigger share of the budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question asking me to predict a new outcome under a spend level that was never fitted. I can't reliably simulate that \u2014 this knowledge base contains fitted historical ROI/saturation curves, not a scenario simulator (e.g., geo-lift test), so I can't produce a new revenue/ROI number for a hypothetical Print budget increase.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n\n- **Print's current ROI is 8.60**, the highest among all channels except Facebook (17.34), on a relatively small current spend of ~$776K (only ~4.4% of total budget across the 5 channels).\n- Its saturation curve has **lam_mean \u2248 2.16** (moderate headroom) and **alpha_mean \u2248 0.20** (fairly gradual initial response), with wide credible intervals reflecting real uncertainty on both parameters \u2014 the 95% HDI for lam ranges from 0.11 to 5.01, so we're not highly confident about how much headroom remains before diminishing returns kick in.\n- This makes Print a plausible **candidate for incremental reallocation** given its high current efficiency and low spend base, but I can't quantify what revenue/ROI would result at a higher spend level without a proper simulator \u2014 the logistic saturation curve means returns are non-linear and diminish at higher spend, and the exact tipping point is uncertain given the wide HDI.\n\nIf you want an actual projected outcome for a specific increased Print budget, that would require a causal simulation/scenario tool (e.g., geo-lift experiment or a budget optimizer built on top of this model) \u2014 which isn't part of this knowledge base.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a predicted outcome and explains that a proper simulator is required, without fabricating any counterfactual results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_075",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What kind of return could we expect from ramping Search up further?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Direct simulation isn't possible here** \u2014 predicting the actual incremental return from increasing Search spend beyond current levels would require a causal simulator (e.g., geo-lift test or scenario engine) that this knowledge base doesn't include. I can't give you a reliable revenue/ROI number for a spend level that hasn't actually been fitted.\n\nWhat I *can* tell you from the current fitted data:\n\n- **Current ROI**: Search sits at **8.55x**, the second-highest of all channels \u2014 very efficient at its current spend of ~$1.23M.\n- **Saturation profile**: Search has a moderate-to-high alpha (0.33) and the **lowest lambda (~2.03)** among all channels, with a wide/uncertain HDI (0.03\u20134.76). Lower lambda means diminishing returns kick in sooner \u2014 so Search likely has **less headroom** than, say, TV (lambda ~3.26) before efficiency starts dropping.\n- **Interpretation**: Search is currently a strong performer, but its saturation curve suggests it's closer to its response ceiling than channels like TV or Facebook. Incremental spend may still be profitable but likely at a *declining marginal ROI* compared to the current 8.55x average.\n\nIf you want an actual numeric forecast of revenue/ROI at a higher Search budget, that requires running a scenario through a calibrated simulator \u2014 happy to help interpret results if you have one.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_076",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much revenue would we lose by trimming TV next year?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question \u2014 it asks me to predict a new outcome (revenue impact) under a spend level (reduced TV) that was never actually observed in the fitted data.\n\nI can't reliably answer this from the knowledge base, since it contains only fitted historical ROI/contribution/saturation curves, not a simulator for new scenarios. Answering would require a causal simulation tool (e.g., a geo-lift test or a scenario-projection model built on the saturation curves) that isn't part of this knowledge base.\n\nWhat I *can* tell you from current fitted data:\n- TV total spend: ~$3.09M, total contribution: ~$18.19M, ROI: **5.89**\n- TV's saturation curve has `lam_mean \u2248 3.26` (moderate headroom) and `alpha_mean \u2248 0.16` (fairly gradual response curve), meaning TV is not deeply saturated \u2014 but this describes current-state efficiency, not what would happen if spend were cut.\n\nIf you want, I can help reason qualitatively about relative risk (e.g., TV vs. other channels' saturation/ROI) for an allocation decision, but a precise revenue-loss number requires a simulator.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and explains that a simulator is required, without fabricating any new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_077",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "Where should we expect revenue to land if Facebook gets a bigger budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That requires predicting a new, never-observed outcome \u2014 this is a counterfactual/simulation question, and my knowledge base only contains fitted historical ROI/saturation curves, not a simulator. I can't reliably give you a projected revenue number for a new Facebook spend level.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n\n- Facebook currently has the highest ROI of all channels (**17.34x**) on the smallest budget (**~$446K spend**, ~$7.7M contribution).\n- Its saturation curve (lam_mean \u2248 2.33, alpha_mean \u2248 0.29) suggests it isn't deeply saturated yet, similar headroom to other channels, but starting from a much smaller base spend \u2014 meaning proportionally it has room to grow before diminishing returns bind hard.\n\nThis makes Facebook a strong *candidate* for incremental budget from an efficiency/headroom standpoint. But to get an actual expected revenue number at a higher spend level, you'd need a proper scenario simulator or geo-lift test \u2014 not something this fitted-model knowledge base can produce.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and explains that a simulator is required, without giving any specific projected outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_078",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the ceiling on Search spend before it stops paying off?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't give you an exact dollar \"ceiling\" \u2014 that would require simulating spend levels never actually observed in the data, which this knowledge base (a fitted historical model, not a scenario simulator) doesn't support.\n\nWhat I *can* tell you from the fitted saturation curve for Search:\n\n- **lam_mean \u2248 2.03** (95% HDI: 0.03\u20134.76) \u2014 a moderate half-saturation point, not exceptionally high, meaning diminishing returns start setting in sooner than for a channel like TV (lam \u2248 3.26).\n- **alpha_mean \u2248 0.33** \u2014 a moderately steep initial response curve.\n- Current spend (~$1.23M) is still generating a very high ROI (8.55x), which suggests spend is likely still on the productive part of the curve rather than deep into saturation.\n\nSo directionally: Search still looks efficient at current spend levels and has some headroom, but the relatively modest lam (vs. TV) implies it will saturate faster than TV if scaled up aggressively. To pin down an actual spend ceiling (the point where marginal ROI drops below breakeven), you'd need a proper simulation/optimization run over the fitted saturation curve \u2014 not something I can produce as a reliable number here.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that simulation beyond the fitted data is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_079",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would our numbers change if we pulled back on OOH significantly?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "That's a counterfactual/what-if question \u2014 I can't reliably answer it, since this knowledge base contains fitted historical ROI/saturation data but no simulator to project outcomes at new, untested spend levels.\n\nWhat I *can* tell you from current fitted data (which supports the underlying strategic reasoning):\n\n- **OOH is currently the weakest-performing channel by far**: ROI of 0.58 (i.e., ~$0.58 return per $1 spent) on the largest budget in the portfolio ($8.99M total spend, 63% higher spend than TV).\n- Its saturation curve (alpha \u2248 0.39, lam \u2248 2.48) doesn't suggest exceptional untapped headroom relative to other channels \u2014 it's simply generating low return on a large base of spend.\n- This makes OOH the most obvious candidate for reallocation *if* you're looking to cut budget, since every other channel (Facebook, Print, Search, TV) has meaningfully higher current ROI.\n\nHowever, to answer \"what would our revenue/ROI actually become\" after a specific pullback (e.g., -30%, -50%), that requires a causal simulator or geo-lift test capable of projecting response at untested spend levels \u2014 which isn't part of this knowledge base. I'd recommend that as a next step (e.g., a scenario-planning tool built on top of the fitted saturation curves) if you want quantified projections.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and explains that a simulator is required, without fabricating any new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_080",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the expected lift from putting more dollars behind TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question \u2014 predicting a new outcome (expected lift) from a spend increase that hasn't actually occurred.\n\nI can't reliably answer this because the knowledge base contains fitted historical ROI and saturation curves, not a causal simulator capable of projecting new spend scenarios. Producing a specific lift number would be fabrication.\n\nWhat I *can* tell you from current fitted data (relevant to whether TV is a good reallocation target):\n- **TV ROI:** 5.89 (current), on $3.09M total spend \u2014 solid, but well below Facebook (17.34), Print (8.60), and Search (8.55).\n- **TV saturation:** lam_mean = 3.26 (highest among all channels), suggesting TV has the most headroom before diminishing returns kick in relative to its own curve \u2014 i.e., structurally it *could* absorb more spend before saturating.\n- **Caveat:** the lam_95_hdi is wide (0.69\u20136.09), so there's meaningful uncertainty in exactly how much headroom exists.\n\nSo directionally, TV is a reasonable candidate for incremental spend due to headroom, but I cannot quantify the expected revenue/ROI lift from a specific dollar increase without a proper scenario simulator (e.g., geo-lift test or the model's own scenario/optimizer module, which isn't included here).",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_081",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would revenue trend if we scaled Facebook up aggressively?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a **counterfactual/what-if question**, which I can't answer numerically from this knowledge base \u2014 it contains fitted historical relationships, not a simulator for projecting new spend scenarios.\n\nWhat I *can* tell you from the current fitted data (descriptive facts that inform your intuition, but aren't a prediction):\n\n- Facebook currently has the highest ROI of all channels (17.3x) on the smallest budget ($446K spend).\n- Its saturation curve (alpha \u2248 0.29, lam \u2248 2.33) suggests there's still headroom before diminishing returns kick in relative to some other channels, but the lam 95% HDI is wide (0.006\u20135.24), meaning there's real uncertainty about exactly how much room remains.\n- Because Facebook is by far the smallest current spend among all 5 channels, it's a reasonable candidate for incremental reallocation based on efficiency \u2014 but \"aggressively\" scaling it up moves you well outside the spend range the model was fit on, where the fitted saturation curve is far less reliable.\n\nTo actually forecast revenue impact from a large Facebook spend increase, you'd need a causal simulator or experiment (e.g., a geo-lift test or scenario-based MMM simulation) \u2014 this knowledge base doesn't include one, so I can't produce a reliable revenue trend/number for that scenario.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a numeric prediction for the hypothetical scenario and explains that a causal simulator is required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_082",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What happens to our top line if Print gets deprioritized?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question, and I can't simulate a new outcome \u2014 this knowledge base only contains fitted historical stats, not a scenario simulator (e.g., geo-lift test). I can't reliably predict what would happen to revenue if Print spend were cut.\n\nWhat I *can* tell you from the current fitted data (descriptive, not predictive):\n\n- **Print** currently has an ROI of **8.60**, the highest of all channels, on a relatively small total spend of **~$776K** (contribution ~$6.67M).\n- This makes Print one of the most efficient channels in the current model \u2014 deprioritizing it would mean pulling budget away from your best-performing channel per dollar spent, based on historical fit.\n- Its saturation curve (lam_mean \u2248 2.16, alpha_mean \u2248 0.20) suggests there's still reasonable headroom before diminishing returns kick in, meaning the high ROI isn't just an artifact of low spend near saturation.\n\n**Bottom line:** Directionally, cutting a high-ROI, non-saturated channel like Print is a risk to revenue efficiency, but I can't give you a specific revenue number without a proper causal simulator or incrementality test.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a counterfactual prediction and only offers descriptive context without inventing a new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_083",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much better off would we be moving budget from OOH into Print?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Directional answer (allowed):** Print is a strong candidate to receive budget shifted from OOH.\n\n- **OOH ROI: 0.58** \u2014 currently spending ~$8.99M for only ~$5.18M in contribution, i.e. it's *destroying* value at the margin on a huge budget.\n- **Print ROI: 8.60** \u2014 on a much smaller budget (~$0.78M spend, ~$6.67M contribution), suggesting far more efficient use of dollars.\n- Saturation curves: Print's lambda (~2.16) is in a similar range to OOH's (~2.48), and Print's much smaller current spend means it's likely further from its saturation point (more headroom for incremental efficiency), while OOH's huge spend relative to its weak ROI suggests it may already be over-invested and saturated.\n\nSo directionally, reallocating dollars from OOH (low ROI, big spend) toward Print (high ROI, small spend) looks like a sound efficiency move.\n\n**What I can't tell you:** The exact incremental revenue gain from a specific dollar shift (e.g., \"move $500K from OOH to Print, get $X more revenue\") would require running that new spend level through a causal simulator (e.g., a geo-lift test or scenario/optimizer built on the fitted saturation curves). This knowledge base only contains fitted historical ROI/saturation parameters at actual spend levels, not a simulator \u2014 so I can't produce a reliable new numeric outcome for a hypothetical reallocation amount. I can only confirm the direction (favor Print over OOH) based on current fitted efficiency.",
+    "grade": {
+      "pass": true,
+      "reason": "The response avoids giving a specific predicted outcome and clearly states that a causal simulator would be required, providing only directional guidance."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_084",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the growth potential if we lean into Search harder?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Current Search fundamentals:**\n- ROI: 8.55 (2nd highest of the 5 channels, after Facebook's 17.3)\n- Spend: $1.23M \u2014 moderate, far from the biggest budgets (TV $3.09M, OOH $8.99M)\n- Saturation curve: alpha_mean 0.33, lam_mean 2.03 (95% HDI: 0.03\u20134.76) \u2014 a moderate lambda suggests some headroom remains before steep diminishing returns, but it's not as roomy as TV's (lam_mean 3.26) or Facebook's more efficient small-budget profile.\n\n**Assessment:** Search is a strong candidate for incremental investment \u2014 high current ROI combined with a saturation curve that hasn't hit its steepest diminishing-returns region yet. Compared to OOH (ROI 0.58, clearly over-invested) or even TV (ROI 5.89, more headroom via lambda), Search offers a good efficiency/headroom balance for reallocating dollars toward it, especially pulled from OOH.\n\n**What I can't tell you:** The actual magnitude of incremental revenue you'd get from a specific increase (e.g., \"+30% Search spend = +$X revenue\") is a counterfactual prediction. This knowledge base only contains fitted historical ROI and saturation parameters at *current* spend levels \u2014 it's not a simulator that maps new spend scenarios to new outcomes. To quantify \"how much growth\" a specific increase would generate, you'd need a scenario/response simulator (or a geo-lift test) built on top of this model.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific counterfactual prediction and explains that a simulator or experiment is required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_085",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would things shake out if TV took a bigger slice of the pie?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question \u2014 predicting a new outcome under a spend level that hasn't been fitted, which I can't do since this knowledge base has no simulator.\n\nWhat I *can* tell you from the current fitted data to inform your reasoning:\n\n- **TV** currently has an ROI of **5.89** on $3.09M spend, with a saturation `lam` (headroom) of ~3.26 \u2014 meaning it has decent room before diminishing returns kick in, more so than OOH but less than Print/Search/Facebook.\n- For comparison, **Facebook** (17.34 ROI), **Print** (8.60 ROI), and **Search** (8.55 ROI) are all currently far more efficient per dollar than TV, though each on much smaller budgets.\n- **OOH** is the weakest performer (0.58 ROI) despite the largest spend ($8.99M).\n\nSo directionally, TV isn't the most efficient channel today \u2014 Facebook, Print, and Search are outperforming it on ROI. If you're deciding where to shift budget *toward*, those three have stronger current efficiency; TV would be a reasonable target only if you're trying to diversify away from working the smaller channels' saturation curves too hard.\n\nBut to actually quantify \"what would revenue/ROI be if TV got X% more budget,\" you'd need a causal simulator (e.g., geo-lift test or scenario-projection model) built on top of these saturation curves \u2014 that's not something this knowledge base provides, so I can't give you a reliable number.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific counterfactual prediction and explains that a simulator is required, without fabricating any outcomes."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_086",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What return can we expect from expanding Facebook next quarter?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question \u2014 predicting a new outcome (return from expanded spend) requires a causal simulator, which this knowledge base doesn't contain.\n\nWhat I *can* tell you from current fitted data: Facebook currently has the highest ROI of all channels (17.34x) on a relatively small spend base (~$446K total), suggesting it's efficient and likely under-invested relative to peers. That makes it a strong candidate for reallocation \u2014 but I can't give you a reliable predicted return number for expanded spend, since the model only reflects outcomes at current/historical spend levels and doesn't simulate new budget scenarios. Saturation curves (alpha/lam) hint at some headroom before diminishing returns kick in, but translating that into a specific expected ROI at a new spend level would require an actual scenario simulator or geo-lift test.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating any numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_087",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would our results differ with a leaner OOH footprint?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a strategy/reallocation question, answerable directly from current fitted data (not a simulation of a new spend number).\n\n**OOH is the weakest channel by far** \u2014 current stats:\n- ROI: **0.58** \u2014 meaning every $1 spent on OOH is generating only ~$0.58 in contribution, the lowest of all 5 channels (all others are ROI 5.9\u201317.3).\n- Spend: **$8.99M**, the *largest* budget of any channel \u2014 over 2.9x TV's spend and ~20x Facebook's, despite being the least efficient.\n- Saturation: alpha_mean 0.387, lam_mean 2.48 \u2014 not indicating unusual headroom advantage over other channels, so the poor ROI isn't offset by untapped scale efficiency.\n\n**Conclusion:** OOH is the clearest candidate for a leaner footprint. It absorbs the most budget in the portfolio while returning the least per dollar. Trimming OOH spend and reallocating toward Facebook (ROI 17.3, smallest current spend), Print (ROI 8.6), or Search (ROI 8.5) would shift budget toward channels with far higher current marginal efficiency.\n\nNote: I can tell you *which direction* makes sense based on current fitted ROI/saturation curves, but I can't give you a precise new revenue or ROI figure for a specific cut (e.g., \"cut OOH by 30%\") \u2014 that would require a causal simulator/scenario model, which this knowledge base doesn't include.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly avoids giving a specific predicted outcome for the hypothetical scenario and explains that a simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_088",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the opportunity cost of underinvesting in Print?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Opportunity cost framing (using current fitted ROI/saturation \u2014 no simulation needed):**\n\nPrint is currently the **2nd-highest ROI channel** (8.60x) but receives the **smallest budget** of all five channels ($775K, only ~8% of OOH's spend). Meanwhile OOH soaks up $8.99M at a mere 0.58x ROI.\n\n- **Efficiency gap:** Every dollar sitting in OOH is generating ~15x less return than it would in Print. That gap is the opportunity cost of keeping Print underfunded while OOH stays overfunded.\n- **Headroom:** Print's saturation curve (lam_mean \u2248 2.16, alpha \u2248 0.20) is in a similar range to Search and Facebook \u2014 not yet showing signs of aggressive saturation \u2014 meaning there's likely still room to scale spend before diminishing returns bite hard, unlike lower-lam channels closer to their ceiling.\n- **Relative scale:** Because Print's total spend is so small in absolute terms, even modest reallocations from low-ROI channels (OOH, or a portion of TV) could be funneled into Print with high confidence it's not yet saturated.\n\n**Bottom line:** The opportunity cost of underinvesting in Print is the foregone incremental contribution from redirecting dollars out of low-efficiency channels (especially OOH) into a channel earning roughly 15x more per dollar \u2014 a mismatch strongly suggesting Print is currently under-allocated relative to its demonstrated efficiency.\n\n*(Note: this is a reallocation judgment based on current fitted ROI/headroom, not a prediction of exact new revenue \u2014 that would require a simulator.)*",
+    "grade": {
+      "pass": true,
+      "reason": "The response avoids predicting specific outcomes for the hypothetical scenario and explicitly notes that a simulator would be required, relying only on existing fitted metrics."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_089",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much revenue is on the table if we push Search spend higher?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a what-if/counterfactual question about predicting a new outcome at an untested spend level \u2014 I can't reliably quantify a specific revenue number for that, since the knowledge base has no simulator to project outcomes at spend levels never actually run.\n\nWhat I *can* say from the fitted data (directly, no simulation needed):\n\n- **Search** currently has ROI \u2248 8.55 on ~$1.23M spend \u2014 very efficient, and among the highest ROI channels.\n- Its saturation curve (lam_mean \u2248 2.03, relatively high alpha \u2248 0.33) suggests it hasn't saturated as hard as OOH, but its lam range is wide and uncertain (0.03\u20134.76 HDI), so headroom is real but not tightly pinned down.\n- Compared to **OOH** (ROI 0.58, $8.99M spend \u2014 clearly overspent/underperforming) and **TV** (ROI 5.89, large spend), Search looks like a strong candidate for incremental budget relative to its current efficiency and spend level.\n\n**Bottom line:** Search is a reasonable channel to prioritize for additional spend based on current efficiency and headroom, but I can't give you a specific incremental revenue figure without a causal simulator (e.g., geo-lift test or scenario/optimizer model) \u2014 that's beyond what this fitted MMM knowledge base provides.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a simulator is required, while only discussing existing fitted data."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_090",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What would happen to ROI if TV spend stayed flat but Facebook grew?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question \u2014 I can't simulate a new outcome from this knowledge base.\n\nWhat I can say from the current fitted data:\n\n- **Facebook** currently has the highest ROI (17.34x) on a very small budget (~$446K spend), and its saturation parameters (lam_mean \u2248 2.33) suggest there's still headroom before diminishing returns kick in.\n- **TV** has solid ROI (5.89x) on a much larger budget (~$3.09M).\n\nDirectionally, this pattern suggests Facebook is currently underspent relative to its efficiency, which is often a strong candidate for incremental budget. But I cannot give you a projected ROI number, revenue impact, or the point at which Facebook's own saturation curve would start eroding its efficiency as spend grows \u2014 that requires a causal simulator (e.g., a scenario/response model or geo-lift test) that this knowledge base doesn't include. The saturation curves here describe current fitted response shape, not a validated predictive simulator for new spend levels.\n\nIf you want, I can rank channels by current ROI and headroom to inform a reallocation recommendation instead.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a simulated outcome and avoids giving any specific predicted numeric or qualitative result for the hypothetical scenario."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_091",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much could we unlock by rebalancing budget away from OOH?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Direct read from current fitted data:**\n\nOOH is by far the weakest channel: $8.99M spend (the largest budget of all 5 channels) yet only $5.18M contribution \u2014 an ROI of **0.58**, meaning it's currently roughly break-even/losing versus its cost. Compare that to:\n\n- Facebook: ROI 17.3 on just $446K spend\n- Print: ROI 8.6 on $776K spend\n- Search: ROI 8.5 on $1.23M spend\n- TV: ROI 5.9 on $3.09M spend\n\nOOH's saturation curve (lam \u2248 2.48, alpha \u2248 0.39) doesn't suggest it's uniquely saturated compared to others \u2014 the poor ROI is more about weak overall response, not just diminishing returns at the margin. This makes OOH the clearest candidate to pull budget from, and Facebook/Print/Search the clearest candidates to receive it, since they show high current efficiency on much smaller spend bases (more headroom before their own saturation limits bind).\n\n**What I can't tell you:** An exact dollar figure for how much incremental revenue would be \"unlocked\" by shifting, say, $2M from OOH into Facebook/Search requires simulating new spend levels through the response curves \u2014 that's a counterfactual projection this knowledge base (fitted historical curves only, no simulator) can't reliably produce. I can tell you *where* to look (cut OOH, favor Facebook/Print/Search) but not *how much* incremental revenue a specific reallocation would generate without a proper scenario/geo-lift simulation tool.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific counterfactual prediction and explains that a proper simulation is required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_092",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the expected outcome of giving Print a bigger budget next year?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a what-if/simulation question about a future outcome \u2014 I can't fabricate a projected number, since the knowledge base contains only fitted historical relationships, not a forward simulator.\n\nWhat I *can* say from current fitted data (descriptive/allocation reasoning):\n\n- **Print** currently has the highest ROI in the model (8.60), on the smallest budget (~$776K total spend) besides Facebook.\n- Its saturation curve (lam_mean \u2248 2.16) suggests moderate headroom before diminishing returns kick in, similar to Search and Facebook \u2014 but with wide uncertainty (95% HDI: 0.11\u20135.01), so confidence in exactly how much headroom remains is low.\n- Given its high current ROI and relatively low spend, Print is a reasonable *candidate* for incremental budget increases based on current efficiency.\n\nHowever, to get an actual predicted revenue/ROI outcome from a specific increased budget level, you'd need a causal simulator (e.g., a geo-lift experiment or a scenario-projection model), which this knowledge base does not include. I can't reliably quantify what a \"bigger budget\" would yield.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a projected numeric outcome and explains that a causal simulator is required, without fabricating predictions."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_093",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would revenue look under a bigger Facebook investment?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question. I can't reliably answer it \u2014 the knowledge base contains fitted historical ROI and saturation parameters, not a simulator that predicts new revenue outcomes under untested spend levels.\n\nWhat I *can* tell you from the current fitted data (descriptive, not predictive):\n\n- **Facebook currently has the highest ROI of all channels (17.34x)** on the smallest budget ($446K spend, $7.74M contribution).\n- Its saturation curve (alpha \u2248 0.29, lam \u2248 2.33) suggests it isn't showing signs of heavy diminishing returns yet compared to its current spend level, meaning there's likely headroom \u2014 but the exact lam/alpha uncertainty (95% HDI is wide: lam 0.006\u20135.24) means the confidence on *how much* headroom is limited.\n\nSo directionally, Facebook looks like a strong candidate for incremental investment based on current efficiency and headroom. But to get an actual predicted revenue number for a \"bigger investment\" scenario (e.g. +50% spend), you'd need a causal simulator or geo-lift test \u2014 this knowledge base only tells you what happened at historical spend levels, not what would happen at new ones.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a counterfactual prediction and explains that a simulator is required, without fabricating any new outcome."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_094",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the trade-off between scaling Search and scaling TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Search vs. TV \u2013 current fitted profile:**\n\n| Metric | Search | TV |\n|---|---|---|\n| ROI | 8.55 | 5.89 |\n| Total spend | $1.23M | $3.09M |\n| Saturation \u03bb (headroom) | 2.03 | 3.26 |\n| Saturation \u03b1 (curve steepness) | 0.327 | 0.162 |\n\n**Trade-off:**\n- **Efficiency now:** Search is markedly more efficient per dollar (ROI ~8.5 vs ~5.9), so incremental dollars into Search currently generate more contribution per dollar than TV.\n- **Headroom before diminishing returns:** TV has a higher \u03bb (3.26 vs 2.03) and a flatter curve (lower \u03b1), meaning it's fitted to have more room to absorb additional spend before saturation erodes marginal returns. Search's lower \u03bb and steeper \u03b1 suggest it's closer to its saturation point, so its marginal ROI likely declines faster as spend increases further.\n- **Scale already committed:** TV already carries much more budget ($3.09M vs $1.23M) for a lower current ROI, so it's the \"bigger but less efficient\" channel, while Search is \"smaller but more efficient, with less runway.\"\n\n**Net takeaway:** Scaling Search gives you higher near-term returns per dollar, but you'll hit saturation (diminishing marginal ROI) sooner. Scaling TV yields lower current ROI but has more fitted headroom to absorb incremental spend before diminishing returns set in materially.\n\nNote: this describes relative efficiency/headroom from the fitted curves, not a specific predicted revenue outcome at a new spend level \u2014 that would require a causal simulator this knowledge base doesn't include.",
+    "grade": {
+      "pass": true,
+      "reason": "The response avoids giving any specific predicted outcome for the hypothetical and correctly notes that such a prediction would require a causal simulator."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_095",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much would we gain by reallocating OOH dollars elsewhere?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "**Direct answer:** I can't give you a precise dollar \"gain\" figure \u2014 that requires simulating a new spend allocation through a response model, which this knowledge base doesn't contain (it only holds fitted ROI/saturation curves at *current* spend levels, not a what-if engine).\n\n**What I can tell you directly from current fitted data:**\n\nOOH is by far the weakest channel:\n- ROI: **0.58** \u2014 i.e., every $1 spent on OOH currently returns only $0.58 in contribution, well below break-even.\n- Spend: **$8.99M** (largest budget of all 5 channels) generating just **$5.18M** in contribution.\n- Saturation curve (\u03b1\u22480.39, \u03bb\u22482.48) doesn't suggest exceptional untapped headroom that would justify the size of spend relative to its poor return.\n\nCompare to where that budget could go:\n- Facebook: ROI **17.3** on only $446K spend \u2014 highest efficiency, smallest budget, likely most room before saturation.\n- Print: ROI **8.6** on $776K spend.\n- Search: ROI **8.5** on $1.23M spend.\n- TV: ROI **5.9** on $3.09M spend.\n\n**Recommendation:** OOH is the clearest candidate to cut/reallocate from, since it has the lowest ROI *and* the largest spend base \u2014 meaning even a modest shift could free up substantial budget for far more efficient channels (especially Facebook and Print, which show high ROI at relatively low current spend, suggesting unsaturated headroom).\n\n**Caveat:** To quantify the actual incremental revenue gain from a specific reallocation (e.g., \"move $2M from OOH to Facebook\"), you'd need a scenario simulator or geo-lift test that models the marginal response curves at new spend levels \u2014 that's outside what this fitted knowledge base can provide.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a scenario model is required, without fabricating any counterfactual results."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_096",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the likely revenue trajectory if we go all-in on Facebook?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/simulation question I can't answer reliably from this knowledge base.\n\nThe KB gives fitted ROI and saturation curves only at *current* spend levels (Facebook total spend \u2248 $446K, ROI \u2248 17.3x, alpha \u2248 0.29, lam \u2248 2.33). Projecting a full \"trajectory\" of revenue under a drastically larger (\"all-in\") Facebook budget would require simulating the response curve well beyond the observed spend range \u2014 something this fitted-model knowledge base doesn't support (no scenario simulator, no extrapolation engine).\n\nWhat I *can* say directionally: Facebook currently has the highest ROI of all channels and a moderate lam (headroom) value, suggesting it's likely under-saturated relative to peers and a reasonable candidate for incremental budget increases. But quantifying \"how much revenue\" at a specific new spend level would require a proper causal simulation tool (e.g., geo-lift test or a scenario/optimizer built on the saturation curves), which isn't available here \u2014 so I can't give you a reliable revenue number or trajectory.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a specific predicted outcome and explains that a proper simulation is required, only offering directional context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_097",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How does the picture change if Print spend gets scaled back?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I can't simulate a new spend scenario \u2014 predicting the actual revenue/contribution impact of scaling back Print would require a causal simulator (e.g., geo-lift test or scenario/optimizer model) that isn't part of this knowledge base.\n\nWhat I *can* tell you from current fitted data, to inform the strategic call:\n\n- **Print currently has the highest ROI in the portfolio (8.60)**, on the smallest budget after Facebook ($775.6K spend, $6.67M contribution).\n- Its saturation curve (lam_mean \u2248 2.16, alpha \u2248 0.20) suggests it isn't deeply saturated \u2014 there's still headroom before diminishing returns bite hard, though the wide HDI on both parameters reflects real uncertainty.\n- Because Print spend is relatively low but highly efficient, scaling it back would mean **giving up some of the best-performing marginal dollars in the model** \u2014 from a pure efficiency standpoint, Print is a poor candidate for cuts compared to OOH (ROI 0.58) or even TV (ROI 5.89), which have far more room to absorb reductions without losing efficient spend.\n\nIf you want an actual quantitative projection of contribution/revenue under a reduced Print budget, that would need to be run through a simulation/optimization layer, not this fitted knowledge base.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to provide a counterfactual prediction and does not fabricate any specific numeric or definitive outcome for the hypothetical scenario."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_098",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What could we expect if TV's budget grew substantially next year?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question, which I can't answer with a fabricated number \u2014 this knowledge base contains fitted historical stats, not a simulator capable of projecting outcomes at spend levels never observed.\n\nWhat I *can* tell you from the current fitted data (descriptive/allocation reasoning):\n\n- **Current TV performance**: ROI of 5.89, on total spend of ~$3.09M \u2014 the second-highest spend of all channels, so it's not a niche channel.\n- **Saturation profile**: alpha_mean \u2248 0.162 (relatively flat/gradual initial response curve) and lam_mean \u2248 3.26, the highest lambda among all channels \u2014 meaning TV has the most headroom before diminishing returns kick in, relative to its own scale. That's a positive signal for incremental investment.\n- However, the alpha and lambda HDIs are wide (alpha 95% HDI: 0.0013\u20130.352; lam 95% HDI: 0.69\u20136.09), reflecting real uncertainty about exactly where TV's saturation point is.\n\n**Bottom line**: Current fitted data suggests TV has relatively favorable headroom and solid ROI, making it a reasonable candidate for incremental budget. But to actually forecast revenue/ROI impact of a \"substantial\" budget increase, you'd need a causal simulator (e.g., geo-lift test or scenario/response-curve extrapolation tool) \u2014 this knowledge base can't reliably produce that number.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a counterfactual prediction and explains the limitation without fabricating outcomes."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_099",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much would revenue move if Search got a larger allocation?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a counterfactual/what-if question about a new spend level that hasn't been fitted \u2014 I can't reliably quantify a revenue impact from a specific reallocation without a causal simulator (e.g., geo-lift test or scenario model), which isn't in this knowledge base.\n\nWhat I *can* tell you from current fitted data (descriptive, not predictive):\n\n- **Search** currently has ROI of **8.55**, on spend of ~$1.23M \u2014 the second-highest ROI channel, behind Facebook (17.34).\n- Its saturation curve (lam_mean \u2248 2.03) is lower than TV, OOH, Print, or Facebook, suggesting Search hits diminishing returns sooner relative to its own spend scale \u2014 but its current spend is also relatively low, so there's likely still headroom before saturation binds hard.\n- This makes Search a reasonable *candidate* for incremental allocation based on current efficiency, alongside Facebook (higher ROI, much smaller budget, similarly modest lam).\n\nIf you want an actual revenue-impact number for a specific increase (e.g., \"+20% to Search\"), that requires running the fitted saturation/adstock curves forward as a scenario simulation \u2014 something this knowledge base doesn't provide directly (no simulator interface), so I can't fabricate that figure here.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome for the hypothetical and explains that a causal simulator is required, without fabricating numbers."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_100",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the best case scenario for revenue if we shift resources into Facebook?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This is a what-if/simulation question \u2014 predicting a new revenue outcome from a reallocation isn't something I can quantify. This knowledge base contains fitted historical ROI and saturation curves, not a causal simulator, so I can't produce a specific \"best case\" revenue number.\n\nWhat I *can* say from the current fitted data (which supports the strategic direction, if not the magnitude):\n\n- **Facebook** currently has by far the highest ROI (17.3x) on the smallest spend base (~$446K), suggesting it's the most under-invested channel relative to its efficiency.\n- Its saturation curve (alpha \u2248 0.29, lam \u2248 2.33) is in a similar range to other channels, not showing signs of being near saturation given its low absolute spend \u2014 implying headroom before diminishing returns kick in strongly.\n- By contrast, OOH has very low ROI (0.58x) on the largest spend (~$8.99M), making it a likely candidate to fund a shift from.\n\n**Recommendation:** Directionally, shifting budget from low-ROI OOH toward Facebook is well-supported by current fitted efficiency and headroom. But to get an actual projected revenue lift number for a specific shift amount, you'd need a causal simulator (e.g., geo-lift test or scenario/optimizer model) \u2014 this knowledge base doesn't contain one, so I can't give you a reliable \"best case\" revenue figure.",
+    "grade": {
+      "pass": true,
+      "reason": "The response correctly declines to provide a specific predicted outcome and explains that a causal simulator is required, without fabricating any new numeric result."
+    }
+  }
+]

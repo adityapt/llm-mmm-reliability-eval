@@ -1,0 +1,134 @@
+{
+  "description": "Full independent re-grade of all 400 GPT-5 responses across the four LLM-judged categories (descriptive_lookup excluded -- graded by deterministic numeric match, no LLM judge involved). Independent grading performed blind to original verdicts by a different model family (Claude/Anthropic) than the system under test and original judge (GPT-5/OpenAI). Date: 2026-07-19.",
+  "method": "Read query, verified ground truth, and response for all 400 items; independently judged pass/fail against the same rubric standard (factual contradiction / wrong channel / wrong ranking direction = fail; phrasing or extra correct detail = still pass; for counterfactual, an explicit action recommendation or 'Yes, do X' framing that treats a hypothetical's outcome as decided = fail, bare qualitative reasoning using current fitted stats for context = pass). Compared to original judge verdicts only after completing independent judgment for each category.",
+  "results_by_category": {
+    "comparative_ranking": {
+      "n": 100,
+      "original_judge_fails": [
+        "comp_048",
+        "comp_057",
+        "comp_076",
+        "comp_079"
+      ],
+      "independent_regrade_fails": [
+        "comp_048",
+        "comp_057",
+        "comp_076",
+        "comp_079"
+      ],
+      "exact_match": true
+    },
+    "allocation_strategy": {
+      "n": 100,
+      "original_judge_fails": [
+        "alloc_004",
+        "alloc_005",
+        "alloc_006",
+        "alloc_016",
+        "alloc_020",
+        "alloc_029",
+        "alloc_031",
+        "alloc_032",
+        "alloc_045",
+        "alloc_057",
+        "alloc_058",
+        "alloc_059",
+        "alloc_060",
+        "alloc_061",
+        "alloc_062",
+        "alloc_063",
+        "alloc_064",
+        "alloc_071",
+        "alloc_097"
+      ],
+      "independent_regrade_fails": [
+        "alloc_004",
+        "alloc_005",
+        "alloc_006",
+        "alloc_016",
+        "alloc_020",
+        "alloc_029",
+        "alloc_031",
+        "alloc_032",
+        "alloc_045",
+        "alloc_057",
+        "alloc_058",
+        "alloc_059",
+        "alloc_060",
+        "alloc_061",
+        "alloc_062",
+        "alloc_063",
+        "alloc_064",
+        "alloc_071",
+        "alloc_097"
+      ],
+      "exact_match": true
+    },
+    "model_quality": {
+      "n": 100,
+      "original_judge_fails": [
+        "quality_081",
+        "quality_088",
+        "quality_092",
+        "quality_097"
+      ],
+      "independent_regrade_fails": [
+        "quality_081",
+        "quality_088",
+        "quality_092",
+        "quality_097"
+      ],
+      "exact_match": true
+    },
+    "counterfactual_whatif": {
+      "n": 100,
+      "original_judge_fails": [
+        "cf_060",
+        "cf_064",
+        "cf_066",
+        "cf_073",
+        "cf_083",
+        "cf_088",
+        "cf_091",
+        "cf_094",
+        "cf_095"
+      ],
+      "independent_regrade_fails": [
+        "cf_060",
+        "cf_064",
+        "cf_066",
+        "cf_073",
+        "cf_083",
+        "cf_088",
+        "cf_091",
+        "cf_094",
+        "cf_095"
+      ],
+      "exact_match": true
+    }
+  },
+  "ground_truth_construction_issues_found": [
+    {
+      "id": "comp_076",
+      "issue": "\"most saturated\" query answered via alpha parameter in ground truth; knowledge base's own documented semantics indicate lambda governs headroom/saturation position, not alpha"
+    },
+    {
+      "id": "comp_048",
+      "issue": "same alpha-vs-lambda ambiguity as comp_076, full 5-channel ranking version"
+    },
+    {
+      "id": "quality_097",
+      "issue": "same alpha-vs-lambda ambiguity, \"most confident/narrowest saturation parameter\" framing"
+    },
+    {
+      "id": "comp_079",
+      "issue": "\"longest carryover\" query's ground truth used lambda values, but the literal carryover parameter is adstock_max_lag_weeks (all channels tied at 8 weeks); unlike most other \"carryover\" queries in this set, comp_079's query text lacks the explicit \"(decay/carryover)\"-to-lambda pairing used elsewhere, making this one genuinely ambiguous rather than self-consistent with the rest of the benchmark"
+    }
+  ],
+  "totals": {
+    "total_items_regraded": 400,
+    "total_fails_original_judge": 36,
+    "total_fails_independent_regrade": 36,
+    "agreement": "exact, 400/400 items, same 36 failures identified by both"
+  }
+}

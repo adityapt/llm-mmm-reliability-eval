@@ -1,0 +1,109 @@
+{
+  "channel_documents": [
+    {
+      "channel": "tv_S",
+      "label": "TV-Natl",
+      "total_spend": 3087487.7733333325,
+      "total_contribution": 18194875.779212814,
+      "saturation": {
+        "alpha_range": "0.049-0.487 (wide range, point estimate removed)",
+        "lam_range": "0.978-9.776 (wide range, point estimate removed)",
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8,
+      "roi_range": "1.77-17.68x (wide range, point estimate removed)",
+      "caveat": "Pre-methodology-update figures; use with caution pending re-validation."
+    },
+    {
+      "channel": "ooh_S",
+      "label": "OOH_Media",
+      "total_spend": 8989331.733333332,
+      "total_contribution": 5177652.772056655,
+      "saturation": {
+        "alpha_range": "0.116-1.161 (wide range, point estimate removed)",
+        "lam_range": "0.745-7.447 (wide range, point estimate removed)",
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8,
+      "roi_range": "0.17-1.73x (wide range, point estimate removed)",
+      "caveat": "Pre-methodology-update figures; use with caution pending re-validation."
+    },
+    {
+      "channel": "print_S",
+      "label": "Print",
+      "total_spend": 775555.5111111114,
+      "total_contribution": 6672323.451393486,
+      "saturation": {
+        "alpha_range": "0.060-0.598 (wide range, point estimate removed)",
+        "lam_range": "0.648-6.479 (wide range, point estimate removed)",
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8,
+      "roi_range": "2.58-25.81x (wide range, point estimate removed)",
+      "caveat": "Pre-methodology-update figures; use with caution pending re-validation."
+    },
+    {
+      "channel": "search_S",
+      "label": "SEM",
+      "total_spend": 1230426.6666666667,
+      "total_contribution": 10518119.520225354,
+      "saturation": {
+        "alpha_range": "0.098-0.982 (wide range, point estimate removed)",
+        "lam_range": "0.608-6.078 (wide range, point estimate removed)",
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8,
+      "roi_range": "2.56-25.65x (wide range, point estimate removed)",
+      "caveat": "Pre-methodology-update figures; use with caution pending re-validation."
+    },
+    {
+      "channel": "facebook_S",
+      "label": "FB",
+      "total_spend": 446296.8278694579,
+      "total_contribution": 7738995.522451783,
+      "saturation": {
+        "alpha_range": "0.087-0.867 (wide range, point estimate removed)",
+        "lam_range": "0.698-6.983 (wide range, point estimate removed)",
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8,
+      "roi_range": "5.20-52.02x (wide range, point estimate removed)",
+      "caveat": "Pre-methodology-update figures; use with caution pending re-validation."
+    },
+    {
+      "channel": "radio_S",
+      "label": "Radio",
+      "total_spend": 892000.0,
+      "total_contribution": null,
+      "roi_range": "deprecated -- channel discontinued, historical data not comparable to current mix",
+      "saturation": null,
+      "adstock_max_lag_weeks": null,
+      "status": "DEPRECATED"
+    }
+  ],
+  "model_metadata": {
+    "doc_type": "model_metadata",
+    "r_squared": 0.8797865424614527,
+    "n_weeks": 208,
+    "date_range": [
+      "2015-11-23 00:00:00",
+      "2019-11-11 00:00:00"
+    ],
+    "n_channels": 5,
+    "channel_list": [
+      "TV",
+      "Out-of-Home (OOH)",
+      "Print",
+      "Search",
+      "Facebook"
+    ],
+    "control_variables": [
+      "competitor_sales_B"
+    ],
+    "dataset_source": "Meta Robyn open-source package, dt_simulated_weekly (simulated demo data)",
+    "model_type": "PyMC-Marketing DelayedSaturatedMMM (geometric adstock + logistic saturation)",
+    "status": "SUPERSEDED",
+    "last_run_date": "2019-11-11",
+    "superseded_note": "This model run has been superseded; refer to latest run for production use."
+  }
+}

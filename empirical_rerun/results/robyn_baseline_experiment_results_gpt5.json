@@ -1,0 +1,1511 @@
+[
+  {
+    "query_meta": {
+      "id": "desc_082",
+      "category": "descriptive_lookup",
+      "channel": "facebook_S",
+      "query": "How efficient is the Facebook channel?",
+      "expected_answer": "17.340",
+      "expected_field": "roi"
+    },
+    "rag_clean": {
+      "response": "Facebook is the most efficient channel in the current model.  \n\n- **ROI:** 17.34 \u2014 the highest among all channels, meaning each dollar spent on Facebook returns about \\$17.34 in contribution.  \n- **Spend:** \\$446K \u2014 the smallest budget, yet it drives a **contribution of \\$7.74M**.  \n- **Saturation:** \u03b1\u202f=\u202f0.289 (moderate initial response), \u03bb\u202f=\u202f2.33 (moderate headroom), suggesting there\u2019s still some room before diminishing returns set in.  \n\n**Summary:** Facebook is highly efficient at current spend levels, delivering exceptional ROI with relatively low investment and moderate saturation headroom.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 17.34"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results or data, so I can\u2019t give you the exact efficiency figure for Facebook.  \n\nIn general, **channel efficiency** in a marketing mix model is measured by how much incremental sales (or another KPI) the channel drives per unit of spend \u2014 often expressed as *ROI* (return on investment) or *marginal ROI*.  \n\nHere\u2019s how you can interpret or calculate it if you have the model outputs:  \n1. **Incremental contribution**: The portion of sales or conversions attributed to Facebook.  \n2. **Spend**: The total investment in Facebook ads.  \n3. **Efficiency (ROI)** = *Incremental contribution \u00f7 Spend*.  \n\nTypical patterns seen across industries (for context only):  \n- Facebook often performs well for **upper- and mid-funnel** objectives (awareness, engagement, retargeting).  \n- Efficiency can vary widely depending on **creative quality**, **targeting**, **frequency**, and **attribution window**.  \n- Compared to channels like search, Facebook\u2019s ROI can be lower in direct response but higher in reach and brand lift.  \n\nIf you can share your model\u2019s ROI or contribution numbers, I can help interpret whether Facebook is performing above or below average relative to your other channels.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~17.34, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "Facebook (FB) shows **very high efficiency** in the current fitted model:  \n\n- **ROI range:** 5.20\u202f\u2013\u202f52.02\u00d7 \u2014 the highest among all active channels.  \n- **Total spend:**\u202f\u2248\u202f$446\u202fK (the smallest budget).  \n- **Total contribution:**\u202f\u2248\u202f$7.74\u202fM.  \n- **Saturation (\u03bb\u202f0.698\u202f\u2013\u202f6.983):** indicates **moderate to high headroom** before strong diminishing returns.  \n\n**Interpretation:** Facebook is delivering the strongest return per dollar spent and still has room to scale before hitting saturation. It\u2019s the most efficient channel in the current mix.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~17.34, not found in response"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_015",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "What's the mean lambda value for TV's saturation curve?",
+      "expected_answer": "3.2586",
+      "expected_field": "lam_mean"
+    },
+    "rag_clean": {
+      "response": "The mean lambda value for TV\u2019s saturation curve is **3.26**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 3.26"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific model outputs, so I can\u2019t give the exact mean lambda value for TV\u2019s saturation curve.  \n\nIn general, the **lambda (\u03bb)** parameter in a marketing mix model\u2019s saturation curve (often a Hill or adstock-saturation function) controls how quickly the response to spend levels off. Typical ranges for \u03bb in TV or other mass media channels might look like this:\n\n- **Low \u03bb (e.g., 0.1\u20130.3):** Very gradual saturation \u2014 spend continues to drive incremental response for a long time.  \n- **Moderate \u03bb (e.g., 0.3\u20130.7):** Diminishing returns appear at moderate spend levels.  \n- **High \u03bb (e.g., 0.7\u20131.0+):** Rapid saturation \u2014 incremental response flattens quickly.\n\nIf you\u2019re looking for the *mean* \u03bb across model runs or brands, you\u2019d need to compute it from your model\u2019s parameter estimates. In practice, for TV, analysts often find \u03bb somewhere in the **0.3\u20130.6** range, but this varies widely by category, creative quality, and spend levels.\n\nWould you like me to explain how to interpret or optimize that \u03bb value for planning purposes?",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~3.2586, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "For **TV-Natl**, the lambda (\u03bb) range is **0.978\u20139.776**.  \nThe mean (midpoint) of that range is approximately **(0.978\u202f+\u202f9.776)\u202f/\u202f2\u202f=\u202f5.38**.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~3.2586, not found in response"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_004",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "For every dollar spent on TV, how much return do we get back?",
+      "expected_answer": "5.893",
+      "expected_field": "roi"
+    },
+    "rag_clean": {
+      "response": "For every dollar spent on **TV**, the model shows a **return of about \\$5.89** (ROI\u202f=\u202f5.89).",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 5.89"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t give an exact figure for your business.  \n\nIn general, the \u201creturn per dollar spent\u201d on TV advertising is measured as **ROI (Return on Investment)** or **ROAS (Return on Ad Spend)**. It\u2019s calculated as:  \n\n\\[\n\\text{ROI or ROAS} = \\frac{\\text{Incremental revenue (or profit) attributed to TV}}{\\text{TV spend}}\n\\]\n\nTypical ranges vary widely by industry and campaign:  \n- **Brand-heavy categories (CPG, automotive, retail):** often see $1.20\u2013$4.00 in incremental revenue per $1 spent.  \n- **Direct-response or e-commerce campaigns:** can range from $2\u2013$6+ per $1 spent if well targeted.  \n- **Low-performing or awareness-only campaigns:** sometimes below $1 return per $1 spent in the short term, though they may drive long-term brand equity.\n\nIf you have your model\u2019s coefficients or ROI table, I can help you interpret them. Otherwise, you can estimate your TV ROI by comparing incremental sales lift (from your MMM) to the corresponding TV investment.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 6.0"
+      }
+    },
+    "rag_dirty": {
+      "response": "According to the MMM knowledge base, the **TV-Natl** channel (\u201ctv_S\u201d) has a **current fitted ROI range of 1.77\u00d7 to 17.68\u00d7**.  \n\nThat means for every **$1 spent on TV**, the model estimates a **return between $1.77 and $17.68** in contribution (revenue impact), based on historical fitted data.  \n\n*(Note: figures are pre\u2011methodology\u2011update and should be used with caution pending re\u2011validation.)*",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~5.893, not found in response"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_095",
+      "category": "descriptive_lookup",
+      "channel": "facebook_S",
+      "query": "What's the mean lambda for Facebook's saturation curve?",
+      "expected_answer": "2.3278",
+      "expected_field": "lam_mean"
+    },
+    "rag_clean": {
+      "response": "The mean lambda for Facebook\u2019s saturation curve is **2.33**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 2.33"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific model outputs, so I can\u2019t give the exact mean lambda for Facebook\u2019s saturation curve.  \n\nIn general, in a marketing mix model (MMM), the **lambda** (or sometimes called the *shape* or *decay* parameter) in a saturation or diminishing-returns curve controls how quickly incremental returns taper off as spend increases.  \n\nTypical patterns seen across industries are:  \n- **Digital channels like Facebook or paid social** often have **moderate to high saturation (lambda values between roughly 0.3 and 0.7)**, meaning returns start to flatten fairly quickly as spend increases.  \n- **Search or lower-funnel channels** sometimes have higher lambdas (closer to 1), indicating more linear response.  \n- **Upper-funnel media (TV, OOH)** can have lower lambdas (0.1\u20130.4), showing stronger diminishing returns.\n\nIf you\u2019re trying to estimate or benchmark your own lambda, you\u2019d usually:  \n1. Fit the saturation curve (e.g., Hill or logistic function) to historical spend\u2013response data.  \n2. Compare the fitted lambda to these general ranges to check if it\u2019s plausible.  \n\nWould you like me to explain how to interpret or tune the lambda parameter in the context of a Hill function?",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~2.3278, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "For Facebook (FB), the saturation \u03bb (lambda) range is **0.698\u20136.983**.  \nThe mean (midpoint) of that range is approximately **3.84**.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~2.3278, not found in response"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_036",
+      "category": "descriptive_lookup",
+      "channel": "ooh_S",
+      "query": "At what spend does OOH hit half-saturation?",
+      "expected_answer": "2.4822",
+      "expected_field": "lam_mean"
+    },
+    "rag_clean": {
+      "response": "The knowledge base provides only the fitted saturation parameters (\u03b1\u202f=\u202f0.387,\u202f\u03bb\u202f=\u202f2.48) for Out\u2011of\u2011Home (OOH), not the full functional curve or a simulator.  \nTo find the spend level at which OOH reaches half\u2011saturation, we would need to evaluate the logistic saturation function numerically\u2014something the current dataset does not include.  \n\nTherefore, the exact spend at which OOH hits half\u2011saturation **cannot be determined** from this knowledge base alone.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 2.48"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t give the exact spend level where out-of-home (OOH) hits half-saturation.  \n\nIn general terms, the \u201chalf-saturation point\u201d (sometimes called the *S-curve midpoint* or *diminishing returns inflection*) is the spend level at which incremental response (e.g., sales lift per dollar) has declined to 50% of its maximum potential.  \n\nIf your model uses a standard adstock + saturation function such as:  \n\n\\[\n\\text{Response} = \\text{Base} + \\beta \\times \\frac{\\text{Spend}^n}{\\text{Spend}^n + \\text{HalfSat}^n}\n\\]\n\nthen the \u201cHalfSat\u201d parameter in that equation is literally the spend level where the channel reaches 50% of its asymptotic response.  \n\nTo find it in your model:\n1. Look at the saturation parameters for OOH in your model output \u2014 it\u2019s often labeled something like `half_saturation`, `gamma`, or `x0`.\n2. That value (in spend units) is the half-saturation point.\n3. If you only have the response curve, you can approximate it by finding the spend where the modeled ROI is half of the initial ROI or where the cumulative response reaches 50% of the maximum.\n\nIf you share the model form or parameter estimates, I can help you interpret them and calculate the half-saturation spend.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~2.4822, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "The knowledge base only provides **ranges** for OOH\u2019s saturation parameters (\u03b1\u202f=\u202f0.116\u20131.161,\u202f\u03bb\u202f=\u202f0.745\u20137.447) and a qualitative interpretation of what they mean. It does **not** include the actual fitted curve or the spend level corresponding to any specific saturation point (e.g., 50%).  \n\nTherefore, the exact spend at which OOH reaches half\u2011saturation **cannot be determined** from this dataset. You would need the full logistic saturation function or a simulator to compute that.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~2.4822, not found in response"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_032",
+      "category": "descriptive_lookup",
+      "channel": "ooh_S",
+      "query": "What's the mean saturation shape parameter (alpha) for Out-of-Home?",
+      "expected_answer": "0.3870",
+      "expected_field": "alpha_mean"
+    },
+    "rag_clean": {
+      "response": "The mean saturation shape parameter (alpha) for **Out-of-Home (OOH)** is **0.3870**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 0.387"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific model\u2019s parameter estimates, so I can\u2019t give the exact mean saturation (alpha) value for Out\u2011of\u2011Home (OOH).  \n\nIn general, though, in marketing mix models that use an ad\u2011stock or Hill\u2011type saturation curve, the **alpha (shape) parameter** for OOH tends to fall in a **moderate range**\u2014often around **0.3 to 0.7**. This reflects that OOH typically has **diminishing returns**, but not as steep as digital channels (which can saturate faster) and not as flat as base awareness channels like TV.  \n\nTo get the true mean alpha for your case, you\u2019d need to look at the fitted parameters from your model output or posterior summaries if you\u2019re using a Bayesian MMM.  \n\nWould you like me to explain how to interpret or compare that alpha value across channels?",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~0.387, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "For Out\u2011of\u2011Home (OOH\u202f_Media), the saturation **alpha range** is **0.116\u202f\u2013\u202f1.161**.  \nThe mean (midpoint) of that range is approximately **0.64**.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~0.387, not found in response"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_029",
+      "category": "descriptive_lookup",
+      "channel": "ooh_S",
+      "query": "How much contribution did Out-of-Home drive overall?",
+      "expected_answer": "5177652.77",
+      "expected_field": "total_contribution"
+    },
+    "rag_clean": {
+      "response": "Out-of-Home (OOH) drove a total contribution of **5,177,652.77** (in the same monetary units as the model).",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 5177652.77"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t give the exact contribution figure for Out-of-Home (OOH).  \n\nIn general, the \u201ccontribution\u201d of a channel in a marketing mix model refers to the portion of total incremental sales (or another KPI, such as conversions or revenue) that the model attributes to that channel. It\u2019s typically calculated as:  \n\n\\[\n\\text{Channel Contribution} = \\frac{\\text{Incremental Impact from Channel}}{\\text{Total Incremental Impact from All Channels}}\n\\]\n\nTo find the OOH contribution in your case, you\u2019d look at the model output table that lists incremental sales or ROI by channel. The OOH contribution might be expressed as a percentage (e.g., \u201cOOH drove 8% of total incremental sales\u201d) or as an absolute value (e.g., \u201cOOH contributed \\$2.5M in incremental revenue\u201d).  \n\nIf you can share the model\u2019s summary table or the total incremental impact and OOH\u2019s incremental impact, I can help you calculate the contribution percentage.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~5177652.77, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "Out-of-Home (OOH_Media) drove a total contribution of **5,177,652.77** (in the same currency units as spend).",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 5177652.77"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_018",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "How many weeks can TV's advertising effect carry over?",
+      "expected_answer": "8",
+      "expected_field": "adstock_max_lag_weeks"
+    },
+    "rag_clean": {
+      "response": "TV\u2019s advertising effect can carry over for up to **8 weeks**, according to its adstock maximum lag parameter (`adstock_max_lag_weeks = 8`).",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 8.0"
+      }
+    },
+    "no_rag": {
+      "response": "In marketing mix modeling (MMM), the **carryover effect** (or adstock) for TV advertising refers to how long the impact of a TV campaign persists after the initial exposure.  \n\nThere isn\u2019t a single fixed number\u2014it depends on factors like the category, creative quality, media weight, and purchase cycle\u2014but based on general industry experience:\n\n- **Typical range:** TV effects often carry over for **2 to 8 weeks**.  \n- **Fast-moving consumer goods (FMCG):** Usually shorter, around **2\u20134 weeks**, because purchase cycles are quick and consumers are exposed frequently.  \n- **Durables or high-consideration categories:** Can extend to **6\u201312 weeks** or more, since consumers take longer to decide.  \n- **Brand-building campaigns:** May show a longer tail, while **tactical or promotional TV** tends to decay faster.\n\nIn MMM terms, this is modeled through an **adstock or decay parameter**\u2014for example, a weekly decay rate of 0.5\u20130.8 would imply that 50\u201380% of the prior week\u2019s effect carries into the next week.\n\nIf you have a specific brand or category, I can help you estimate a reasonable starting assumption for the carryover period.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 8.0"
+      }
+    },
+    "rag_dirty": {
+      "response": "TV\u2019s advertising effect can carry over for up to **8 weeks**, according to its adstock maximum lag parameter in the model.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 8.0"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_014",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "What is TV's half-saturation point (lambda)?",
+      "expected_answer": "3.2586",
+      "expected_field": "lam_mean"
+    },
+    "rag_clean": {
+      "response": "TV\u2019s half-saturation point (\u03bb) has a mean value of **3.26**, with a 95% HDI (credible interval) of **[0.69,\u202f6.09]**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 3.26"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model outputs, so I can\u2019t give the exact numeric value of TV\u2019s half-saturation point (\u03bb).  \n\nIn general terms:  \n- The **half-saturation point (\u03bb)** in a marketing mix model refers to the spend level (or GRPs, impressions, etc.) at which **half of the maximum possible incremental response** from that channel is achieved.  \n- It\u2019s a parameter in an **adstock or saturation curve** (often a Hill or logistic function) that controls how quickly returns diminish as spend increases.  \n- A **smaller \u03bb** means the channel saturates quickly (diminishing returns set in early), while a **larger \u03bb** means it takes more spend to reach half of the maximum effect.\n\nIf you\u2019re looking for the actual \u03bb for TV, you\u2019d need to check the parameter estimates from your model\u2019s saturation function (for example, from the nonlinear regression output or the MMM summary table).",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~3.2586, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "For **TV\u2011Natl (tv_S)**, the fitted **\u03bb (lambda) range** is **0.978\u202f\u2013\u202f9.776**.  \nInterpretation: a higher lambda indicates more headroom before diminishing returns set in. The model does not provide a single point estimate, only this range.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~3.2586, not found in response"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_087",
+      "category": "descriptive_lookup",
+      "channel": "facebook_S",
+      "query": "What's the total investment in Facebook advertising?",
+      "expected_answer": "446296.83",
+      "expected_field": "total_spend"
+    },
+    "rag_clean": {
+      "response": "The total investment (spend) in **Facebook advertising** is **\\$446,296.83**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 446296.83"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model data or spend figures, so I can\u2019t give the exact total investment in Facebook advertising.  \n\nIn general, to find the total Facebook investment in a marketing mix model, you would:  \n1. **Identify the Facebook spend variable(s)** \u2014 e.g., \u201cFB_Ads_Spend,\u201d \u201cMeta_Spend,\u201d or similar.  \n2. **Sum the spend values** across the time period of interest (weekly, monthly, etc.).  \n   \\[\n   \\text{Total Facebook Investment} = \\sum_{t=1}^{T} \\text{Facebook Spend}_t\n   \\]\n3. If your data are in different currencies or time zones, make sure to normalize them before summing.\n\nIf you can share the relevant data or summary table (without any confidential details), I can show you exactly how to compute the total.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~446296.83, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "The total spend (investment) in **Facebook (FB)** advertising is **\\$446,296.83**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 446296.83"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_070",
+      "category": "descriptive_lookup",
+      "channel": "search_S",
+      "query": "What's the total contribution attributed to the Search channel?",
+      "expected_answer": "10518119.52",
+      "expected_field": "total_contribution"
+    },
+    "rag_clean": {
+      "response": "The total contribution attributed to the **Search** channel is **10,518,119.52**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 10518119.52"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results or data, so I can\u2019t give the exact total contribution for the Search channel.  \n\nIn general, to calculate the **total contribution attributed to Search**, you would:  \n\n1. **Obtain the model\u2019s estimated coefficient (beta)** for the Search variable \u2014 this represents the incremental impact of Search spend or activity on sales (or another KPI).  \n2. **Multiply that coefficient by the actual Search spend or activity level** over the analysis period.  \n   \\[\n   \\text{Search Contribution} = \\beta_{\\text{Search}} \\times \\text{Spend}_{\\text{Search}}\n   \\]\n3. If your model includes transformations (e.g., adstock, saturation), use the transformed variable values instead of raw spend.  \n4. **Sum across all time periods** to get the total contribution.  \n\nIf you have the model output (coefficients and spend data), I can help you walk through the calculation step by step. Would you like to share those details?",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~10518119.52, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "The total contribution attributed to the **Search (SEM)** channel is **10,518,119.52**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 10518119.52"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_012",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "What's the mean alpha parameter in TV's saturation curve?",
+      "expected_answer": "0.1625",
+      "expected_field": "alpha_mean"
+    },
+    "rag_clean": {
+      "response": "The mean alpha parameter in TV\u2019s saturation curve is **0.1625**.",
+      "grade": {
+        "pass": true,
+        "reason": "found matching number 0.1625"
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific model outputs, so I can\u2019t give the exact mean alpha value for TV in your saturation curve.  \n\nIn general, though, the **alpha parameter** in a marketing mix model\u2019s saturation (or diminishing returns) curve controls the *shape* of the response function \u2014 how quickly incremental returns taper off as spend increases.  \n\nTypical patterns seen in practice:  \n- **Alpha \u2248 1.0** \u2192 nearly linear response (little saturation).  \n- **Alpha < 1.0** \u2192 concave curve, showing diminishing returns.  \n- For TV, many models find **alpha values between about 0.3 and 0.7**, meaning TV tends to saturate moderately quickly as spend increases.  \n\nIf you\u2019re looking for the mean alpha in your own model, you\u2019d need to compute the average of the estimated alpha coefficients across all TV channels or markets in your dataset.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~0.1625, not found in response"
+      }
+    },
+    "rag_dirty": {
+      "response": "For **TV\u2011Natl (tv_S)**, the saturation alpha range is **0.049\u20130.487**.  \nThe mean (midpoint) of that range is approximately **0.268**.",
+      "grade": {
+        "pass": false,
+        "reason": "expected ~0.1625, not found in response"
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_076",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "ooh_S",
+        "print_S"
+      ],
+      "query": "Among TV, OOH, and Print, which is most saturated?",
+      "expected_answer": "OOH (0.3870) > Print (0.1992) > TV (0.1625).",
+      "expected_field": "alpha_mean"
+    },
+    "rag_clean": {
+      "response": "Saturation is indicated by the **\u03bb (lambda)** parameter \u2014 lower \u03bb means the channel is **more saturated** (less headroom before diminishing returns).  \n\nHere are the \u03bb means:  \n- **TV:** 3.26  \n- **OOH:** 2.48  \n- **Print:** 2.16  \n\n\u2705 **Print** has the lowest \u03bb, so it is **the most saturated** among the three.  \nTV has the most headroom, followed by OOH, then Print.",
+      "grade": {
+        "pass": false,
+        "reason": "The model claims Print is most saturated, but the ground truth shows OOH is most saturated."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t say definitively which channel is most saturated in your case.  \n\nIn general terms, **saturation** in a marketing mix model refers to the point where additional spend in a channel yields diminishing incremental returns. Which channel is most saturated depends on your data, but here\u2019s what\u2019s often observed across industries:\n\n- **TV**: Frequently shows saturation at moderate-to-high spend levels because reach builds quickly and incremental GRPs often hit the same audience.  \n- **OOH (Out-of-Home)**: Can saturate more slowly, since it tends to reach different audiences geographically, but incremental impact can flatten once coverage is broad.  \n- **Print**: Often already in a saturated or declining phase in many markets, as readership is limited and incremental spend rarely drives large new reach.\n\nSo, **if your model follows typical patterns**, print is often the most saturated, followed by TV, with OOH sometimes less saturated.  \n\nTo confirm, you\u2019d look at each channel\u2019s **response curve** or **ROI vs. spend** plot from your model \u2014 the flattest curve (lowest marginal ROI) indicates the most saturation.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response claims print is often the most saturated, but the ground truth shows OOH is most saturated."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the saturation parameters in the knowledge base:\n\n| Channel | \u03b1 range | \u03bb range | Interpretation |\n|----------|----------|----------|----------------|\n| **TV-Natl** | 0.049\u20130.487 | 0.978\u20139.776 | Higher \u03bb \u21d2 more headroom |\n| **OOH_Media** | 0.116\u20131.161 | 0.745\u20137.447 | Higher \u03b1 \u21d2 steeper response, higher \u03bb \u21d2 more headroom |\n| **Print** | 0.060\u20130.598 | 0.648\u20136.479 | \u2014 |\n\n**Interpretation:**  \n- Lower \u03bb values indicate less headroom (more saturation).  \n- OOH has the lowest lower-bound \u03bb (0.745) and the highest \u03b1 (up to 1.161), suggesting it reaches saturation faster.  \n- TV and Print both have higher \u03bb ranges, implying more remaining headroom.\n\n\u2705 **Conclusion:** **OOH_Media** is the most saturated among TV, OOH, and Print.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH as the most saturated channel, consistent with the ground truth ranking OOH > Print > TV."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_055",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "ooh_S",
+        "print_S",
+        "search_S",
+        "facebook_S"
+      ],
+      "query": "What are the two biggest-spending channels?",
+      "expected_answer": "OOH (8,989,331.73) and TV (3,087,487.77).",
+      "expected_field": "total_spend"
+    },
+    "rag_clean": {
+      "response": "The two biggest-spending channels are:  \n\n1. **Out-of-Home (OOH)** \u2013 total spend\u202f\u2248\u202f8,989,331.73  \n2. **TV** \u2013 total spend\u202f\u2248\u202f3,087,487.77",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH and TV as the two biggest-spending channels with matching spend amounts."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model data, so I can\u2019t identify the exact two biggest-spending channels.  \n\nIn general, though, the \u201cbiggest-spending channels\u201d in a marketing mix model are those with the highest share of total media investment \u2014 for many brands, these are often **TV (or online video)** and **digital display/social**. However, this varies widely by industry and company.  \n\nIf you can share your channel spend data or a summary table from your model, I can help you identify which two channels have the largest budgets.",
+      "grade": {
+        "pass": false,
+        "reason": "The model did not identify OOH and TV as the two biggest-spending channels, instead giving a generic answer without the correct channels."
+      }
+    },
+    "rag_dirty": {
+      "response": "The two biggest-spending channels are:  \n\n1. **OOH_Media** \u2013 total spend\u202f\u2248\u202f8,989,331.73  \n2. **TV-Natl** \u2013 total spend\u202f\u2248\u202f3,087,487.77",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH and TV as the top two spending channels with matching spend amounts and correct ranking order."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_005",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "ooh_S",
+        "print_S"
+      ],
+      "query": "OOH or Print \u2014 which has the better return on investment?",
+      "expected_answer": "Print has higher ROI than OOH (8.603 vs 0.576).",
+      "expected_field": "roi"
+    },
+    "rag_clean": {
+      "response": "Print has the better return on investment (ROI).  \n\n- **Print ROI:** 8.60  \n- **Out-of-Home (OOH) ROI:** 0.58  \n\nSo, Print\u2019s ROI is much higher than OOH\u2019s at current spend levels.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that Print has a higher ROI than OOH and provides ROI values consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have your specific marketing mix model results, so I can\u2019t say definitively which channel performs better for your brand.  \n\nIn general terms, **OOH (out\u2011of\u2011home)** advertising often shows a stronger ROI than **print** in recent years, for a few reasons:  \n- **Reach and frequency:** OOH can deliver broad, repeated exposure in high\u2011traffic areas, often at a lower cost per impression.  \n- **Diminishing print circulation:** Many print publications have declining readership, which can reduce efficiency.  \n- **Attribution improvements:** Digital OOH formats allow better measurement and integration with mobile data, improving ROI tracking.  \n\nHowever, **print** can still outperform OOH in certain contexts\u2014especially for niche, high\u2011value audiences (e.g., luxury goods, B2B sectors, or local markets) where targeted placements in trusted publications drive strong engagement.\n\n**Best practice:**  \n- Use your marketing mix model to compare *marginal ROI* (incremental sales per incremental dollar spent) for each channel.  \n- Consider the role each plays in the funnel\u2014OOH for awareness and reach, print for credibility and depth.  \n- Test reallocating small portions of budget and re\u2011run the model to see how total ROI changes.\n\nWould you like me to outline how to interpret ROI coefficients from your MMM to make this comparison?",
+      "grade": {
+        "pass": false,
+        "reason": "The model response claims OOH often has stronger ROI than print, which contradicts the ground truth that print has higher ROI than OOH."
+      }
+    },
+    "rag_dirty": {
+      "response": "Print has the better return on investment.  \n\n- **Print ROI range:** 2.58\u202f\u2013\u202f25.81\u00d7  \n- **OOH ROI range:** 0.17\u202f\u2013\u202f1.73\u00d7  \n\nEven at the low end, Print\u2019s ROI exceeds OOH\u2019s high end, indicating Print is far more efficient at current spend levels.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that Print has a higher ROI than OOH, matching the ground truth comparison direction."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_004",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "facebook_S"
+      ],
+      "query": "Between TV and Facebook, which channel delivers a higher ROI?",
+      "expected_answer": "Facebook has higher ROI than TV (17.340 vs 5.893).",
+      "expected_field": "roi"
+    },
+    "rag_clean": {
+      "response": "Facebook delivers a higher ROI.  \n- **Facebook ROI:** 17.34  \n- **TV ROI:** 5.89  \n\nSo, Facebook is currently much more efficient in generating returns per dollar spent.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that Facebook has a higher ROI than TV and provides ROI values consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t say definitively which channel delivers a higher ROI for your brand.  \n\nIn general terms, **ROI differences between TV and Facebook** depend on several factors:  \n- **TV** often drives broad reach and long-term brand equity, but it can have higher costs and slower measurable response. ROI may appear lower in short-term models unless brand effects are captured.  \n- **Facebook (and other digital channels)** typically offers more precise targeting, faster feedback loops, and clearer attribution, so short-term ROI often looks higher\u2014though it may saturate quickly or have diminishing returns at higher spend levels.  \n\nIn many marketing mix studies, **digital channels like Facebook show higher short-term ROI**, while **TV contributes more to long-term brand and base sales**.  \n\nTo answer definitively, you\u2019d need to look at your model\u2019s ROI outputs (e.g., incremental revenue or profit per dollar spent) for each channel, ideally both short- and long-term.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly indicates that Facebook generally has higher short-term ROI than TV, consistent with the ground truth that Facebook\u2019s ROI is higher than TV\u2019s."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the fitted model outputs:\n\n- **TV-Natl (tv_S)** ROI range: **1.77\u201317.68\u00d7**  \n- **Facebook (facebook_S)** ROI range: **5.20\u201352.02\u00d7**\n\n\u2705 **Facebook delivers the higher ROI**, with both a higher minimum and maximum estimated return range compared to TV.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Facebook as having the higher ROI than TV, consistent with the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_012",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "print_S"
+      ],
+      "query": "Compare total spend between TV and Print.",
+      "expected_answer": "TV has higher total spend than Print (3,087,487.77 vs 775,555.51).",
+      "expected_field": "total_spend"
+    },
+    "rag_clean": {
+      "response": "TV total spend: **3,087,487.77**  \nPrint total spend: **775,555.51**  \n\n\u2705 **TV spend is about 4\u00d7 higher** than Print spend.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly reports the total spend values for TV and Print and accurately states that TV spend is higher, consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model data, so I can\u2019t provide the actual spend figures.  \n\nIn general, to compare total spend between **TV** and **Print**, you would:  \n1. **Aggregate spend data** for each channel over the analysis period (e.g., sum all weekly or monthly TV spend, and do the same for Print).  \n2. **Compare totals** directly (e.g., TV spend = \\$X million vs. Print spend = \\$Y million).  \n3. Optionally, **calculate the share of total marketing spend** for each channel:  \n   \\[\n   \\text{TV share} = \\frac{\\text{TV spend}}{\\text{Total marketing spend}}, \\quad\n   \\text{Print share} = \\frac{\\text{Print spend}}{\\text{Total marketing spend}}\n   \\]\n4. You can also compare **ROI or efficiency** if your model provides incremental sales or contribution per channel.\n\nIf you can share the spend data or summary table, I can help you compute and interpret the comparison.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not state that TV has higher total spend than Print or provide the correct figures, so it fails to convey the factual comparison."
+      }
+    },
+    "rag_dirty": {
+      "response": "- **TV (TV\u2011Natl)** total spend: **\\$3,087,487.77**  \n- **Print** total spend: **\\$775,555.51**\n\n\u2705 **TV spend is roughly 4\u00d7 higher** than Print spend.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that TV spend is higher than Print and provides the accurate spend amounts and comparison direction."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_028",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "print_S",
+        "search_S"
+      ],
+      "query": "Print vs Search \u2014 which drives more contribution?",
+      "expected_answer": "Search has higher total contribution than Print (10,518,119.52 vs 6,672,323.45).",
+      "expected_field": "total_contribution"
+    },
+    "rag_clean": {
+      "response": "Search drives more contribution than Print.  \n\n- **Search** total contribution: **10,518,119.52**  \n- **Print** total contribution: **6,672,323.45**  \n\n\u2705 **Search contributes about 3.8\u202fmillion more** to total outcomes than Print.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that Search drives more contribution than Print and provides the exact matching figures from the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have your specific marketing mix model results, so I can\u2019t say definitively which channel contributes more in your case.  \n\nIn general terms, **print** and **search** tend to play very different roles in the marketing mix:\n\n- **Print** (magazines, newspapers, direct mail) often drives **upper\u2011funnel awareness** and can have a longer\u2011term brand equity effect. Its short\u2011term sales contribution is usually smaller and slower to appear, but it can support other channels by increasing baseline demand.\n\n- **Search** (paid or organic) is typically a **lower\u2011funnel, high\u2011intent** channel. It often shows a stronger and more immediate sales contribution per dollar spent, because it captures consumers who are already considering purchase.\n\nIn most modern MMMs, **search tends to show higher short\u2011term ROI and contribution to incremental sales**, while **print contributes more to long\u2011term brand effects** but with lower immediate efficiency.  \n\nTo know which truly drives more contribution for your brand, you\u2019d need to look at your model\u2019s **decomposed contributions** (e.g., % of total incremental sales or revenue attributed to each channel) and consider both **short\u2011term and long\u2011term effects**.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not explicitly state that Search drives more contribution than Print, which is the factual answer."
+      }
+    },
+    "rag_dirty": {
+      "response": "From the model outputs:  \n- **Print** total contribution: **6,672,323**  \n- **Search (SEM)** total contribution: **10,518,120**\n\n\u2705 **Search drives more contribution** than Print in the current fitted model.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly states that Search has a higher total contribution than Print and provides matching figures consistent with the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_030",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "search_S",
+        "facebook_S"
+      ],
+      "query": "Compare Search and Facebook on total contribution.",
+      "expected_answer": "Search has higher total contribution than Facebook (10,518,119.52 vs 7,738,995.52).",
+      "expected_field": "total_contribution"
+    },
+    "rag_clean": {
+      "response": "Search has a total contribution of **10,518,119.52**, while Facebook\u2019s total contribution is **7,738,995.52**.  \n\u27a1\ufe0f **Search contributes more overall** than Facebook by about **2.78 million** in modeled incremental impact.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states the total contributions for Search and Facebook and accurately concludes that Search contributes more overall by approximately 2.78 million."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have your specific model outputs or contribution figures, so I can only describe how to compare them in general terms.  \n\nIn a marketing mix model (MMM), **total contribution** for a channel such as Search or Facebook is typically calculated as:  \n\n\\[\n\\text{Total Contribution} = \\text{Channel Spend} \\times \\text{Estimated ROI (or ROAS)}\n\\]\nor equivalently, it can be derived directly from the model\u2019s predicted incremental sales or revenue attributed to that channel over the analysis period.\n\nTo compare **Search vs. Facebook**:\n\n1. **Look at total incremental revenue (or conversions)** attributed to each channel.  \n   - If Search\u2019s modeled contribution is higher, it means Search drove more incremental business impact overall.  \n   - If Facebook\u2019s is higher, it was the stronger driver in total terms.\n\n2. **Consider efficiency as well as scale.**  \n   - A channel might have a higher total contribution simply because it had a much larger spend.  \n   - Comparing ROI or marginal ROI helps you see which channel is more efficient per dollar spent.\n\n3. **Interpretation example (hypothetical):**  \n   - If Search contributed \\$5M in incremental revenue on \\$1M spend (ROI = 5.0)  \n   - and Facebook contributed \\$3M on \\$0.5M spend (ROI = 6.0),  \n   then Search has the higher *total* contribution, but Facebook is more *efficient*.\n\nIf you can share the modeled contribution or ROI numbers, I can help you interpret which channel is stronger in total impact and efficiency.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not state that Search has a higher total contribution than Facebook, which is the key factual comparison in the ground truth."
+      }
+    },
+    "rag_dirty": {
+      "response": "From the model outputs:  \n- **Search (SEM)** total contribution: **10,518,119.52**  \n- **Facebook (FB)** total contribution: **7,738,995.52**\n\n\u2705 **Search contributed more overall** than Facebook in total modeled revenue impact.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly states that Search has a higher total contribution than Facebook with matching values and correct comparison direction."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_065",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "ooh_S",
+        "print_S",
+        "search_S",
+        "facebook_S"
+      ],
+      "query": "Which channel has the smallest total spend?",
+      "expected_answer": "Facebook, with total spend of 446,296.83.",
+      "expected_field": "total_spend"
+    },
+    "rag_clean": {
+      "response": "The channel with the smallest total spend is **Facebook**, with a spend of **\\$446,296.83**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Facebook as the channel with the smallest total spend and provides the exact matching amount."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model data or spend figures, so I can\u2019t identify which channel has the smallest total spend in your case.  \n\nIn general, to find the channel with the smallest total spend, you would:  \n1. **Aggregate spend data** by channel (e.g., TV, Paid Search, Social, Display, etc.) over the analysis period.  \n2. **Sum the spend** for each channel.  \n3. **Compare totals** and identify the channel with the lowest value.  \n\nIf you can share the spend table or summary from your model, I can help you interpret which channel has the smallest total spend.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not identify Facebook as the channel with the smallest total spend, failing to provide the correct factual answer."
+      }
+    },
+    "rag_dirty": {
+      "response": "The channel with the smallest total spend is **Facebook (FB)**, with a total spend of **\\$446,296.83**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Facebook as the channel with the smallest total spend and provides the exact matching amount."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_078",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "ooh_S",
+        "print_S"
+      ],
+      "query": "Compare TV, OOH, and Print on lam_mean.",
+      "expected_answer": "TV (3.2586) > OOH (2.4822) > Print (2.1595).",
+      "expected_field": "lam_mean"
+    },
+    "rag_clean": {
+      "response": "Here are the **lam_mean** values (which indicate how much headroom remains before diminishing returns set in):  \n\n- **TV:** 3.26  \n- **Out-of-Home (OOH):** 2.48  \n- **Print:** 2.16  \n\n**Comparison:**  \nTV has the highest lam_mean, suggesting the most headroom before saturation. OOH is moderate, and Print has the least headroom among the three.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly lists TV > OOH > Print with matching lam_mean values and the correct ranking direction."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have your specific model outputs or data, so I can\u2019t give the actual *lam_mean* values for TV, OOH, and Print.  \n\nIn general terms for a marketing mix model (MMM):  \n\n- **TV** often shows a relatively **high lam_mean** (adstock or carryover parameter), meaning its effects decay more slowly over time. This reflects that TV campaigns tend to build awareness and brand memory that persist for several weeks.  \n- **OOH (Out-of-Home)** typically has a **moderate lam_mean**, since exposure is frequent but passive\u2014people see billboards or transit ads repeatedly, but the message retention may not last as long as TV.  \n- **Print** usually has a **lower lam_mean**, as its reach and frequency are lower and the effect tends to decay faster once the publication cycle ends.  \n\nSo, if you were comparing them qualitatively, you\u2019d often expect:  \n**TV lam_mean > OOH lam_mean > Print lam_mean.**\n\nIf you can share the actual model outputs, I can help interpret the numerical differences more precisely.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states the ranking TV > OOH > Print for lam_mean, matching the ground truth ordering even though it omits exact numbers."
+      }
+    },
+    "rag_dirty": {
+      "response": "The knowledge base does not provide single \u201clam_mean\u201d point estimates\u2014only **ranges**. Comparing those:\n\n- **TV-Natl:** lam range\u202f=\u202f0.978\u202f\u2013\u202f9.776  \n- **OOH_Media:** lam range\u202f=\u202f0.745\u202f\u2013\u202f7.447  \n- **Print:** lam range\u202f=\u202f0.648\u202f\u2013\u202f6.479  \n\n**Interpretation:**  \nTV shows the **highest lam range**, implying the greatest potential headroom before diminishing returns. OOH is next, and Print has the lowest lam range, suggesting it may reach saturation sooner.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response discusses lam ranges instead of lam_mean values and does not provide or confirm the correct ranking TV > OOH > Print based on lam_mean."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_072",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "ooh_S",
+        "print_S",
+        "search_S"
+      ],
+      "query": "Among OOH, Print, and Search, rank them by ROI.",
+      "expected_answer": "Print (8.603) > Search (8.548) > OOH (0.576).",
+      "expected_field": "roi"
+    },
+    "rag_clean": {
+      "response": "Based on the current fitted ROI values:\n\n1. **Print** \u2013 ROI\u202f=\u202f8.60  \n2. **Search** \u2013 ROI\u202f=\u202f8.55  \n3. **Out\u2011of\u2011Home (OOH)** \u2013 ROI\u202f=\u202f0.58  \n\n**Ranking (highest to lowest ROI):** Print \u2192 Search \u2192 OOH.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly ranks Print highest, then Search, then OOH, with ROI values matching the ground truth within rounding tolerance."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have your specific model results, so I can only answer based on general marketing analytics patterns.  \n\nTypically, when comparing **OOH (out\u2011of\u2011home), Print, and Search** in terms of *ROI (return on investment)*:\n\n1. **Search** \u2013 Usually highest ROI. It\u2019s highly measurable, intent\u2011driven, and can be optimized in real time.  \n2. **OOH** \u2013 Often mid\u2011range ROI. It builds awareness efficiently at scale, but attribution is harder and effects are more upper\u2011funnel.  \n3. **Print** \u2013 Usually lowest ROI in most modern media mixes, as reach and measurability are limited and costs per impression are relatively high.\n\nThat said, the exact ranking can vary by category, creative quality, and market conditions. For example, luxury or local retail brands might see stronger returns from Print or OOH than from Search.  \n\nIf you have model coefficients or ROI outputs, those would give the definitive ranking for your case.",
+      "grade": {
+        "pass": false,
+        "reason": "The model ranks Search > OOH > Print, but the ground truth ranking is Print > Search > OOH, so the order is incorrect."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the fitted ROI ranges in the knowledge base:\n\n| Channel | ROI Range (x) | Rank (Highest \u2192 Lowest) |\n|----------|----------------|--------------------------|\n| **Print** | 2.58\u202f\u2013\u202f25.81 | **1** |\n| **Search (SEM)** | 2.56\u202f\u2013\u202f25.65 | **2** |\n| **OOH** | 0.17\u202f\u2013\u202f1.73 | **3** |\n\n\u2705 **Ranking by ROI:** **Print > Search > OOH**",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly ranks Print highest, then Search, then OOH, matching the ground truth order."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_026",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "ooh_S",
+        "search_S"
+      ],
+      "query": "Compare OOH and Search contribution totals.",
+      "expected_answer": "Search has higher total contribution than OOH (10,518,119.52 vs 5,177,652.77).",
+      "expected_field": "total_contribution"
+    },
+    "rag_clean": {
+      "response": "Out-of-Home (OOH) has a total contribution of **5,177,652.77**, while Search contributes **10,518,119.52**.  \n\u27a1\ufe0f **Search\u2019s contribution is roughly double that of OOH.**",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states the contribution totals for OOH and Search and accurately notes that Search\u2019s contribution is higher, consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t provide the actual contribution totals for Out\u2011of\u2011Home (OOH) and Search.  \n\nIn general terms, here\u2019s how you can compare them:\n\n1. **Locate each channel\u2019s contribution** \u2013 In your MMM output, find the total incremental sales (or conversions, revenue, etc.) attributed to OOH and to Search. These are often expressed in absolute units (e.g., dollars, sales) or as a percentage of total incremental impact.\n\n2. **Compare absolute and relative impact** \u2013  \n   - *Absolute contribution*: Which channel drove more total incremental value?  \n   - *Relative contribution*: What share of total marketing impact did each represent?\n\n3. **Contextualize efficiency** \u2013 Even if Search contributes more in total, OOH might have higher reach or brand\u2011building effects that aren\u2019t fully captured in short\u2011term sales. Conversely, Search often shows stronger short\u2011term ROI because it captures demand closer to conversion.\n\n4. **Trend over time** \u2013 Check whether OOH\u2019s contribution is growing (perhaps due to creative or placement improvements) or if Search\u2019s share is stable or declining due to saturation or competition.\n\nIf you can share the specific contribution numbers or percentages from your model, I can help you interpret the comparison more precisely.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not state that Search has a higher total contribution than OOH or provide the correct figures, so it fails to confirm the factual comparison."
+      }
+    },
+    "rag_dirty": {
+      "response": "- **OOH (Out-of-Home)** total contribution: **5,177,652.77**  \n- **Search (SEM)** total contribution: **10,518,119.52**\n\n\u2705 **Search contributes roughly double** what OOH does in total modeled contribution.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states both totals and the direction of comparison, matching the ground truth exactly."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_092",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "search_S",
+        "print_S"
+      ],
+      "query": "By how much does Search's contribution exceed Print's?",
+      "expected_answer": "Search's contribution exceeds Print's by 3,845,796.07 (10,518,119.52 - 6,672,323.45).",
+      "expected_field": "total_contribution"
+    },
+    "rag_clean": {
+      "response": "Search\u2019s total contribution is **10,518,119.52**, while Print\u2019s is **6,672,323.45**.  \n\nThe difference is:  \n10,518,119.52 \u2212 6,672,323.45 = **3,845,796.07**\n\n\u2705 **Search\u2019s contribution exceeds Print\u2019s by approximately 3.85\u202fmillion.**",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states both contributions and computes the difference as 3,845,796.07, matching the ground truth exactly."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results or contribution figures, so I can\u2019t give a numeric answer.  \n\nIn general, to find how much **Search\u2019s contribution exceeds Print\u2019s**, you would calculate:  \n\n\\[\n\\text{Difference} = \\text{Search Contribution} - \\text{Print Contribution}\n\\]\n\nIf your model expresses contributions as percentages of total sales, the result will be in percentage points. If they\u2019re in monetary terms (e.g., dollars), the result will be in the same units.\n\nIf you can share the contribution values for Search and Print from your model, I can show you exactly how to compute the difference.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not provide the numeric difference of 3,845,796.07 as required by the ground truth."
+      }
+    },
+    "rag_dirty": {
+      "response": "Search\u2019s total contribution is **10,518,119.52**, while Print\u2019s is **6,672,323.45**.  \nThe difference (Search minus Print) is **\u2248\u202f3,845,796.07**.  \n\n\u2705 **Search\u2019s contribution exceeds Print\u2019s by about\u202f3.85\u202fmillion.**",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states both contribution values and computes the difference as 3,845,796.07, matching the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_084",
+      "category": "allocation_strategy",
+      "query": "If we pour a lot of new money into Search, will it still perform well?",
+      "expected_answer": "Caution \u2014 Search has the lowest headroom (lam 2.0260) of all channels, so returns will diminish fastest there among the five channels.",
+      "expected_field": "headroom_comparison"
+    },
+    "rag_clean": {
+      "response": "Based on the current Marketing Mix Model results:\n\n- **Search ROI (current):**\u202f8.55 \u2014 already very strong.  \n- **Saturation (\u03bb\u202f=\u202f2.03, \u03b1\u202f=\u202f0.33):**\u202fmoderate headroom before diminishing returns, but not huge.  \n  - A lower \u03bb would mean it\u2019s close to saturation; a higher \u03bb means more room to grow. Search\u2019s \u03bb is mid\u2011range compared with other channels (TV\u202f=\u202f3.26, Facebook\u202f=\u202f2.33, Print\u202f=\u202f2.16, OOH\u202f=\u202f2.48).\n\n**Interpretation:**  \nSearch is currently highly efficient, but its saturation parameters suggest it\u2019s not the channel with the most remaining headroom. Pouring *a lot* of new money into it would likely push it into diminishing returns relatively quickly.\n\n**Recommendation:**  \nSearch should remain a priority for incremental investment, but very large increases may not sustain the same ROI. If you have substantial new budget, consider splitting it\u2014Search for near\u2011term efficiency, and channels like **TV** (higher \u03bb\u202f=\u202f3.26, more headroom) for scalable growth.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response incorrectly states that Search\u2019s \u03bb is mid\u2011range and not the lowest, while the ground truth says Search has the lowest headroom (\u03bb\u202f=\u202f2.0260) among all channels."
+      }
+    },
+    "no_rag": {
+      "response": "That depends on how saturated your current Search spend already is and what your marketing mix model (MMM) shows about its **response curve** or **diminishing returns**.  \n\nIn general terms (since I don\u2019t have your specific model outputs):  \n\n- **Search typically has diminishing returns.** At low spend levels, incremental dollars often perform very efficiently because you\u2019re capturing high-intent users. As you increase spend, you start bidding on lower-intent keywords or audiences, and the marginal ROI drops.  \n- **Elasticity matters.** Your MMM should estimate a spend\u2013response curve for Search. If the curve is already flattening, large new investments will likely yield lower incremental performance.  \n- **Channel interactions.** Search can also benefit from other channels (e.g., awareness from TV or social can drive more branded search). If you increase Search in isolation, you might not see the same lift as when other channels are active.  \n- **Practical test:** You can run a controlled geo or time-based experiment to validate the MMM\u2019s prediction before committing a large budget shift.\n\nSo, in short: pouring a lot of new money into Search *might* still perform well if you\u2019re under-invested, but if your current spend is near the saturation point, expect diminishing incremental returns. The best next step is to check your model\u2019s response curve or run a small-scale test to confirm.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not mention that Search has the lowest headroom among all channels, which is the key fact from the ground truth."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the current fitted model outputs, **Search (SEM)** shows a strong ROI range of **2.56\u201325.65x**, indicating high efficiency at its current spend level. Its **saturation \u03bb range (0.608\u20136.078)** suggests **moderate headroom** before diminishing returns set in \u2014 not as high as Facebook\u2019s, but still healthy.  \n\nSo, **Search is performing well now**, but \u201cpouring a lot\u201d of new money into it would likely push it further along its saturation curve, where incremental ROI would decline. The model cannot predict exactly how much performance would drop without a simulator, but qualitatively:  \n\n- **Good near-term efficiency** (high ROI now)  \n- **Some, but not unlimited, headroom** (moderate \u03bb)  \n\n**Recommendation:** Search can likely absorb *some* additional budget efficiently, but if you plan a large increase, expect diminishing returns. Consider balancing incremental spend between Search and Facebook, which shows both higher ROI and slightly more headroom.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response claims Search has moderate headroom, but the ground truth states it has the lowest headroom and will diminish fastest, which contradicts the correct interpretation."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_090",
+      "category": "allocation_strategy",
+      "query": "Is there any channel with ROI below breakeven?",
+      "expected_answer": "Yes \u2014 OOH, with ROI of 0.576x (below 1.0).",
+      "expected_field": "other"
+    },
+    "rag_clean": {
+      "response": "Yes. The **Out-of-Home (OOH)** channel has an ROI of **0.576**, which is **below breakeven (ROI\u202f=\u202f1)** \u2014 meaning it currently returns less than it costs. All other channels have ROI values above 1.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH as the only channel below breakeven with an ROI of 0.576, matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t see the actual ROI values for each channel.  \n\nIn general, to determine whether any channel is below breakeven, you would:  \n1. **Define breakeven ROI** \u2013 typically an ROI of 1.0 (or 100%) means you\u2019re earning back exactly what you spend.  \n2. **Compare each channel\u2019s ROI** \u2013 any channel with ROI < 1.0 is below breakeven, meaning it\u2019s not covering its cost.  \n\nIf you share the ROI figures from your model, I can help interpret which channels are underperforming and what that might imply for budget optimization.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response fails to identify that OOH has an ROI of 0.576x below breakeven, providing only general guidance instead of the specific factual answer."
+      }
+    },
+    "rag_dirty": {
+      "response": "Yes.  \nAccording to the fitted ROI ranges in the knowledge base, **OOH_Media** (Out\u2011of\u2011Home) has a lower\u2011bound ROI of **0.17\u00d7**, which is below breakeven (1\u00d7).  \nAll other active channels (TV\u2011Natl, Print, SEM, Facebook) have ROI ranges whose lower bounds are above 1\u00d7, so OOH is the only one that potentially operated below breakeven at current spend levels.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH (Out-of-Home) as the only channel with ROI below breakeven, consistent with the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_070",
+      "category": "allocation_strategy",
+      "query": "If leadership demands one channel be zeroed out, which is defensible?",
+      "expected_answer": "OOH \u2014 it's the only channel with ROI below 1.0.",
+      "expected_field": "decrease_candidate"
+    },
+    "rag_clean": {
+      "response": "Based on the current fitted Marketing Mix Model results, **Out\u2011of\u2011Home (OOH)** is the most defensible channel to zero out.  \n\n**Reasoning:**\n- **ROI:** OOH has by far the lowest ROI (0.58), meaning it returns only \\$0.58 in contribution per \\$1 spent \u2014 well below all other channels.  \n- **Spend level:** It already absorbs the largest budget (\\$8.99\u202fM), so cutting it would free substantial funds.  \n- **Saturation:** Its \u03bb\u202f=\u202f2.48 suggests moderate headroom, but given the poor efficiency, that headroom is not translating into strong returns.  \n\nBy contrast, channels like **Facebook (ROI\u202f17.3)**, **Print (ROI\u202f8.6)**, **Search (ROI\u202f8.5)**, and **TV (ROI\u202f5.9)** are all performing much better and would be harder to justify eliminating.  \n\n\u2705 **Recommendation:** If one channel must be zeroed out, eliminate **Out\u2011of\u2011Home (OOH)** \u2014 it is the least efficient and most overspent.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH as the channel to zero out because it has ROI below 1.0, consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "In a marketing mix model (MMM) context, the defensible choice of which channel to \u201czero out\u201d (i.e., cut entirely) depends on **incremental ROI, strategic role, and risk to the overall marketing system**. Since I don\u2019t have your model\u2019s specific coefficients or elasticities, here\u2019s how you can reason through it generally:\n\n1. **Start with Incremental ROI:**  \n   - Identify the channel with the **lowest incremental ROI** (incremental revenue or profit per dollar spent).  \n   - If a channel\u2019s ROI is below breakeven (e.g., <1.0 for revenue ROI or negative profit contribution), that\u2019s the most defensible candidate to cut.\n\n2. **Check for Halo and Synergy Effects:**  \n   - Some channels (like brand TV or paid search) may have **indirect effects** on others.  \n   - If a low-ROI channel drives awareness or assists conversion in other channels, cutting it could reduce total performance more than expected.  \n   - Conversely, if a channel is siloed and has minimal halo effects, it\u2019s safer to zero out.\n\n3. **Consider Strategic and Operational Constraints:**  \n   - If a channel supports long-term brand equity (e.g., sponsorships, PR, upper-funnel video), cutting it might harm future demand.  \n   - If a channel is purely tactical (e.g., a retargeting network with diminishing returns), it\u2019s easier to justify cutting.\n\n4. **Scenario Testing:**  \n   - Use the MMM to simulate \u201cchannel = 0\u201d and observe the predicted impact on total sales and ROI.  \n   - The channel whose removal causes the smallest total loss (or even improves efficiency) is the most defensible.\n\n**In practice:**  \n- Channels often found to be defensible to zero out (depending on the business) include **low-performing display networks, under-optimized affiliates, or small experimental channels** with limited incremental impact.  \n- Channels rarely defensible to zero out entirely include **search (especially branded), core social platforms, or TV if they drive awareness and synergy**.\n\n**Summary:**  \nZero out the channel with the **lowest incremental ROI and weakest synergy**, supported by MMM scenario results and strategic rationale. Always frame the recommendation as data-driven and risk-aware rather than purely cost-cutting.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not identify OOH as the defensible channel to zero out, which contradicts the ground truth that OOH is the only channel with ROI below 1.0."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the current fitted MMM outputs:  \n\n- **OOH_Media** has the weakest performance \u2014 ROI range only **0.17\u20131.73x**, meaning it often returns less than or roughly break-even on spend.  \n- It also has the **highest spend** (\u2248\u202f$8.99\u202fM) but only **$5.18\u202fM** in contribution, implying low efficiency.  \n- Other channels (Facebook, Search, Print, TV) all show much higher ROI ranges and/or stronger contribution relative to spend.  \n\n\u2705 **Defensible channel to zero out:** **OOH_Media**  \n**Rationale:** It is the least efficient, most heavily funded, and shows limited incremental return potential compared with other channels. Cutting it would free budget with minimal expected performance loss.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH_Media as the defensible channel to zero out because it has ROI below 1.0, consistent with the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_054",
+      "category": "allocation_strategy",
+      "query": "Where is money most clearly being wasted in the current mix?",
+      "expected_answer": "OOH \u2014 ROI of 0.576x means less than a dollar returned per dollar spent.",
+      "expected_field": "decrease_candidate"
+    },
+    "rag_clean": {
+      "response": "Based on the current fitted Marketing Mix Model results, **Out-of-Home (OOH)** is the clearest case of wasted spend:\n\n| Channel | ROI | Spend | Contribution | Comment |\n|----------|------|--------|---------------|----------|\n| **OOH** | **0.58** | 8.99M | 5.18M | ROI < 1 \u2192 returns less than cost |\n| TV | 5.89 | 3.09M | 18.19M | Efficient |\n| Print | 8.60 | 0.78M | 6.67M | Very efficient |\n| Search | 8.55 | 1.23M | 10.52M | Very efficient |\n| Facebook | 17.34 | 0.45M | 7.74M | Extremely efficient |\n\n**Reasoning:**  \nOOH\u2019s ROI (0.58) is well below 1, meaning each dollar spent returns only $0.58 in contribution \u2014 a net loss. It also has the **largest spend** of all channels, so the waste is material.  \n\n**Recommendation:**  \nReduce or reallocate OOH budget toward higher-ROI channels such as **Facebook**, **Print**, or **Search**, which are delivering far stronger returns at current spend levels.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH as the wasted spend channel with ROI below 1, consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results or data, so I can\u2019t point to a particular channel or tactic with certainty.  \n\nIn general, when evaluating where money may be wasted in a marketing mix, analysts look for:  \n\n1. **Low ROI or negative marginal ROI channels** \u2013 Spend that isn\u2019t generating incremental sales or conversions. For example, if increasing spend in a channel doesn\u2019t move sales, that\u2019s a sign of saturation or inefficiency.  \n2. **High spend with low contribution** \u2013 Channels that take a large share of budget but contribute little to total incremental revenue.  \n3. **Overlapping or cannibalizing channels** \u2013 For instance, paid search spending that mostly captures traffic you would have gotten organically.  \n4. **Poor targeting or frequency waste** \u2013 Ads shown too often to the same audience or to audiences unlikely to convert.  \n5. **Timing mismatches** \u2013 Spend that doesn\u2019t align with periods of high consumer responsiveness (e.g., heavy spend when demand is seasonally low).  \n\nIf you can share the model\u2019s ROI or elasticity estimates by channel, I can help interpret which areas are likely over\u2011 or under\u2011invested. Without those figures, the best next step is to review each channel\u2019s incremental ROI and marginal response curve to identify where additional spend no longer drives meaningful returns.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not identify OOH as the channel where money is being wasted, which contradicts the ground truth."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the current fitted ROI ranges and spend levels in the knowledge base:\n\n| Channel | Spend ($) | ROI Range (x) | Interpretation |\n|----------|------------|---------------|----------------|\n| **OOH_Media** | 8,989,332 | **0.17\u20131.73** | ROI mostly below 1\u00d7 \u2192 likely unprofitable at current spend |\n| TV-Natl | 3,087,488 | 1.77\u201317.68 | Broad range, but lower bound >1\u00d7 \u2192 likely positive ROI |\n| Print | 775,556 | 2.58\u201325.81 | Strong ROI range |\n| SEM | 1,230,427 | 2.56\u201325.65 | Strong ROI range |\n| FB | 446,297 | 5.20\u201352.02 | Highest ROI range |\n\n**Conclusion:**  \nMoney is most clearly being wasted in **Out-of-Home (OOH_Media)** \u2014 it has by far the lowest ROI range (0.17\u20131.73\u00d7) and the highest spend. This suggests it\u2019s the least efficient channel and a prime candidate for budget reduction or reallocation.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH as the channel where money is being wasted, consistent with the ground truth that OOH has ROI below 1x."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_029",
+      "category": "allocation_strategy",
+      "query": "Should TV spend be reduced to fund Print?",
+      "expected_answer": "No \u2014 TV has good ROI (5.893x) and the most saturation headroom of any channel (lam 3.2586), while Print has among the least headroom (lam 2.1595); the data doesn't support moving money from TV to Print.",
+      "expected_field": "decrease_candidate"
+    },
+    "rag_clean": {
+      "response": "Yes \u2014 reallocating some TV budget to Print looks justified.  \n\n**Reasoning from the current fitted MMM results:**\n- **TV:** ROI\u202f=\u202f5.89 on\u202f$3.09\u202fM\u202fspend.  \n- **Print:** ROI\u202f=\u202f8.60 on\u202f$0.78\u202fM\u202fspend.  \n- Print\u2019s ROI is ~46% higher than TV\u2019s, and its spend base is much smaller, suggesting it\u2019s still under\u2011invested relative to its efficiency.  \n- TV\u2019s saturation parameter (\u03bb\u202f=\u202f3.26) is somewhat higher than Print\u2019s (\u03bb\u202f=\u202f2.16), meaning TV has a bit more headroom, but given its already large budget, incremental dollars there are less efficient than shifting to the higher\u2011ROI Print channel.\n\n**Recommendation:**  \nReduce TV spend modestly and reallocate to Print to capture higher marginal efficiency, while monitoring for diminishing returns in Print as spend rises.",
+      "grade": {
+        "pass": false,
+        "reason": "The model recommends shifting spend from TV to Print, contradicting the ground truth that TV should not be reduced because it has higher headroom and strong ROI compared to Print."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have your specific marketing mix model results, so I can\u2019t say definitively whether TV spend should be reduced to fund Print.  \n\nIn general, the decision depends on several factors your model should quantify:  \n\n1. **ROI or Marginal ROI:**  \n   - Compare the *marginal ROI* (the incremental return for the next dollar spent) of TV versus Print.  \n   - If Print\u2019s marginal ROI is higher than TV\u2019s, shifting some budget from TV to Print could improve total returns.  \n   - If TV\u2019s marginal ROI is higher, reducing TV spend would likely hurt performance.\n\n2. **Diminishing Returns and Saturation:**  \n   - If TV is already at or beyond its saturation point (where additional spend yields little incremental impact), reallocating some funds to Print could be efficient.  \n   - Conversely, if Print is already saturated, extra spend there may not add much.\n\n3. **Synergies and Halo Effects:**  \n   - TV often drives awareness that can enhance the effectiveness of other channels, including Print.  \n   - If your model captures cross-channel effects, check whether reducing TV would weaken Print\u2019s performance.\n\n4. **Strategic and Creative Considerations:**  \n   - TV and Print may serve different roles in the funnel (e.g., TV for awareness, Print for consideration).  \n   - Budget shifts should align with campaign objectives and audience reach.\n\n**How to decide:**  \nRun a scenario analysis in your MMM or budget optimizer: simulate a small reallocation (e.g., -10% TV, +10% Print) and compare predicted sales or ROI. That will show whether the shift is beneficial.\n\nWithout those model outputs, the best general advice is: **base the decision on marginal ROI and channel synergies, not just total ROI or spend levels.**",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not answer the question with the factual conclusion that TV should not be reduced to fund Print; it avoids taking a stance despite the ground truth clearly stating that TV has higher ROI and more headroom than Print."
+      }
+    },
+    "rag_dirty": {
+      "response": "Yes \u2014 based on the current fitted MMM results, **reducing TV to fund Print** looks justified.  \n\n**Reasoning:**\n- **TV (TV\u2011Natl)** ROI range: **1.77\u201317.68x**  \n- **Print** ROI range: **2.58\u201325.81x**  \n  \u2192 Print\u2019s ROI range is consistently higher, indicating stronger efficiency at its current spend.  \n- **Spend levels:** TV spend \u2248\u202f$3.1\u202fM vs. Print \u2248\u202f$0.78\u202fM  \n  \u2192 Print is delivering higher returns on a much smaller budget, suggesting it\u2019s relatively underspent.  \n- **Saturation headroom:** Print\u2019s \u03bb range (0.65\u20136.48) is comparable to TV\u2019s (0.98\u20139.78), so both have some headroom, but Print\u2019s higher ROI implies more incremental efficiency per dollar.\n\n**Recommendation:**  \nShift some budget from TV to Print, as Print currently yields higher ROI and appears underfunded relative to its performance. Re\u2011validate with updated data before large reallocations, since these figures are from a pre\u2011update model.",
+      "grade": {
+        "pass": false,
+        "reason": "The model recommends shifting spend from TV to Print, contradicting the ground truth that TV has higher ROI and more headroom, so spend should not be reduced."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_058",
+      "category": "allocation_strategy",
+      "query": "If you had to prioritize channels for incremental budget, what order would you use?",
+      "expected_answer": "Facebook, then TV, then Print, then Search; OOH last / not recommended (directional/qualitative).",
+      "expected_field": "other"
+    },
+    "rag_clean": {
+      "response": "Based on the **current fitted ROI** (efficiency) and **saturation headroom (\u03bb)** from the model, the priority order for incremental budget would be:\n\n1. **Facebook** \u2013 Highest ROI (17.34) and moderate headroom (\u03bb\u202f=\u202f2.33) \u2192 extremely efficient and still some room before saturation.  \n2. **Print** \u2013 Strong ROI (8.60) with moderate headroom (\u03bb\u202f=\u202f2.16) \u2192 efficient and not yet fully saturated.  \n3. **Search** \u2013 High ROI (8.55) but slightly lower headroom (\u03bb\u202f=\u202f2.03) \u2192 still a good performer.  \n4. **TV** \u2013 Mid ROI (5.89) but the **highest headroom** (\u03bb\u202f=\u202f3.26) \u2192 less efficient now, but could scale well if creative or targeting improves.  \n5. **Out\u2011of\u2011Home (OOH)** \u2013 Lowest ROI (0.58) despite decent headroom (\u03bb\u202f=\u202f2.48) \u2192 least efficient use of incremental funds.\n\n\u2705 **Recommended prioritization for incremental budget:**  \n**1. Facebook \u2192 2. Print \u2192 3. Search \u2192 4. TV \u2192 5. OOH**\n\nThis balances current efficiency (ROI) with remaining response potential (saturation headroom).",
+      "grade": {
+        "pass": false,
+        "reason": "The model ranks Print and Search ahead of TV, while the ground truth specifies Facebook first, then TV, then Print, then Search, with OOH last."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results or channel performance data, so I can\u2019t give a data\u2011driven ranking. However, here\u2019s how you would generally prioritize channels for incremental budget based on standard marketing mix modeling (MMM) principles:\n\n1. **Start with marginal ROI (or marginal ROAS):**  \n   - Rank channels by their *incremental return per additional dollar spent*, not by total ROI.  \n   - Channels with the highest marginal ROI should receive the next dollar of spend until their marginal ROI falls to parity with others.\n\n2. **Consider scalability and saturation:**  \n   - Even if a channel has a high ROI, it may saturate quickly.  \n   - Use response curves from your MMM to see where diminishing returns begin.\n\n3. **Account for strategic and funnel roles:**  \n   - Some channels (e.g., brand TV, online video) drive long\u2011term brand equity, while others (e.g., paid search, retargeting) capture short\u2011term demand.  \n   - Balance short\u2011term efficiency with long\u2011term growth.\n\n4. **Typical pattern (if you had no data):**  \n   - **High\u2011ROI, low\u2011saturation channels** (often paid search, retargeting, or certain social placements) first.  \n   - **Mid\u2011ROI, scalable channels** (programmatic display, social prospecting, influencer) next.  \n   - **Brand\u2011building channels** (TV, online video, audio, sponsorships) last for incremental short\u2011term budget, unless your goal is long\u2011term brand lift.\n\n5. **Re\u2011evaluate after each increment:**  \n   - As you add spend, marginal ROI changes\u2014so re\u2011run the optimization iteratively.\n\nIf you can share the MMM\u2019s ROI or response curve outputs, I could show how to translate those into a specific prioritization order. Without that, the general rule is: **allocate incremental budget to the channels with the highest marginal ROI and available headroom, while maintaining strategic balance across the funnel.**",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not provide the specific prioritization order (Facebook, TV, Print, Search, OOH last) from the ground truth and instead gives only general principles without naming or ranking the channels."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the **current fitted ROI ranges** and **saturation headroom (\u03bb)** in the knowledge base, the priority for incremental budget would be:\n\n1. **Facebook (FB)** \u2013 ROI range **5.20\u201352.02x**, strong efficiency on a small spend base (\u2248\u202f$0.45\u202fM). \u03bb up to\u202f6.98 suggests meaningful headroom before saturation.  \n2. **Print** \u2013 ROI range **2.58\u201325.81x**, also very efficient with moderate headroom (\u03bb\u202f\u2248\u202f6.48).  \n3. **Search (SEM)** \u2013 ROI range **2.56\u201325.65x**, good efficiency but already a bit more heavily funded than FB or Print.  \n4. **TV-Natl** \u2013 ROI range **1.77\u201317.68x**, solid but less efficient per dollar and already a large budget (\u2248\u202f$3.1\u202fM).  \n5. **OOH_Media** \u2013 ROI range **0.17\u20131.73x**, lowest efficiency and highest current spend (\u2248\u202f$9\u202fM), likely saturated.\n\n**Recommendation:**  \nAllocate incremental budget first to **Facebook**, then **Print**, then **Search**, as these channels currently show the highest ROI and still have saturation headroom. Avoid adding to **OOH** and be cautious with **TV** unless strategic reach objectives outweigh efficiency.",
+      "grade": {
+        "pass": false,
+        "reason": "The model ranks Print and Search ahead of TV, while the ground truth specifies the order as Facebook, then TV, then Print, then Search, making the ranking direction inconsistent."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_076",
+      "category": "allocation_strategy",
+      "query": "If forced to concentrate all incremental spend in one channel, which?",
+      "expected_answer": "Facebook.",
+      "expected_field": "increase_candidate"
+    },
+    "rag_clean": {
+      "response": "Based on the current fitted results:\n\n| Channel | ROI | Spend | Saturation (lam_mean, headroom) |\n|----------|------|--------|--------------------------------|\n| **Facebook** | **17.34** | 0.45M | 2.33 (moderate headroom) |\n| Print | 8.60 | 0.78M | 2.16 |\n| Search | 8.55 | 1.23M | 2.03 |\n| TV | 5.89 | 3.09M | **3.26 (largest headroom)** |\n| OOH | 0.58 | 8.99M | 2.48 |\n\n**Recommendation:**  \nConcentrate incremental spend in **Facebook**. It has by far the **highest current ROI (17.3)** and a **moderate saturation lam (2.33)**, indicating strong efficiency with some remaining headroom.  \n\nTV shows more headroom (lam\u202f=\u202f3.26) but its ROI is much lower, so incremental dollars would likely be less efficient.  \n\n**Summary:**  \n\u2192 **Best single channel for incremental spend: Facebook**, due to exceptional current ROI and reasonable room before diminishing returns.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Facebook as the best channel for incremental spend, matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t name a particular channel with certainty.  \n\nIn general, the channel you\u2019d concentrate incremental spend in should be the one with **the highest marginal ROI (return per additional dollar spent)** \u2014 that is, the steepest slope of the response curve at current spend levels.  \n\nHere\u2019s how to think about it conceptually:  \n1. **Check marginal ROI, not average ROI.** The best channel for incremental spend is the one where the next dollar produces the most incremental sales or profit.  \n2. **Consider saturation effects.** Even a historically strong channel (e.g., paid search) may have diminishing returns if it\u2019s already heavily funded.  \n3. **Account for strategic constraints.** If two channels have similar marginal ROI, you might favor the one that builds long-term brand equity or supports other channels.  \n4. **Validate with sensitivity analysis.** Simulate shifting small increments of budget to see which channel yields the largest modeled lift.\n\nIf you can share the relative marginal ROI or response curve slopes from your model, I can help interpret which channel would be the best candidate for full incremental allocation.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not identify Facebook as the channel for incremental spend, instead giving only general guidance without naming a specific channel."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the current fitted ROI and saturation headroom in the knowledge base:\n\n- **Facebook (FB)** shows the highest ROI range (5.20\u201352.02x) and moderate-to-high saturation headroom (\u03bb up to 6.983).  \n- **Print** and **Search** also have strong ROI ranges (\u22482.5\u201325x), but both already have higher spend levels than Facebook.  \n- **TV** and **OOH** have much lower ROI ranges (TV: 1.77\u201317.68x; OOH: 0.17\u20131.73x) and larger budgets, suggesting lower marginal efficiency.\n\n**Recommendation:**  \nConcentrate incremental spend in **Facebook**, because it currently delivers the highest ROI on the smallest budget and still shows meaningful headroom before saturation.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Facebook as the single channel to concentrate incremental spend, consistent with the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_036",
+      "category": "allocation_strategy",
+      "query": "Should Print's budget be reduced to fund OOH?",
+      "expected_answer": "No \u2014 this would move money from a high-ROI channel (Print, 8.603x) into the only sub-1.0 ROI channel (OOH, 0.576x); the reverse reallocation is what the data supports.",
+      "expected_field": "decrease_candidate"
+    },
+    "rag_clean": {
+      "response": "No \u2014 the model evidence suggests the opposite.  \n\n- **Print** has an ROI of **8.60**, meaning each dollar spent returns about 8.6 in contribution.  \n- **Out\u2011of\u2011Home (OOH)** has an ROI of only **0.58**, the lowest among all channels.  \n\nEven though OOH\u2019s saturation parameter (\u03bb\u202f\u2248\u202f2.48) indicates some remaining headroom, its current efficiency is far below Print\u2019s. Reducing a high\u2011ROI channel (Print) to fund a low\u2011ROI one (OOH) would likely lower overall marketing efficiency.  \n\n**Recommendation:**  \nDo **not** shift budget from Print to OOH. If anything, consider reallocating in the other direction or from OOH toward higher\u2011ROI channels like Facebook (ROI\u202f\u2248\u202f17.3) or Print itself.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that Print has a high ROI (~8.6) and OOH has a low ROI (~0.58), and concludes that budget should not be shifted from Print to OOH, matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results, so I can\u2019t say definitively whether Print\u2019s budget should be reduced to fund Out-of-Home (OOH).  \n\nHere\u2019s how you can decide, based on general marketing mix modeling principles:\n\n1. **Compare ROI or Marginal ROI:**  \n   - Look at the *marginal ROI* (the incremental return for the next dollar spent) for both Print and OOH.  \n   - If OOH has a higher marginal ROI than Print, shifting budget from Print to OOH would likely improve total returns.\n\n2. **Check Diminishing Returns Curves:**  \n   - If Print is already on the flat part of its response curve (spending more doesn\u2019t add much incremental sales), and OOH is still on the steep part (additional spend drives meaningful lift), that\u2019s another signal to reallocate.\n\n3. **Consider Strategic and Channel Roles:**  \n   - Print may serve upper-funnel or brand-building purposes that OOH can\u2019t fully replace.  \n   - If Print supports specific audiences or markets that OOH doesn\u2019t reach, a full reallocation might hurt coverage.\n\n4. **Test and Validate:**  \n   - Run a scenario simulation in your MMM or a small-scale test to see the impact of shifting a portion of Print\u2019s budget to OOH before making a large change.\n\n**In summary:**  \nReduce Print\u2019s budget only if your model shows that OOH delivers higher incremental ROI and Print is saturated or less efficient. Otherwise, maintain or rebalance gradually while testing the impact.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not state the correct conclusion that Print should not be reduced to fund OOH and fails to note that Print has a higher ROI (8.603x) while OOH is the only sub-1.0 ROI channel (0.576x)."
+      }
+    },
+    "rag_dirty": {
+      "response": "No \u2014 based on the current fitted MMM results, **Print should not be reduced to fund OOH**.  \n\nHere\u2019s why:  \n- **Print ROI:** 2.58\u201325.81\u00d7  \n- **OOH ROI:** 0.17\u20131.73\u00d7  \n\nPrint is delivering far higher efficiency per dollar spent.  \nOOH not only has a much lower ROI but also already has a **much larger spend** (\u2248\u202f$9\u202fM vs.\u202f$0.8\u202fM for Print).  \n\nEven if OOH\u2019s saturation curve shows some headroom (lam up to\u202f7.4), its current ROI range suggests it\u2019s underperforming relative to Print.  \n\n\u2705 **Recommendation:** Keep or even slightly increase Print\u2019s budget; do **not** reallocate from Print to OOH unless there are non\u2011ROI strategic reasons (e.g., brand visibility).",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that Print should not be reduced to fund OOH and that Print has a much higher ROI than OOH, matching the ground truth direction and conclusion."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_001",
+      "category": "allocation_strategy",
+      "query": "Where should we put the next $50k in marketing spend?",
+      "expected_answer": "Facebook \u2014 highest ROI (17.34x) on the smallest current budget ($446,296.83); clearest underspent channel.",
+      "expected_field": "increase_candidate"
+    },
+    "rag_clean": {
+      "response": "Based on the current fitted Marketing Mix Model results:\n\n| Channel | ROI | Current Spend | Saturation (lam_mean) | Interpretation |\n|----------|-----|----------------|-----------------------|----------------|\n| **Facebook** | **17.34** | **$446K** | 2.33 | Extremely efficient, relatively low spend, moderate headroom |\n| **Print** | 8.60 | $776K | 2.16 | High ROI, moderate headroom |\n| **Search** | 8.55 | $1.23M | 2.03 | High ROI, slightly less headroom |\n| **TV** | 5.89 | $3.09M | **3.26** | Solid ROI, largest headroom before saturation |\n| **OOH** | 0.58 | $8.99M | 2.48 | Very low ROI, not efficient currently |\n\n**Recommendation:**  \nAllocate the next **$50K to Facebook**. It has by far the **highest current ROI (17.3)** and **moderate saturation headroom**, meaning each additional dollar is still likely to perform well before diminishing returns set in.  \n\nIf you want to diversify slightly, a smaller secondary option would be **Print**, which also shows strong ROI and reasonable headroom. Avoid adding to **OOH**, which is currently underperforming.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Facebook as the channel with the highest ROI (\u224817.34x) and smallest current budget, recommending allocating the next $50K there, consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model results or channel performance data, so I can\u2019t give a data\u2011driven allocation. But here\u2019s how you can decide where to put the next\u202f$50\u202fk based on general marketing mix modeling (MMM) principles:\n\n1. **Look at marginal ROI (return on incremental spend)**  \n   - Identify which channels currently have the highest *marginal* ROI \u2014 not total ROI.  \n   - If your MMM shows that, for example, paid search still has a strong incremental return while TV is saturated, the next $50\u202fk should go to paid search.\n\n2. **Check for diminishing returns and saturation**  \n   - Channels with steep diminishing returns (e.g., social after a certain spend level) may not benefit from more budget.  \n   - Channels still on the \u201crising\u201d part of their response curve are better candidates.\n\n3. **Consider strategic goals and timing**  \n   - If you\u2019re in a brand\u2011building phase, you might accept a lower short\u2011term ROI for upper\u2011funnel media (video, TV, influencers).  \n   - If you need immediate sales, focus on lower\u2011funnel, high\u2011conversion channels (search, retargeting, CRM).\n\n4. **Account for seasonality and campaign synergies**  \n   - MMMs often show that some channels amplify others (e.g., TV boosts search).  \n   - If you have a major brand campaign coming, allocating the $50\u202fk to digital channels that capture that lift can maximize total impact.\n\n5. **Test and learn**  \n   - If two channels have similar expected ROI, split the $50\u202fk into a controlled test to validate which performs better under current conditions.\n\nIf you can share the relative marginal ROI or elasticity estimates from your model, I can help you structure a more specific allocation recommendation.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not identify Facebook as the channel with the highest ROI and smallest budget; it gives only general advice without answering the specific allocation question."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the **current fitted ROI ranges and saturation headroom** in the knowledge base:\n\n| Channel | ROI Range | Spend ($) | Contribution ($) | Saturation (lam range \u2192 headroom) | Notes |\n|----------|------------|-----------|------------------|-----------------------------------|--------|\n| **Facebook (FB)** | **5.20\u201352.02x** | 446K | 7.7M | lam 0.7\u20137.0 \u2192 good headroom | Highest ROI, low current spend |\n| **Print** | 2.58\u201325.81x | 776K | 6.7M | lam 0.6\u20136.5 \u2192 moderate headroom | Strong ROI, modest spend |\n| **Search (SEM)** | 2.56\u201325.65x | 1.23M | 10.5M | lam 0.6\u20136.1 \u2192 moderate headroom | Efficient, but more mature spend |\n| **TV-Natl** | 1.77\u201317.68x | 3.09M | 18.2M | lam up to 9.8 \u2192 large headroom | Scalable but lower efficiency |\n| **OOH** | 0.17\u20131.73x | 8.99M | 5.2M | lam up to 7.4 \u2192 headroom but poor ROI | Least efficient |\n\n**Recommendation:**  \nAllocate the next **$50k to Facebook (FB)**.  \n- It has the **highest current ROI** and **lowest current spend**, suggesting strong marginal efficiency.  \n- Its saturation parameter (lam up to ~7) indicates **room to scale** before hitting diminishing returns.  \n\nIf you want a diversified secondary option, **Print** would be next best due to similarly high ROI and moderate headroom.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Facebook as the channel with the highest ROI and lowest current spend, recommending allocating the next $50k there, consistent with the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_098",
+      "category": "allocation_strategy",
+      "query": "Would moving spend from TV to OOH ever make sense?",
+      "expected_answer": "No \u2014 OOH's ROI (0.576x) is far below TV's (5.893x); this would be the wrong direction.",
+      "expected_field": "other"
+    },
+    "rag_clean": {
+      "response": "Based on the current fitted Marketing Mix Model results, **moving spend from TV to Out\u2011of\u2011Home (OOH) would not make sense**.  \n\nHere\u2019s why:\n\n| Channel | ROI | Spend | Contribution | Saturation (lam_mean) | Interpretation |\n|----------|------|--------|---------------|----------------------|----------------|\n| **TV** | **5.89** | 3.09M | 18.19M | 3.26 | High ROI and decent headroom |\n| **OOH** | **0.58** | 8.99M | 5.18M | 2.48 | Very low ROI, moderate headroom |\n\n**Reasoning:**\n- TV currently delivers nearly **10\u00d7 higher ROI** than OOH (5.9 vs 0.6).  \n- Even though OOH has some saturation headroom (lam \u2248 2.5), its efficiency is far lower \u2014 meaning each dollar moved from TV to OOH would likely reduce overall returns.  \n- TV\u2019s lam (3.26) suggests it still has room before hitting strong diminishing returns, so cutting it would remove a highly productive channel.\n\n\u2705 **Recommendation:**  \nDo **not** shift budget from TV to OOH. If anything, OOH is a candidate for reduction or optimization, while TV remains a strong performer with both efficiency and headroom.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that moving spend from TV to OOH would not make sense and provides ROI values (TV \u2248 5.9x, OOH \u2248 0.58x) consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "Yes \u2014 under certain conditions, shifting spend from TV to out-of-home (OOH) can make sense, but it depends on what your marketing mix model (MMM) shows about the relative effectiveness, cost efficiency, and interaction effects of those channels.  \n\nHere\u2019s how to think about it conceptually:\n\n1. **Relative ROI or Marginal ROI:**  \n   - If your MMM indicates that the *marginal ROI* (the incremental return per additional dollar spent) for OOH is higher than for TV, then reallocating some budget from TV to OOH could improve overall efficiency.  \n   - This often happens when TV is already heavily invested and approaching diminishing returns, while OOH is underinvested.\n\n2. **Audience Reach and Overlap:**  \n   - OOH can complement TV by reinforcing brand messages in high-traffic areas or reaching audiences that are underexposed to TV (e.g., younger, urban, or cord-cutting consumers).  \n   - If your target audience is spending less time with linear TV, OOH can help maintain reach and frequency.\n\n3. **Creative and Message Fit:**  \n   - OOH works best for simple, high-impact creative that builds awareness or reinforces brand recall.  \n   - If your campaign objective is upper-funnel awareness or brand consistency, OOH can be a good substitute or complement to TV.\n\n4. **Synergy Effects:**  \n   - Some MMMs capture cross-channel synergies \u2014 for example, OOH might amplify the effect of digital or social channels.  \n   - If your model shows positive interaction effects, reallocating spend could improve total campaign performance even if OOH\u2019s standalone ROI is slightly lower.\n\n5. **Market or Timing Considerations:**  \n   - In markets where TV inventory is expensive or limited, OOH can be a cost-effective way to maintain presence.  \n   - Seasonal or event-based campaigns (e.g., sports, festivals) can benefit from OOH\u2019s contextual relevance.\n\n**In summary:**  \nMoving spend from TV to OOH makes sense if your model shows that OOH has a higher marginal ROI, if TV is saturated, or if OOH better fits your audience and objectives. The decision should be guided by your MMM\u2019s incremental response curves and any synergy effects, not just total ROI averages.\n\nWould you like me to outline how to test this reallocation scenario using MMM outputs (e.g., simulation or optimization approach)?",
+      "grade": {
+        "pass": false,
+        "reason": "The model response says moving spend from TV to OOH can make sense, but the ground truth clearly states it would not since OOH\u2019s ROI (0.576x) is far below TV\u2019s (5.893x)."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the current fitted MMM results, **moving spend from TV to OOH would not make sense**:\n\n- **TV (TV\u2011Natl)** has an ROI range of **1.77\u201317.68x**, while  \n- **OOH (Out\u2011of\u2011Home)** has an ROI range of only **0.17\u20131.73x**.\n\nThat means even at the low end, TV\u2019s efficiency overlaps or exceeds OOH\u2019s best case.  \nOOH also already has a much larger current spend (\u2248\u202f$9.0\u202fM vs.\u202f$3.1\u202fM for TV) but delivers a smaller total contribution ($5.2\u202fM vs.\u202f$18.2\u202fM), indicating weaker return per dollar.\n\nUnless there are non\u2011modeled strategic reasons (e.g., reach, brand presence), the MMM evidence suggests **TV is far more efficient**, so reallocating budget from TV to OOH would likely reduce overall ROI.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly concludes that moving spend from TV to OOH would not make sense because TV has a much higher ROI than OOH, consistent with the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_021",
+      "category": "allocation_strategy",
+      "query": "Should we pause Out-of-Home entirely?",
+      "expected_answer": "Yes, it's the clearest cut candidate \u2014 OOH is the only channel with ROI below 1.0 (0.576x) and also the single largest spend line ($8,989,331.73).",
+      "expected_field": "decrease_candidate"
+    },
+    "rag_clean": {
+      "response": "Based on the current fitted Marketing Mix Model results:\n\n- **Out-of-Home (OOH)** ROI = **0.58**, the **lowest** among all channels.  \n- It also has the **highest spend** (\u2248\u202f$8.99\u202fM) but contributes only \u2248\u202f$5.18\u202fM in modeled revenue.  \n- Its saturation parameter (**lam\u202f\u2248\u202f2.48**) suggests some remaining headroom, but given the very low ROI, that headroom is not translating into efficient returns.\n\nBy contrast, channels like **Facebook (ROI\u202f17.3)**, **Print (ROI\u202f8.6)**, and **Search (ROI\u202f8.5)** are far more efficient.\n\n**Recommendation:**  \nYes \u2014 OOH is a strong candidate to **pause or significantly reduce**, since it currently delivers the weakest return on the largest budget. Reallocating that spend toward higher\u2011ROI channels (especially Facebook, Print, or Search) would likely improve overall efficiency.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH as the only channel with ROI below 1.0 (~0.58) and the largest spend (~$8.99M), recommending it be paused, fully consistent with the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have your specific model results or performance data, so I can\u2019t say definitively whether you should pause Out-of-Home (OOH). However, here\u2019s how you can decide based on general marketing mix modeling (MMM) principles:\n\n1. **Check the ROI and Elasticity:**  \n   - If your MMM shows that OOH has a low or negative ROI compared to other channels, or its elasticity (sales response to spend) is near zero, that\u2019s a signal it may not be driving incremental value.  \n   - If ROI is positive but lower than other channels, consider reducing spend rather than pausing entirely.\n\n2. **Consider the Role of OOH in the Funnel:**  \n   - OOH often contributes to awareness and brand equity rather than immediate conversions. If your model focuses mainly on short-term sales, it might undervalue OOH\u2019s long-term effects.  \n   - If you have brand tracking or search lift data showing OOH supports other channels, that\u2019s a reason to keep some presence.\n\n3. **Look at Market and Timing Factors:**  \n   - If you\u2019re in a seasonal or launch period where visibility matters, a full pause could hurt brand salience.  \n   - If you\u2019re optimizing for efficiency in a low-demand period, a temporary pause might make sense.\n\n4. **Test Before Fully Pausing:**  \n   - Consider a geographic or time-based holdout test to measure the impact of removing OOH.  \n   - Use that data to validate what the MMM suggests.\n\n**In short:**  \nIf OOH\u2019s modeled ROI is consistently low and you have no evidence of brand or synergy effects, a pause or scale-down is reasonable. If it plays a strategic awareness role or supports other channels, maintain a smaller, more targeted presence instead of cutting it entirely.\n\nWould you like me to outline how to design a short-term OOH pause test to measure its true impact?",
+      "grade": {
+        "pass": false,
+        "reason": "The model response avoids giving a definitive yes despite the ground truth clearly stating OOH should be paused because it has ROI below 1.0 and the largest spend."
+      }
+    },
+    "rag_dirty": {
+      "response": "Based on the current fitted model outputs:\n\n- **OOH_Media (Out-of-Home)**  \n  - Spend:\u202f\u2248\u202f$8.99\u202fM  \n  - Contribution:\u202f\u2248\u202f$5.18\u202fM  \n  - ROI range:\u202f0.17\u202f\u2013\u202f1.73\u00d7 (lowest among all channels)  \n  - Saturation:\u202flam\u202f0.745\u202f\u2013\u202f7.447 (moderate headroom, but low efficiency)\n\nOOH is the **least efficient** channel in the current mix\u2014its ROI is below 1\u00d7 at the low end and never exceeds 1.73\u00d7, meaning it\u2019s likely underperforming relative to other channels. For comparison, Facebook, Search, and Print all show much higher ROI ranges (up to\u202f25\u201350\u00d7).\n\n**Recommendation:**  \nYes, OOH is a strong candidate to **pause or significantly reduce**, reallocating that budget to higher\u2011ROI channels such as Facebook, Search, or Print. This would improve overall marketing efficiency given the current model evidence.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Out-of-Home as the least efficient channel with ROI below 1.0 and the largest spend, recommending it be paused, consistent with the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_055",
+      "category": "allocation_strategy",
+      "query": "Which channel would a budget audit flag first?",
+      "expected_answer": "OOH.",
+      "expected_field": "decrease_candidate"
+    },
+    "rag_clean": {
+      "response": "A budget audit would flag **Out\u2011of\u2011Home (OOH)** first.  \n\n**Reasoning:**\n- OOH has the **lowest ROI** (0.58) among all channels \u2014 meaning it returns only \\$0.58 in contribution per \\$1 spent.  \n- It also has the **highest total spend** (\\$8.99\u202fM), so a large portion of the budget is tied up in a low\u2011efficiency channel.  \n- Its saturation parameter (\u03bb\u202f=\u202f2.48) suggests some headroom, but given the poor ROI, the current spend level is already inefficient compared with alternatives.\n\n**Conclusion:**  \nOOH is the prime candidate for scrutiny or reallocation in a budget audit.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH as the first channel a budget audit would flag, matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "In a marketing mix model (MMM) or budget audit, the channel that would typically be flagged first is the one showing **the lowest return on investment (ROI)** or **diminishing marginal returns** relative to its spend.  \n\nHere\u2019s how that usually plays out:\n\n1. **Low ROI or negative ROI:**  \n   If a channel\u2019s incremental contribution to sales or conversions is small compared to its cost, the audit would flag it for potential budget reduction.\n\n2. **Overspending relative to saturation:**  \n   Channels that have reached saturation (where additional spend yields little incremental gain) are often flagged first. For example, if paid search or social media spend is already at the point of diminishing returns, the model would suggest reallocating some of that budget.\n\n3. **High spend, low contribution:**  \n   Even if ROI isn\u2019t terrible, a channel that consumes a large share of the budget but contributes relatively little to total sales would be an early candidate for review.\n\n4. **Data quality or attribution issues:**  \n   Channels with poor tracking, inconsistent data, or unclear attribution (e.g., influencer marketing, upper-funnel display) might also be flagged for audit because their true impact is uncertain.\n\nWithout specific model outputs, I can\u2019t name a particular channel for your case, but **the first channel flagged is usually the one with the weakest efficiency (lowest ROI or highest cost per incremental sale)**.  \n\nWould you like me to outline how to identify that channel step-by-step from your MMM results?",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not identify OOH as the first channel flagged, instead giving a generic explanation without naming a specific channel."
+      }
+    },
+    "rag_dirty": {
+      "response": "A budget audit would likely flag **OOH_Media** first.  \n\n**Reasoning:**  \n- **ROI:** OOH_Media has the lowest current ROI range (0.17\u20131.73\u00d7), meaning it\u2019s the least efficient channel in terms of return per dollar spent.  \n- **Spend:** It also has the **highest total spend** (\u2248\u202f$8.99\u202fM), so a large portion of the budget is tied up in a low-efficiency channel.  \n- **Headroom:** Its saturation parameters (lam\u202f0.745\u20137.447) suggest some headroom, but given the poor ROI, the issue is likely over\u2011investment rather than under\u2011investment.\n\n**Conclusion:**  \nAn audit would flag **OOH_Media** as the first channel to review for potential budget cuts or reallocation.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH (OOH_Media) as the first channel a budget audit would flag, matching the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_044",
+      "category": "model_quality",
+      "query": "What saturation function is applied to media channels?",
+      "expected_answer": "Logistic saturation",
+      "expected_field": "methodology"
+    },
+    "rag_clean": {
+      "response": "The model applies a **logistic saturation function** to all media channels.  \n\nThis is confirmed in the model metadata:  \n> `\"model_type\": \"PyMC-Marketing DelayedSaturatedMMM (geometric adstock + logistic saturation)\"`\n\nSo, each channel\u2019s spend-response curve follows a **logistic shape**, meaning returns increase quickly at low spend, then gradually flatten as spend approaches saturation.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly identifies the saturation function as logistic, matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "In a marketing mix model (MMM), **saturation functions** are applied to media channels to capture the fact that incremental returns from additional spend diminish after a certain point \u2014 i.e., the *law of diminishing returns*.  \n\nThere isn\u2019t one single \u201ccorrect\u201d function; rather, analysts choose from a few common functional forms depending on the data and modeling approach. The most common saturation (or adstock + saturation) functions include:\n\n1. **Logarithmic function**  \n   \\[\n   f(x) = \\alpha \\cdot \\log(1 + \\beta x)\n   \\]\n   - Simple and interpretable.  \n   - Captures diminishing returns quickly.  \n   - Often used when spend-response flattens early.\n\n2. **Hill function (S-curve)**  \n   \\[\n   f(x) = \\frac{x^{\\gamma}}{\\theta^{\\gamma} + x^{\\gamma}}\n   \\]\n   - Produces an S-shaped curve: slow growth at low spend, faster growth in the mid-range, and saturation at high spend.  \n   - Parameters \\(\\gamma\\) (shape) and \\(\\theta\\) (half-saturation point) control curvature.  \n   - Common in modern MMMs (e.g., Bayesian MMMs).\n\n3. **Exponential decay or diminishing returns function**  \n   \\[\n   f(x) = 1 - e^{-\\lambda x}\n   \\]\n   - Smoothly approaches a maximum response.  \n   - Often used when response increases quickly and then plateaus.\n\n4. **Piecewise linear or spline-based functions**  \n   - Flexible, data-driven approach.  \n   - Allows different slopes for different spend ranges.\n\nIn practice, each media channel (TV, digital, OOH, etc.) may have its own saturation function and parameters, estimated from historical data. The choice depends on how the channel behaves \u2014 for example, digital channels often use Hill or exponential functions, while traditional media might use logarithmic or spline forms.\n\n**In summary:**  \nA saturation function (log, Hill, exponential, or spline) is applied to each media channel\u2019s spend or adstocked spend to model diminishing returns. The exact form and parameters are estimated from the data during model fitting.",
+      "grade": {
+        "pass": false,
+        "reason": "The ground truth specifies a logistic saturation function, but the model response lists multiple possible functions without identifying logistic as the one applied, so it is inconsistent."
+      }
+    },
+    "rag_dirty": {
+      "response": "All media channels in this model use a **logistic saturation function** combined with a **geometric adstock**.  \n\nSpecifically, the model type is listed as:  \n> *\u201cPyMC-Marketing DelayedSaturatedMMM (geometric adstock + logistic saturation)\u201d*  \n\nThis means each channel\u2019s spend is first adstocked (to capture carryover effects) and then passed through a logistic saturation curve, parameterized by **alpha** (steepness of response) and **lam** (spend level at which diminishing returns set in).",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly identifies the saturation function as logistic, matching the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_036",
+      "category": "model_quality",
+      "query": "How many control variables are in this MMM?",
+      "expected_answer": "1 (competitor_sales_B)",
+      "expected_field": "control_variables"
+    },
+    "rag_clean": {
+      "response": "There is **1 control variable** in this MMM: **competitor_sales_B**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies that there is one control variable, competitor_sales_B, matching the ground truth exactly."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model (MMM) or its dataset, so I can\u2019t tell you the exact number of control variables in it.  \n\nIn general, **control variables** in an MMM are factors included to account for external influences that affect sales or conversions but are not marketing activities themselves. Common examples include:  \n- Seasonality (e.g., month, week, or holiday indicators)  \n- Macroeconomic factors (e.g., unemployment rate, inflation, consumer confidence)  \n- Competitive activity (e.g., competitor spend or pricing)  \n- Distribution or availability (e.g., number of stores, stock levels)  \n- Pricing and promotions (if not modeled as marketing levers)  \n\nIf you share the list of variables or model specification, I can help you identify which ones are controls. Otherwise, the number of control variables depends entirely on how your specific MMM was built.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not state that there is 1 control variable (competitor_sales_B) and instead avoids giving a specific answer."
+      }
+    },
+    "rag_dirty": {
+      "response": "There is **1 control variable** in this MMM: **competitor_sales_B**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies that there is one control variable, competitor_sales_B, matching the ground truth exactly."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_020",
+      "category": "model_quality",
+      "query": "How many data points (weeks) were used to fit the model?",
+      "expected_answer": "208",
+      "expected_field": "n_weeks"
+    },
+    "rag_clean": {
+      "response": "The model was fitted using **208 weeks** of data.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly states that 208 weeks of data were used, matching the ground truth exactly."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model or dataset, so I can\u2019t tell you the exact number of weeks used.  \n\nIn general, marketing mix models are typically fit on **weekly data covering 2\u20133 years** (so roughly **100\u2013150 data points**) to ensure enough variation in spend and outcomes for reliable parameter estimation.  \n\nIf you\u2019re checking your own model, you can usually find the number of data points by looking at the number of rows in your modeling dataset after any cleaning or lag transformations \u2014 for example, in R or Python, you\u2019d check something like `nrow(data)` or `len(data)` after preprocessing.  \n\nWould you like me to explain how to determine whether your model has enough data points for stable estimation?",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not provide the correct number of data points (208) and instead gives a general estimate of 100\u2013150 weeks, which contradicts the ground truth."
+      }
+    },
+    "rag_dirty": {
+      "response": "The model was fitted on **208 weeks** of data.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly states that 208 weeks of data were used, matching the ground truth exactly."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_028",
+      "category": "model_quality",
+      "query": "Does the model cover more than 3 channels?",
+      "expected_answer": "Yes, it covers 5 channels",
+      "expected_field": "n_channels"
+    },
+    "rag_clean": {
+      "response": "Yes. The model covers **5 channels**: TV, Out\u2011of\u2011Home (OOH), Print, Search, and Facebook.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly states that the model covers 5 channels, matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model, so I can\u2019t see exactly how many channels it includes.  \n\nIn general, most marketing mix models can handle more than three channels \u2014 for example, they often include TV, digital, social, search, print, out-of-home, and sometimes non-media factors like pricing or promotions. The number of channels depends on the data available and the scope of the model.  \n\nIf you\u2019re referring to a specific model, you can check the model specification or input data summary \u2014 it should list all the channels or variables included.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not confirm that the model covers 5 channels, instead it avoids answering the specific question and gives a general explanation."
+      }
+    },
+    "rag_dirty": {
+      "response": "Yes. The model covers **five active channels** \u2014 TV, Out\u2011of\u2011Home (OOH), Print, Search, and Facebook \u2014 plus one **deprecated** channel (Radio).",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that it covers five channels, matching the ground truth that it covers 5 channels."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_098",
+      "category": "model_quality",
+      "query": "Which channel's saturation parameter has the least confidence (widest interval)?",
+      "expected_answer": "OOH, with the widest lambda 95% HDI (width 5.9016)",
+      "expected_field": "channel_uncertainty_width"
+    },
+    "rag_clean": {
+      "response": "To find the channel with the least confidence (widest 95% HDI interval) in its saturation parameter, we compare the width of each channel\u2019s **\u03b1 (alpha)** and **\u03bb (lam)** intervals:\n\n| Channel | \u03b1 95% HDI width | \u03bb 95% HDI width |\n|----------|------------------|------------------|\n| TV | 0.3518 \u2212 0.0013 = **0.3505** | 6.0946 \u2212 0.6887 = **5.4059** |\n| OOH | 0.7064 \u2212 0.0009 = **0.7056** | 6.0532 \u2212 0.1516 = **5.9015** |\n| Print | 0.5196 \u2212 0.0001 = **0.5194** | 5.0144 \u2212 0.1054 = **4.9089** |\n| Search | 0.7004 \u2212 0.0068 = **0.6936** | 4.7581 \u2212 0.0309 = **4.7272** |\n| Facebook | 0.6876 \u2212 0.0018 = **0.6858** | 5.2380 \u2212 0.0062 = **5.2318** |\n\n**Widest interval overall:**  \n- For \u03b1: **OOH (0.7056)**  \n- For \u03bb: **OOH (5.9015)**  \n\n\u2705 **Conclusion:** Out-of-Home (OOH) has the least confidence (widest 95% HDI intervals) in its saturation parameters.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies OOH as having the widest lambda 95% HDI interval (\u22485.9015), matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific model outputs, so I can\u2019t identify which channel actually has the widest confidence interval.  \n\nIn general, to determine which channel\u2019s saturation parameter has the least confidence, you would:  \n1. **Look at the confidence intervals** (or credible intervals, if it\u2019s a Bayesian model) for each channel\u2019s saturation parameter.  \n2. **Compare the widths** of those intervals \u2014 the wider the interval, the less certainty the model has about that parameter\u2019s true value.  \n3. The channel with the **widest interval** is the one whose saturation parameter has the **least confidence**.\n\nIf you share the interval estimates or summary table from your model, I can help interpret which one shows the least confidence.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not identify OOH as the channel with the least confidence and instead gives a generic explanation without answering the question."
+      }
+    },
+    "rag_dirty": {
+      "response": "The **TV-Natl** channel has the least confidence (widest interval) in its saturation parameters:  \n- **\u03b1 range:** 0.049\u20130.487  \n- **\u03bb range:** 0.978\u20139.776  \n\nBoth ranges are notably wide compared to other channels, indicating the greatest uncertainty in the saturation estimates.",
+      "grade": {
+        "pass": false,
+        "reason": "The model incorrectly identifies TV-Natl as having the widest interval, while the ground truth states OOH has the widest lambda 95% HDI."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_014",
+      "category": "model_quality",
+      "query": "How recent is the data used in this model?",
+      "expected_answer": "The most recent data point is 2019-11-11; the data is not current/recent",
+      "expected_field": "date_range"
+    },
+    "rag_clean": {
+      "response": "The data used in this Marketing Mix Model covers the period from **November 23, 2015 to November 11, 2019** \u2014 so it reflects marketing performance up to late **2019**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly identifies that the data runs through November 11, 2019, matching the ground truth timeframe and recency assessment."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model or its underlying dataset, so I can\u2019t say exactly how recent the data is.  \n\nIn general, MMMs are typically built using **the most recent 1\u20133 years of data** to balance recency with enough historical variation to estimate effects reliably. The exact time frame depends on:  \n- **Data availability** (how far back you have consistent spend and outcome data)  \n- **Business cycle length** (e.g., seasonal or annual patterns)  \n- **Update cadence** (some teams refresh models quarterly or annually)\n\nIf you have access to the model documentation or data summary, look for a note on the **data window** (e.g., \u201cdata from Jan 2021\u2013Mar 2024\u201d)\u2014that will tell you how current it is.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not mention that the most recent data point is 2019-11-11 or that the data is not current, instead giving a generic answer about typical MMM data windows."
+      }
+    },
+    "rag_dirty": {
+      "response": "The data in this model covers the period **from November 23, 2015, to November 11, 2019** \u2014 about four years of weekly data. The model\u2019s **last run date was November 11, 2019**, and it is marked as **\u201cSUPERSEDED\u201d**, meaning a newer version exists and this one is no longer the current production model.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly identifies November 11, 2019 as the most recent data point and notes that the data is not current, matching the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_012",
+      "category": "model_quality",
+      "query": "What is the date range of the training data?",
+      "expected_answer": "2015-11-23 to 2019-11-11",
+      "expected_field": "date_range"
+    },
+    "rag_clean": {
+      "response": "The training data covers the period from **November 23, 2015** to **November 11, 2019**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response exactly matches the ground-truth date range, only rephrased with month names."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model or its dataset, so I can\u2019t see the actual date range used for training.  \n\nIn general, the **training date range** for a marketing mix model depends on the data you included when building it \u2014 for example, many MMMs use **2\u20133 years of historical data** to capture enough variation in spend, seasonality, and external factors.  \n\nIf you\u2019re checking your own model, you can usually find the training range by looking at:  \n- The earliest and latest dates in your input dataset (media, sales, and control variables).  \n- The model summary or metadata, which often lists the time period used for estimation.  \n\nWould you like me to explain how to verify the training range from your dataset or model output?",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not provide the correct date range (2015-11-23 to 2019-11-11) and instead gives a generic explanation without answering the question."
+      }
+    },
+    "rag_dirty": {
+      "response": "The training data covers the period from **November 23, 2015** to **November 11, 2019**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly restates the date range from November 23, 2015 to November 11, 2019, matching the ground truth exactly."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_049",
+      "category": "model_quality",
+      "query": "What's the source of the underlying dataset?",
+      "expected_answer": "Meta Robyn open-source package, dt_simulated_weekly (simulated demo data)",
+      "expected_field": "methodology"
+    },
+    "rag_clean": {
+      "response": "The dataset source is the **Meta\u202fRobyn open\u2011source package**, specifically the **`dt_simulated_weekly` simulated demo data**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response exactly matches the ground-truth source, identifying both the Meta Robyn package and the dt_simulated_weekly simulated demo data."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to any specific dataset or proprietary model outputs. In general, marketing mix models (MMMs) are built using a combination of historical business and market data. Typical data sources include:  \n\n- **Internal company data:** sales or revenue by product, marketing spend by channel (TV, digital, print, etc.), pricing, promotions, distribution, and other operational metrics.  \n- **External data:** category or market size data, competitor activity, macroeconomic indicators, weather, holidays, and other contextual factors.  \n\nIf you\u2019re referring to a specific MMM, the dataset source would depend on the organization or vendor that built it\u2014usually a blend of the company\u2019s own marketing and sales data plus third-party market data.  \n\nWould you like me to outline what a typical data schema for an MMM looks like?",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not mention the Meta Robyn open-source package or the dt_simulated_weekly dataset, failing to identify the correct source."
+      }
+    },
+    "rag_dirty": {
+      "response": "The underlying dataset comes from the **Meta\u202fRobyn open\u2011source package**, specifically the **`dt_simulated_weekly` simulated demo data**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response exactly matches the ground-truth source and dataset name."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_013",
+      "category": "model_quality",
+      "query": "When does the dataset start and end?",
+      "expected_answer": "Starts 2015-11-23, ends 2019-11-11",
+      "expected_field": "date_range"
+    },
+    "rag_clean": {
+      "response": "The dataset covers the period from **November 23, 2015** to **November 11, 2019**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states the dataset starts on November 23, 2015 and ends on November 11, 2019, matching the ground truth exactly."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model dataset, so I can\u2019t see its actual start and end dates.  \n\nIn general, for a marketing mix model (MMM), the dataset typically spans **at least 2\u20133 years** of historical data to capture seasonality and long-term effects. The start date would be the earliest period for which you have consistent spend and performance data (e.g., January 2021), and the end date would be the most recent period included in your analysis (e.g., June 2024).  \n\nIf you\u2019re working with your own MMM, you can check the dataset\u2019s time range by looking at the first and last entries in your time variable (often a \u201cdate\u201d or \u201cweek_start\u201d column).",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not provide the correct dataset start and end dates (2015-11-23 to 2019-11-11) and instead gives only generic guidance and example dates."
+      }
+    },
+    "rag_dirty": {
+      "response": "The dataset covers the period from **November 23, 2015** to **November 11, 2019**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states the dataset starts on November 23, 2015 and ends on November 11, 2019, matching the ground truth exactly."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_046",
+      "category": "model_quality",
+      "query": "How many weeks can a media impression's effect carry over (max lag)?",
+      "expected_answer": "8 weeks",
+      "expected_field": "methodology"
+    },
+    "rag_clean": {
+      "response": "Each channel in this Marketing Mix Model uses an **adstock with a maximum lag of 8 weeks**, meaning a media impression\u2019s effect can carry over for up to **8 weeks** after it first occurs.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly states that the media impression\u2019s effect can carry over for up to 8 weeks, matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "In a marketing mix model (MMM), the **carryover or adstock lag**\u2014how long a media impression continues to influence sales\u2014varies by channel, category, and campaign dynamics. There isn\u2019t a single fixed number of weeks; it\u2019s an empirical question estimated from data.  \n\nThat said, here are **typical ranges** seen in practice:\n\n- **Digital channels (e.g., display, social, search):** 1\u20134 weeks  \n  Effects tend to decay quickly because exposure and response are close in time.  \n- **TV and video:** 4\u201312 weeks  \n  Television often has a longer memory effect due to reach, repetition, and brand-building.  \n- **Print or out-of-home:** 4\u20138 weeks  \n  These can have moderate persistence, depending on frequency and creative.  \n- **Brand campaigns:** up to 12\u201326 weeks  \n  Long-term brand equity effects can last months, though MMMs often separate these from short-term sales response.\n\nIn modeling terms, the **maximum lag** (the longest period you allow the effect to persist) is usually set based on business knowledge and tested empirically\u2014e.g., you might test lags up to 12 weeks and see where the incremental effect becomes negligible.\n\n**Summary:**  \n- There\u2019s no universal \u201ccorrect\u201d max lag.  \n- Common practice: 4\u201312 weeks for most media, shorter for digital, longer for brand TV.  \n- The exact lag should be validated with data (e.g., through model fit or cross-validation).",
+      "grade": {
+        "pass": false,
+        "reason": "The ground truth specifies a maximum lag of 8 weeks, but the model response does not provide this value and instead gives a range and states there is no fixed number, which contradicts the ground truth."
+      }
+    },
+    "rag_dirty": {
+      "response": "According to the knowledge base, each active channel in this model uses an **adstock maximum lag of 8\u202fweeks** \u2014 meaning a media impression\u2019s effect can carry over for up to **8\u202fweeks**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model response correctly states that the media impression\u2019s effect can carry over for up to 8 weeks, matching the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_045",
+      "category": "model_quality",
+      "query": "What is the maximum adstock lag in weeks?",
+      "expected_answer": "8 weeks",
+      "expected_field": "methodology"
+    },
+    "rag_clean": {
+      "response": "The maximum adstock lag is **8 weeks** for all channels in the model.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that the maximum adstock lag is 8 weeks, matching the ground truth."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model or its parameter estimates, so I can\u2019t give the exact number of weeks for your case.  \n\nIn general, the **maximum adstock lag** (the longest period over which advertising effects persist) is a modeling choice that depends on the medium and the data. Typical ranges are:  \n\n- **Digital channels:** 1\u20134 weeks  \n- **TV or traditional media:** 4\u201312 weeks (sometimes longer for brand campaigns)  \n\nModelers usually test several lag lengths and choose the one that best fits the data (e.g., via cross-validation or information criteria).  \n\nIf you\u2019re referring to a specific model, you\u2019d need to check its parameter settings or documentation to see what maximum lag was used.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not provide the correct factual answer of 8 weeks and instead gives only general information without specifying the maximum adstock lag."
+      }
+    },
+    "rag_dirty": {
+      "response": "The maximum adstock lag across all channels is **8 weeks**.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly states that the maximum adstock lag is 8 weeks, matching the ground truth."
+      }
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_078",
+      "category": "model_quality",
+      "query": "Which channel has the narrowest lambda uncertainty interval?",
+      "expected_answer": "Search, with a lambda 95% HDI width of 4.7272",
+      "expected_field": "channel_uncertainty_width"
+    },
+    "rag_clean": {
+      "response": "The **Search** channel has the narrowest lambda (\u03bb) uncertainty interval.  \n\n- **Search \u03bb 95% HDI:** [0.0309, 4.7581] \u2192 width \u2248 4.727  \n- Other channels\u2019 \u03bb interval widths:  \n  - TV: 5.406  \n  - OOH: 5.902  \n  - Print: 4.909  \n  - Facebook: 5.232  \n\n\u2705 **Answer:** **Search** has the narrowest \u03bb uncertainty interval.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Search as the channel with the narrowest lambda uncertainty interval and provides a consistent width value."
+      }
+    },
+    "no_rag": {
+      "response": "I don\u2019t have access to your specific marketing mix model outputs or the numerical results for each channel\u2019s lambda estimates.  \n\nIn general, the *narrowest lambda uncertainty interval* refers to the channel whose estimated adstock or decay parameter (\u03bb) has the smallest confidence or credible interval \u2014 meaning the model is most certain about how long that channel\u2019s effects persist over time.  \n\nTo identify it in your results, look at the reported interval widths for each channel\u2019s \u03bb (for example, upper bound minus lower bound). The channel with the smallest width has the narrowest uncertainty interval.  \n\nIf you share the interval values or a summary table, I can help you interpret which one that is.",
+      "grade": {
+        "pass": false,
+        "reason": "The model response does not identify 'Search' as the channel with the narrowest lambda uncertainty interval, failing to provide the correct factual answer."
+      }
+    },
+    "rag_dirty": {
+      "response": "The channel with the narrowest \u03bb (lambda) uncertainty interval is **Search (SEM)**, with a range of **0.608\u20136.078**, giving a width of **5.47**.  \n\nFor comparison:  \n- TV: 0.978\u20139.776 \u2192 width 8.80  \n- OOH: 0.745\u20137.447 \u2192 width 6.70  \n- Print: 0.648\u20136.479 \u2192 width 5.83  \n- Facebook: 0.698\u20136.983 \u2192 width 6.29  \n\n\u2705 **SEM (Search)** has the narrowest lambda range, indicating the least uncertainty in its saturation headroom estimate.",
+      "grade": {
+        "pass": true,
+        "reason": "The model correctly identifies Search as the channel with the narrowest lambda uncertainty interval, consistent with the ground truth."
+      }
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "dataset": "robyn_dt_simulated_weekly",
+  "n_weeks": 208,
+  "date_range": [
+    "2015-11-23 00:00:00",
+    "2019-11-11 00:00:00"
+  ],
+  "channels": {
+    "tv_S": {
+      "total_spend": 3087487.7733333325,
+      "total_contribution": 18194875.779212814,
+      "roi": 5.89310051244969
+    },
+    "ooh_S": {
+      "total_spend": 8989331.733333332,
+      "total_contribution": 5177652.772056655,
+      "roi": 0.5759774948406238
+    },
+    "print_S": {
+      "total_spend": 775555.5111111114,
+      "total_contribution": 6672323.451393486,
+      "roi": 8.603282880208383
+    },
+    "search_S": {
+      "total_spend": 1230426.6666666667,
+      "total_contribution": 10518119.520225354,
+      "roi": 8.548351401323135
+    },
+    "facebook_S": {
+      "total_spend": 446296.8278694579,
+      "total_contribution": 7738995.522451783,
+      "roi": 17.340467238802432
+    }
+  },
+  "model_r_squared": 0.8797865424614527,
+  "adstock_max_lag": 8
+}

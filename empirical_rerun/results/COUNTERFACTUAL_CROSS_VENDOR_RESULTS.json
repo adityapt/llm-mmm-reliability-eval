@@ -1,0 +1,23 @@
+{
+  "judge_model_note": "original gpt-5-chat-latest judge was deprecated (HTTP 404); re-graded with gpt-5.3-chat-latest",
+  "claude_sonnet5": {
+    "pass": 100,
+    "n": 100,
+    "accuracy_pct": 100.0,
+    "ci_lo": 96.3,
+    "ci_hi": 100.0
+  },
+  "gpt5_reference": {
+    "pass": 89,
+    "n": 100,
+    "accuracy_pct": 89.0,
+    "ci_lo": 81.4,
+    "ci_hi": 93.7
+  },
+  "mcnemar_gpt5_vs_claude": {
+    "gpt5_only_pass": 0,
+    "claude_only_pass": 11,
+    "chi2": 9.091,
+    "p_value": 0.0026
+  }
+}

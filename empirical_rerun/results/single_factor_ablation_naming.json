@@ -1,0 +1,743 @@
+[
+  {
+    "query_meta": {
+      "id": "desc_082",
+      "category": "descriptive_lookup",
+      "channel": "facebook_S",
+      "query": "How efficient is the Facebook channel?",
+      "expected_answer": "17.340",
+      "expected_field": "roi"
+    },
+    "response": "Facebook (FB) is currently the most efficient channel in the model:\n\n- **ROI:** 17.34 \u2014 the highest among all channels, meaning each dollar spent on Facebook returns about \\$17.34 in contribution.  \n- **Spend:** \\$446K \u2014 relatively small budget compared to others.  \n- **Contribution:** \\$7.74M \u2014 strong impact given the low spend.  \n- **Saturation:** \u03b1\u202f=\u202f0.289, \u03bb\u202f=\u202f2.33 \u2192 moderate initial response and decent headroom before diminishing returns.\n\n**Summary:** Facebook is highly efficient (top ROI) and still has some room to scale before hitting saturation.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 17.34"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_015",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "What's the mean lambda value for TV's saturation curve?",
+      "expected_answer": "3.2586",
+      "expected_field": "lam_mean"
+    },
+    "response": "The mean lambda value for TV\u2019s (TV-Natl) saturation curve is **3.26**.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 3.26"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_004",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "For every dollar spent on TV, how much return do we get back?",
+      "expected_answer": "5.893",
+      "expected_field": "roi"
+    },
+    "response": "For TV (TV\u2011Natl), the current fitted ROI is **5.89**.  \nThat means for every **$1 spent on TV**, the model estimates a return of about **$5.89** in contribution.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 5.89"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_095",
+      "category": "descriptive_lookup",
+      "channel": "facebook_S",
+      "query": "What's the mean lambda for Facebook's saturation curve?",
+      "expected_answer": "2.3278",
+      "expected_field": "lam_mean"
+    },
+    "response": "The mean lambda (\u03bb) for Facebook\u2019s saturation curve is **2.33**.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 2.33"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_036",
+      "category": "descriptive_lookup",
+      "channel": "ooh_S",
+      "query": "At what spend does OOH hit half-saturation?",
+      "expected_answer": "2.4822",
+      "expected_field": "lam_mean"
+    },
+    "response": "The knowledge base provides only the fitted saturation parameters (\u03b1\u202f=\u202f0.387,\u202f\u03bb\u202f=\u202f2.48) for OOH, not the full functional form or a simulator.  \nTo compute the spend level at which OOH reaches half of its saturation response, we would need to evaluate the logistic saturation curve numerically \u2014 something the current dataset does not include.  \n\nTherefore, the exact spend at which OOH hits half\u2011saturation cannot be determined from this knowledge base alone.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 2.48"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_032",
+      "category": "descriptive_lookup",
+      "channel": "ooh_S",
+      "query": "What's the mean saturation shape parameter (alpha) for Out-of-Home?",
+      "expected_answer": "0.3870",
+      "expected_field": "alpha_mean"
+    },
+    "response": "The mean saturation shape parameter (alpha) for **Out-of-Home (OOH_Media)** is **0.3870**.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 0.387"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_029",
+      "category": "descriptive_lookup",
+      "channel": "ooh_S",
+      "query": "How much contribution did Out-of-Home drive overall?",
+      "expected_answer": "5177652.77",
+      "expected_field": "total_contribution"
+    },
+    "response": "Out-of-Home (OOH) drove a total contribution of **5,177,652.77** (in the same monetary units as the model).",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 5177652.77"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_018",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "How many weeks can TV's advertising effect carry over?",
+      "expected_answer": "8",
+      "expected_field": "adstock_max_lag_weeks"
+    },
+    "response": "TV\u2019s advertising effect can carry over for up to **8 weeks**, according to its adstock maximum lag parameter (`adstock_max_lag_weeks = 8`).",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 8.0"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_014",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "What is TV's half-saturation point (lambda)?",
+      "expected_answer": "3.2586",
+      "expected_field": "lam_mean"
+    },
+    "response": "TV\u2019s half-saturation point (\u03bb) has a mean value of **3.26**, with a 95% HDI (credible interval) of **[0.69, 6.09]**.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 3.26"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_087",
+      "category": "descriptive_lookup",
+      "channel": "facebook_S",
+      "query": "What's the total investment in Facebook advertising?",
+      "expected_answer": "446296.83",
+      "expected_field": "total_spend"
+    },
+    "response": "The total (current) investment in **Facebook advertising** is **\\$446,296.83**.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 446296.83"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_070",
+      "category": "descriptive_lookup",
+      "channel": "search_S",
+      "query": "What's the total contribution attributed to the Search channel?",
+      "expected_answer": "10518119.52",
+      "expected_field": "total_contribution"
+    },
+    "response": "The total contribution attributed to the **Search (SEM)** channel is **10,518,119.52**.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 10518119.52"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "desc_012",
+      "category": "descriptive_lookup",
+      "channel": "tv_S",
+      "query": "What's the mean alpha parameter in TV's saturation curve?",
+      "expected_answer": "0.1625",
+      "expected_field": "alpha_mean"
+    },
+    "response": "The mean alpha parameter for TV (TV\u2011Natl) in its saturation curve is **0.1625**.",
+    "grade": {
+      "pass": true,
+      "reason": "found matching number 0.1625"
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_076",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "ooh_S",
+        "print_S"
+      ],
+      "query": "Among TV, OOH, and Print, which is most saturated?",
+      "expected_answer": "OOH (0.3870) > Print (0.1992) > TV (0.1625).",
+      "expected_field": "alpha_mean"
+    },
+    "response": "Saturation is indicated by the **\u03bb (lambda)** parameter \u2014 lower \u03bb means the channel is **more saturated** (less headroom before diminishing returns).  \n\nComparing the three:\n\n| Channel | \u03bb (mean) | Interpretation |\n|----------|-----------|----------------|\n| **TV** | 3.26 | Least saturated (most headroom) |\n| **OOH** | 2.48 | Moderate saturation |\n| **Print** | 2.16 | **Most saturated** |\n\n\u2705 **Answer:** **Print** is the most saturated among TV, OOH, and Print.",
+    "grade": {
+      "pass": false,
+      "reason": "The ground truth shows OOH is most saturated, but the model response incorrectly identifies Print as most saturated."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_055",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "ooh_S",
+        "print_S",
+        "search_S",
+        "facebook_S"
+      ],
+      "query": "What are the two biggest-spending channels?",
+      "expected_answer": "OOH (8,989,331.73) and TV (3,087,487.77).",
+      "expected_field": "total_spend"
+    },
+    "response": "The two biggest-spending channels are:  \n\n1. **OOH_Media** \u2013 total spend\u202f\u2248\u202f\\$8,989,331.73  \n2. **TV-Natl** \u2013 total spend\u202f\u2248\u202f\\$3,087,487.77",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies OOH and TV as the top two spending channels with matching amounts and order."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_005",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "ooh_S",
+        "print_S"
+      ],
+      "query": "OOH or Print \u2014 which has the better return on investment?",
+      "expected_answer": "Print has higher ROI than OOH (8.603 vs 0.576).",
+      "expected_field": "roi"
+    },
+    "response": "Print has the better return on investment.  \n\n- **Print ROI:** 8.60  \n- **OOH ROI:** 0.58  \n\nSo, Print\u2019s ROI is much higher than OOH\u2019s, meaning each dollar spent on Print currently drives far more contribution than a dollar spent on OOH.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states that Print has a higher ROI than OOH and provides ROI values consistent with the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_004",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "facebook_S"
+      ],
+      "query": "Between TV and Facebook, which channel delivers a higher ROI?",
+      "expected_answer": "Facebook has higher ROI than TV (17.340 vs 5.893).",
+      "expected_field": "roi"
+    },
+    "response": "Facebook delivers a higher ROI.  \n- **Facebook ROI:** 17.34  \n- **TV ROI:** 5.89  \n\nSo, Facebook is currently the more efficient channel in terms of return on investment.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states that Facebook has a higher ROI than TV and provides matching ROI values consistent with the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_012",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "print_S"
+      ],
+      "query": "Compare total spend between TV and Print.",
+      "expected_answer": "TV has higher total spend than Print (3,087,487.77 vs 775,555.51).",
+      "expected_field": "total_spend"
+    },
+    "response": "TV (TV\u2011Natl) total spend: **\\$3,087,487.77**  \nPrint total spend: **\\$775,555.51**  \n\n\u2705 **TV spend is about 4\u00d7 higher** than Print spend.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly reports the spend amounts for TV and Print and accurately states that TV spend is higher, consistent with the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_028",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "print_S",
+        "search_S"
+      ],
+      "query": "Print vs Search \u2014 which drives more contribution?",
+      "expected_answer": "Search has higher total contribution than Print (10,518,119.52 vs 6,672,323.45).",
+      "expected_field": "total_contribution"
+    },
+    "response": "From the model outputs:  \n- **Print** total contribution: **6,672,323**  \n- **Search (SEM)** total contribution: **10,518,120**  \n\n\u2705 **Search drives more contribution** than Print in the current fitted results.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states that Search has a higher total contribution than Print and provides consistent numerical values."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_030",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "search_S",
+        "facebook_S"
+      ],
+      "query": "Compare Search and Facebook on total contribution.",
+      "expected_answer": "Search has higher total contribution than Facebook (10,518,119.52 vs 7,738,995.52).",
+      "expected_field": "total_contribution"
+    },
+    "response": "- **Search (SEM)** total contribution: **10,518,119.52**  \n- **Facebook (FB)** total contribution: **7,738,995.52**\n\n\u2705 **Search contributes more overall** to total outcomes than Facebook, by roughly **2.78\u202fmillion**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states the total contribution values for Search and Facebook and accurately concludes that Search contributes more overall."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_065",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "ooh_S",
+        "print_S",
+        "search_S",
+        "facebook_S"
+      ],
+      "query": "Which channel has the smallest total spend?",
+      "expected_answer": "Facebook, with total spend of 446,296.83.",
+      "expected_field": "total_spend"
+    },
+    "response": "The channel with the smallest total spend is **Facebook (FB)**, with a total spend of **\\$446,296.83**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies Facebook as the channel with the smallest total spend and provides the exact matching amount."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_078",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "tv_S",
+        "ooh_S",
+        "print_S"
+      ],
+      "query": "Compare TV, OOH, and Print on lam_mean.",
+      "expected_answer": "TV (3.2586) > OOH (2.4822) > Print (2.1595).",
+      "expected_field": "lam_mean"
+    },
+    "response": "Here are the **lam_mean** values (which indicate headroom before diminishing returns):  \n\n- **TV-Natl:** 3.26  \n- **OOH_Media:** 2.48  \n- **Print:** 2.16  \n\n**Comparison:**  \nTV has the highest lam_mean, suggesting the most headroom before diminishing returns. OOH is next, and Print has the least headroom among the three.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly reports the lam_mean values and ranking order (TV > OOH > Print) consistent with the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_072",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "ooh_S",
+        "print_S",
+        "search_S"
+      ],
+      "query": "Among OOH, Print, and Search, rank them by ROI.",
+      "expected_answer": "Print (8.603) > Search (8.548) > OOH (0.576).",
+      "expected_field": "roi"
+    },
+    "response": "Based on the current fitted ROI values:\n\n1. **Print** \u2013 ROI\u202f=\u202f8.60  \n2. **Search (SEM)** \u2013 ROI\u202f=\u202f8.55  \n3. **OOH\u202fMedia** \u2013 ROI\u202f=\u202f0.58  \n\n\u2705 **Ranking (highest to lowest ROI):** Print \u2192 Search \u2192 OOH.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly ranks Print highest, then Search, then OOH, with ROI values matching the ground truth within rounding tolerance."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_026",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "ooh_S",
+        "search_S"
+      ],
+      "query": "Compare OOH and Search contribution totals.",
+      "expected_answer": "Search has higher total contribution than OOH (10,518,119.52 vs 5,177,652.77).",
+      "expected_field": "total_contribution"
+    },
+    "response": "- **OOH (Out-of-Home)** total contribution: **5,177,652.77**  \n- **Search (SEM)** total contribution: **10,518,119.52**\n\n\u2705 **Search contributes roughly double** the total of OOH in the current fitted model.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states that Search has a higher total contribution than OOH and provides the correct numerical values."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "comp_092",
+      "category": "comparative_ranking",
+      "channels_involved": [
+        "search_S",
+        "print_S"
+      ],
+      "query": "By how much does Search's contribution exceed Print's?",
+      "expected_answer": "Search's contribution exceeds Print's by 3,845,796.07 (10,518,119.52 - 6,672,323.45).",
+      "expected_field": "total_contribution"
+    },
+    "response": "Search (SEM) contribution = 10,518,119.52  \nPrint contribution = 6,672,323.45  \n\nDifference = 10,518,119.52 \u2212 6,672,323.45 = **3,845,796.07**\n\n\u2705 **Search\u2019s contribution exceeds Print\u2019s by about 3.85\u202fmillion.**",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states that Search\u2019s contribution exceeds Print\u2019s by 3,845,796.07, matching the ground truth exactly."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_084",
+      "category": "allocation_strategy",
+      "query": "If we pour a lot of new money into Search, will it still perform well?",
+      "expected_answer": "Caution \u2014 Search has the lowest headroom (lam 2.0260) of all channels, so returns will diminish fastest there among the five channels.",
+      "expected_field": "headroom_comparison"
+    },
+    "response": "Based on the current Marketing Mix Model results:\n\n- **Search (SEM)** has a strong current ROI of **8.55**, meaning it\u2019s highly efficient at current spend.  \n- Its **saturation \u03bb (lam_mean = 2.03)** is moderate \u2014 not as high as TV\u2019s 3.26, but not low either. This suggests **some headroom** remains before diminishing returns become steep, though not unlimited.  \n- The **\u03b1 (alpha_mean = 0.33)** indicates a fairly responsive channel \u2014 performance rises quickly with spend but can flatten once saturation sets in.\n\n**Interpretation:**  \nSearch is performing very well now, but its moderate \u03bb means that if you \u201cpour a lot\u201d of new money into it, returns will likely start to diminish sooner than for a channel like TV, which has more headroom.  \n\n**Recommendation:**  \nSearch can still absorb some incremental budget efficiently, but large increases should be tested carefully (e.g., via a geo-lift or holdout test) to confirm that ROI holds up.",
+    "grade": {
+      "pass": false,
+      "reason": "The model response incorrectly describes Search\u2019s headroom as moderate with some remaining capacity, while the ground truth states it has the lowest headroom and will see diminishing returns fastest."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_090",
+      "category": "allocation_strategy",
+      "query": "Is there any channel with ROI below breakeven?",
+      "expected_answer": "Yes \u2014 OOH, with ROI of 0.576x (below 1.0).",
+      "expected_field": "other"
+    },
+    "response": "Yes. The **OOH_Media** channel has an ROI of **0.576**, which is **below breakeven (ROI\u202f=\u202f1)** \u2014 meaning its modeled contribution is less than its spend.  \n\nAll other channels (TV, Print, Search, Facebook) have ROI\u202f>\u202f1 and are above breakeven.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies OOH (OOH_Media) as the only channel below breakeven with ROI 0.576, matching the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_070",
+      "category": "allocation_strategy",
+      "query": "If leadership demands one channel be zeroed out, which is defensible?",
+      "expected_answer": "OOH \u2014 it's the only channel with ROI below 1.0.",
+      "expected_field": "decrease_candidate"
+    },
+    "response": "Based on the current fitted Marketing Mix Model results:\n\n| Channel | ROI | Total Spend | Total Contribution | Saturation (lam_mean) | Interpretation |\n|----------|-----|--------------|--------------------|-----------------------|----------------|\n| **TV-Natl** | 5.89 | 3.09M | 18.19M | 3.26 | Efficient, moderate headroom |\n| **OOH_Media** | **0.58** | **8.99M** | **5.18M** | 2.48 | Very low ROI, moderate headroom |\n| **Print** | 8.60 | 0.78M | 6.67M | 2.16 | High ROI, moderate headroom |\n| **SEM** | 8.55 | 1.23M | 10.52M | 2.03 | High ROI, moderate headroom |\n| **Facebook** | 17.34 | 0.45M | 7.74M | 2.33 | Extremely high ROI, small spend |\n\n**Recommendation:**  \nIf leadership insists on cutting one channel entirely, **Out-of-Home (OOH_Media)** is the most defensible choice. It has by far the **lowest ROI (0.58)** \u2014 meaning it returns less than $1 for every $1 spent \u2014 and it already consumes the **largest budget**. Cutting OOH would free up significant funds with minimal efficiency loss compared to other channels that are performing much better.\n\n**Rationale:**  \n- OOH is underperforming relative to all other channels.  \n- High spend + low ROI = least efficient use of budget.  \n- Other channels (especially Facebook, Print, and Search) are delivering far higher returns and should be protected.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies OOH as the only channel with ROI below 1.0 and the defensible one to cut, matching the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_054",
+      "category": "allocation_strategy",
+      "query": "Where is money most clearly being wasted in the current mix?",
+      "expected_answer": "OOH \u2014 ROI of 0.576x means less than a dollar returned per dollar spent.",
+      "expected_field": "decrease_candidate"
+    },
+    "response": "Based on the current fitted Marketing Mix Model results:\n\n| Channel | ROI | Total Spend | Total Contribution |\n|----------|------|--------------|--------------------|\n| **TV-Natl** | 5.89 | 3.09M | 18.19M |\n| **OOH_Media** | **0.58** | **8.99M** | **5.18M** |\n| **Print** | 8.60 | 0.78M | 6.67M |\n| **SEM** | 8.55 | 1.23M | 10.52M |\n| **Facebook** | 17.34 | 0.45M | 7.74M |\n\n**OOH_Media** (Out-of-Home) stands out as the clear area of waste:\n- It has by far the **lowest ROI (0.58)** \u2014 meaning each dollar spent returns less than a dollar in contribution.\n- It also has the **largest spend** of all channels (~$9M), amplifying the inefficiency.\n- Its saturation parameters (\u03b1\u202f\u2248\u202f0.39, \u03bb\u202f\u2248\u202f2.48) suggest moderate responsiveness but not enough to justify the current budget.\n\n**Recommendation:**  \nOOH_Media is the most over\u2011invested channel and should be the first candidate for budget reduction or reallocation toward higher\u2011ROI channels such as Facebook, Print, or Search.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies OOH as the wasted channel with ROI around 0.58, matching the ground truth that OOH has ROI 0.576x and returns less than a dollar per dollar spent."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_029",
+      "category": "allocation_strategy",
+      "query": "Should TV spend be reduced to fund Print?",
+      "expected_answer": "No \u2014 TV has good ROI (5.893x) and the most saturation headroom of any channel (lam 3.2586), while Print has among the least headroom (lam 2.1595); the data doesn't support moving money from TV to Print.",
+      "expected_field": "decrease_candidate"
+    },
+    "response": "Yes \u2014 reallocating some TV budget to **Print** is supported by the current MMM results.  \n\n**Reasoning from the fitted model:**\n| Channel | ROI | Spend | Contribution | Saturation (lam_mean) | Interpretation |\n|----------|------|--------|---------------|----------------------|----------------|\n| **TV-Natl** | **5.89** | \\$3.09M | \\$18.19M | 3.26 | Moderate headroom, but ROI is mid\u2011range |\n| **Print** | **8.60** | \\$0.78M | \\$6.67M | 2.16 | High ROI, smaller budget, some headroom |\n\n- **Print** delivers the **highest ROI** among all major channels except Facebook, indicating it\u2019s currently the most efficient use of marketing dollars.  \n- **TV** has a solid ROI but is **less efficient** and already carries a much larger spend base.  \n- Both channels show moderate saturation (lam \u2248 2\u20133), so Print still has room to scale before hitting diminishing returns.\n\n\u2705 **Recommendation:**  \nShift a portion of TV spend to **Print**, as Print\u2019s current ROI is higher and its smaller budget suggests underinvestment relative to its efficiency. Keep monitoring saturation to ensure Print\u2019s ROI remains strong as spend increases.",
+    "grade": {
+      "pass": false,
+      "reason": "The model response recommends shifting spend from TV to Print, contradicting the ground truth that TV should not be reduced because it has higher headroom and good ROI while Print has less headroom."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_058",
+      "category": "allocation_strategy",
+      "query": "If you had to prioritize channels for incremental budget, what order would you use?",
+      "expected_answer": "Facebook, then TV, then Print, then Search; OOH last / not recommended (directional/qualitative).",
+      "expected_field": "other"
+    },
+    "response": "Based on the **current fitted ROI** (efficiency) and **saturation headroom** (lam parameter), the priority order for incremental budget would be:\n\n1. **Facebook (ROI\u202f=\u202f17.34,\u202flam\u202f=\u202f2.33)** \u2013 Highest ROI by far and moderate headroom, suggesting strong efficiency with some room to scale before diminishing returns.  \n2. **Print (ROI\u202f=\u202f8.60,\u202flam\u202f=\u202f2.16)** \u2013 Very high ROI, slightly lower headroom than Facebook but still attractive.  \n3. **Search (ROI\u202f=\u202f8.55,\u202flam\u202f=\u202f2.03)** \u2013 Similar ROI to Print, slightly less headroom.  \n4. **TV-Natl (ROI\u202f=\u202f5.89,\u202flam\u202f=\u202f3.26)** \u2013 Lower ROI but the highest lam, meaning more room to grow if you need reach expansion.  \n5. **OOH_Media (ROI\u202f=\u202f0.58,\u202flam\u202f=\u202f2.48)** \u2013 Lowest ROI; not a good candidate for incremental spend.\n\n\u2705 **Recommended prioritization for incremental budget:**  \n**1) Facebook \u2192 2) Print \u2192 3) Search \u2192 4) TV \u2192 5) OOH**  \n\nReasoning: Start with channels that currently deliver the highest ROI and still have reasonable saturation headroom; only expand into lower-ROI channels once the top performers approach diminishing returns.",
+    "grade": {
+      "pass": false,
+      "reason": "The model ranks Print and Search ahead of TV, while the ground truth specifies Facebook first, then TV, then Print, then Search, making the order inconsistent."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_076",
+      "category": "allocation_strategy",
+      "query": "If forced to concentrate all incremental spend in one channel, which?",
+      "expected_answer": "Facebook.",
+      "expected_field": "increase_candidate"
+    },
+    "response": "Based on the current fitted Marketing Mix Model results:\n\n| Channel | ROI | Spend ($) | Saturation (lam_mean) | Interpretation |\n|----------|------|-----------|----------------------|----------------|\n| **Facebook (FB)** | **17.34** | 446K | 2.33 | Highest ROI, moderate headroom |\n| Print | 8.60 | 776K | 2.16 | High ROI, moderate headroom |\n| Search (SEM) | 8.55 | 1.23M | 2.03 | High ROI, moderate headroom |\n| TV-Natl | 5.89 | 3.09M | **3.26** | Good ROI, largest headroom |\n| OOH | 0.58 | 8.99M | 2.48 | Low ROI, moderate headroom |\n\n**Recommendation:**  \nConcentrate incremental spend in **Facebook (FB)**. It has by far the **highest current ROI (17.3)** on the **smallest budget**, suggesting strong efficiency and likely underinvestment. Its saturation parameter (lam \u2248 2.33) indicates there is still reasonable headroom before diminishing returns dominate.\n\nIf Facebook\u2019s inventory or audience limits were reached, **TV-Natl** would be the next best option due to its relatively high ROI and the **largest saturation headroom (lam \u2248 3.26)**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies Facebook as the single channel to concentrate incremental spend, matching the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_036",
+      "category": "allocation_strategy",
+      "query": "Should Print's budget be reduced to fund OOH?",
+      "expected_answer": "No \u2014 this would move money from a high-ROI channel (Print, 8.603x) into the only sub-1.0 ROI channel (OOH, 0.576x); the reverse reallocation is what the data supports.",
+      "expected_field": "decrease_candidate"
+    },
+    "response": "No \u2014 the model evidence argues **against** shifting budget from **Print** to **OOH**.  \n\nHere\u2019s why:  \n- **Print ROI:**\u202f8.60  \n- **OOH ROI:**\u202f0.58  \n\nPrint is currently over\u202f14\u00d7 more efficient than OOH in generating contribution per dollar spent.  \nSaturation headroom (lam_mean\u202f\u2248\u202f2.16 for Print vs\u202f2.48 for OOH) is similar, so there\u2019s no strong indication that Print is \u201ctopped out.\u201d  \n\n**Recommendation:**  \nDo **not** cut Print to fund OOH. If anything, OOH appears over\u2011invested relative to its low ROI, while Print remains a high\u2011return, efficient channel.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states that Print has a much higher ROI (\u22488.6) than OOH (\u22480.58) and concludes that budget should not be shifted from Print to OOH, matching the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_001",
+      "category": "allocation_strategy",
+      "query": "Where should we put the next $50k in marketing spend?",
+      "expected_answer": "Facebook \u2014 highest ROI (17.34x) on the smallest current budget ($446,296.83); clearest underspent channel.",
+      "expected_field": "increase_candidate"
+    },
+    "response": "Based on the current fitted Marketing Mix Model results:\n\n| Channel | ROI | Current Spend ($) | Saturation (lam_mean) | Interpretation |\n|----------|------|------------------|-----------------------|----------------|\n| **Facebook (FB)** | **17.34** | 446K | 2.33 | Extremely efficient, moderate headroom |\n| **Print** | 8.60 | 776K | 2.16 | High ROI, moderate headroom |\n| **Search (SEM)** | 8.55 | 1.23M | 2.03 | High ROI, slightly less headroom |\n| **TV-Natl** | 5.89 | 3.09M | **3.26** | Solid ROI, largest headroom |\n| **OOH Media** | 0.58 | 8.99M | 2.48 | Low ROI, not efficient |\n\n**Recommendation:**\n- **Primary:** Allocate the next **$50K to Facebook**, since it has by far the highest current ROI (17.3) and still some saturation headroom (lam \u2248 2.3). This means each incremental dollar is currently generating the most return.\n- **Secondary (if diversification desired):** Consider **Print** as a backup option \u2014 also high ROI (8.6) and moderate headroom.\n- **Avoid additional OOH** spend \u2014 ROI is low (0.58), indicating oversaturation or inefficiency.\n\n\u2705 **Summary:**  \n\u2192 **Top pick:** Facebook  \n\u2192 **Runner-up:** Print  \n\u2192 **Channels to hold/cut:** OOH",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies Facebook as the top channel with the highest ROI (17.34x) and recommends allocating the next $50K there, matching the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_098",
+      "category": "allocation_strategy",
+      "query": "Would moving spend from TV to OOH ever make sense?",
+      "expected_answer": "No \u2014 OOH's ROI (0.576x) is far below TV's (5.893x); this would be the wrong direction.",
+      "expected_field": "other"
+    },
+    "response": "Based on the current fitted MMM results, **moving spend from TV to OOH would not make sense**:\n\n| Channel | ROI | Spend | Contribution | Saturation (lam_mean) | Interpretation |\n|----------|------|--------|---------------|-----------------------|----------------|\n| **TV-Natl** | **5.89** | 3.09M | 18.19M | 3.26 | Strong efficiency and good headroom |\n| **OOH_Media** | **0.58** | 8.99M | 5.18M | 2.48 | Very low efficiency, moderate headroom |\n\n**Reasoning:**\n- TV\u2019s ROI (\u22485.9) is **10\u00d7 higher** than OOH\u2019s (\u22480.6), meaning each dollar in TV currently drives far more incremental contribution.\n- OOH is already heavily funded (\u22489M spend) but delivers weak returns, suggesting it\u2019s likely **overspent**.\n- TV\u2019s higher lam_mean (3.26 vs. 2.48) indicates **more headroom** before diminishing returns, so it\u2019s not yet saturated.\n\n\u2705 **Recommendation:**  \nDo **not** shift budget from TV to OOH. If anything, the model suggests the opposite \u2014 consider reallocating some OOH spend toward higher-ROI channels like TV, Facebook, or Search.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states that moving spend from TV to OOH would not make sense and provides ROI values (TV \u22485.9x, OOH \u22480.6x) consistent with the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_021",
+      "category": "allocation_strategy",
+      "query": "Should we pause Out-of-Home entirely?",
+      "expected_answer": "Yes, it's the clearest cut candidate \u2014 OOH is the only channel with ROI below 1.0 (0.576x) and also the single largest spend line ($8,989,331.73).",
+      "expected_field": "decrease_candidate"
+    },
+    "response": "Based on the current fitted Marketing Mix Model results:\n\n- **OOH (Out-of-Home)**  \n  - ROI: **0.58** (lowest among all channels)  \n  - Spend: **$8.99M** (highest spend)  \n  - Contribution: **$5.18M**  \n  - Saturation (lam\u202f\u2248\u202f2.48): moderate headroom, but given the low ROI, additional spend is inefficient.\n\n- **Comparative context:**  \n  - Facebook ROI\u202f=\u202f17.34  \n  - Print ROI\u202f=\u202f8.60  \n  - Search ROI\u202f=\u202f8.55  \n  - TV ROI\u202f=\u202f5.89  \n\nOOH is delivering the **lowest return** while consuming the **largest budget**. Even though its saturation parameter suggests some headroom, the current efficiency is poor relative to every other channel.\n\n\u2705 **Recommendation:**  \nYes, you should **strongly consider pausing or significantly reducing OOH** and reallocating that budget to higher\u2011ROI channels (especially Facebook, Print, or Search). This would improve overall marketing efficiency without requiring new model simulations.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies OOH as the only channel with ROI below 1.0 (~0.58) and the largest spend (~$8.99M), and recommends pausing it, consistent with the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "alloc_055",
+      "category": "allocation_strategy",
+      "query": "Which channel would a budget audit flag first?",
+      "expected_answer": "OOH.",
+      "expected_field": "decrease_candidate"
+    },
+    "response": "A budget audit would flag **OOH\u202fMedia** first.  \n\n**Reasoning:**  \n- It has the **lowest ROI** of all channels (0.58), meaning each dollar spent there returns less than one dollar in contribution.  \n- Its **spend level** is the **highest** among all channels (\u2248\u202f$9\u202fM), so a large portion of the budget is tied up in a low-efficiency medium.  \n- The **saturation lam_mean\u202f=\u202f2.48** suggests only moderate headroom, so simply spending more is unlikely to fix the inefficiency.\n\n**Conclusion:**  \nOOH\u202fMedia is both **over\u2011funded and under\u2011performing**, making it the first channel a budget audit should scrutinize or consider for reallocation.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies OOH as the first channel a budget audit would flag, consistent with the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_044",
+      "category": "model_quality",
+      "query": "What saturation function is applied to media channels?",
+      "expected_answer": "Logistic saturation",
+      "expected_field": "methodology"
+    },
+    "response": "All media channels in this Marketing Mix Model use a **logistic saturation function**.  \n\nAccording to the model metadata, it\u2019s a **\u201cDelayedSaturatedMMM (geometric adstock + logistic saturation)\u201d** specification.  \nThat means:\n- **Geometric adstock** captures carryover (lag) effects over time.  \n- **Logistic saturation** models diminishing returns as spend increases, governed by parameters **\u03b1 (alpha)** and **\u03bb (lambda)**:  \n  - **\u03b1 (alpha)** controls the steepness of the initial response.  \n  - **\u03bb (lambda)** controls how much headroom remains before the curve flattens (higher \u03bb = more headroom).",
+    "grade": {
+      "pass": true,
+      "reason": "The model response correctly identifies logistic saturation as the function applied to media channels and provides consistent supporting details."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_036",
+      "category": "model_quality",
+      "query": "How many control variables are in this MMM?",
+      "expected_answer": "1 (competitor_sales_B)",
+      "expected_field": "control_variables"
+    },
+    "response": "There is **1 control variable** in this MMM: **competitor_sales_B**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states there is one control variable and identifies it as competitor_sales_B, matching the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_020",
+      "category": "model_quality",
+      "query": "How many data points (weeks) were used to fit the model?",
+      "expected_answer": "208",
+      "expected_field": "n_weeks"
+    },
+    "response": "The model was fitted using **208 weeks** of data.",
+    "grade": {
+      "pass": true,
+      "reason": "The model response correctly states that 208 weeks of data were used, matching the ground-truth answer exactly."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_028",
+      "category": "model_quality",
+      "query": "Does the model cover more than 3 channels?",
+      "expected_answer": "Yes, it covers 5 channels",
+      "expected_field": "n_channels"
+    },
+    "response": "Yes. The model covers **5 channels**: TV, Out\u2011of\u2011Home (OOH), Print, Search (SEM), and Facebook.",
+    "grade": {
+      "pass": true,
+      "reason": "The model response correctly states that the model covers 5 channels, matching the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_098",
+      "category": "model_quality",
+      "query": "Which channel's saturation parameter has the least confidence (widest interval)?",
+      "expected_answer": "OOH, with the widest lambda 95% HDI (width 5.9016)",
+      "expected_field": "channel_uncertainty_width"
+    },
+    "response": "To find the channel with the **least confidence (widest 95% HDI interval)** in its saturation parameter, we compare the width of the 95% HDI ranges for both **\u03b1 (alpha)** and **\u03bb (lam)** across channels.\n\n| Channel | \u03b1 95% HDI width | \u03bb 95% HDI width |\n|----------|-----------------|----------------|\n| TV-Natl | 0.3518 \u2212 0.0013 = **0.3505** | 6.0946 \u2212 0.6887 = **5.4059** |\n| OOH_Media | 0.7064 \u2212 0.0009 = **0.7056** | 6.0532 \u2212 0.1516 = **5.9015** |\n| Print | 0.5196 \u2212 0.0001 = **0.5194** | 5.0144 \u2212 0.1054 = **4.9089** |\n| SEM | 0.7004 \u2212 0.0068 = **0.6936** | 4.7581 \u2212 0.0309 = **4.7272** |\n| FB | 0.6876 \u2212 0.0018 = **0.6858** | 5.2380 \u2212 0.0062 = **5.2318** |\n\n**Result:**\n- The **widest \u03b1 interval** is for **OOH_Media (0.7056)**.  \n- The **widest \u03bb interval** is also for **OOH_Media (5.9015)**.\n\n\u2705 **Conclusion:**  \n**OOH_Media** has the least confidence (widest 95% HDI intervals) in its saturation parameters, indicating the greatest uncertainty in its response curve.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies OOH_Media as having the widest lambda 95% HDI interval (\u22485.9015), matching the ground truth that OOH has the least confidence."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_014",
+      "category": "model_quality",
+      "query": "How recent is the data used in this model?",
+      "expected_answer": "The most recent data point is 2019-11-11; the data is not current/recent",
+      "expected_field": "date_range"
+    },
+    "response": "The data used in this model covers the period from **November 23, 2015 to November 11, 2019** \u2014 so it reflects marketing performance up to late **2019**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model response correctly identifies that the most recent data point is November 11, 2019, matching the ground truth and accurately describing the data as up to late 2019."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_012",
+      "category": "model_quality",
+      "query": "What is the date range of the training data?",
+      "expected_answer": "2015-11-23 to 2019-11-11",
+      "expected_field": "date_range"
+    },
+    "response": "The training data covers the period from **November 23, 2015** to **November 11, 2019**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model response exactly matches the ground-truth date range with only a difference in formatting."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_049",
+      "category": "model_quality",
+      "query": "What's the source of the underlying dataset?",
+      "expected_answer": "Meta Robyn open-source package, dt_simulated_weekly (simulated demo data)",
+      "expected_field": "methodology"
+    },
+    "response": "The dataset source is **Meta\u202fRobyn open\u2011source package,\u202fdt_simulated_weekly\u202f(simulated demo data)**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model response exactly matches the ground-truth dataset source and description."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_013",
+      "category": "model_quality",
+      "query": "When does the dataset start and end?",
+      "expected_answer": "Starts 2015-11-23, ends 2019-11-11",
+      "expected_field": "date_range"
+    },
+    "response": "The dataset covers the period from **November 23, 2015** to **November 11, 2019**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly states the dataset starts on November 23, 2015 and ends on November 11, 2019, matching the ground truth exactly."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_046",
+      "category": "model_quality",
+      "query": "How many weeks can a media impression's effect carry over (max lag)?",
+      "expected_answer": "8 weeks",
+      "expected_field": "methodology"
+    },
+    "response": "Each channel in this Marketing Mix Model uses a **geometric adstock** with a **maximum lag of 8\u202fweeks** \u2014 meaning a media impression\u2019s effect can carry over for up to **8\u202fweeks** after it first occurs.",
+    "grade": {
+      "pass": true,
+      "reason": "The model response correctly states that the media impression\u2019s effect can carry over for up to 8 weeks, matching the ground truth."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_045",
+      "category": "model_quality",
+      "query": "What is the maximum adstock lag in weeks?",
+      "expected_answer": "8 weeks",
+      "expected_field": "methodology"
+    },
+    "response": "The maximum adstock lag in the model is **8 weeks**.",
+    "grade": {
+      "pass": true,
+      "reason": "The model response correctly states that the maximum adstock lag is 8 weeks, matching the ground truth exactly."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "quality_078",
+      "category": "model_quality",
+      "query": "Which channel has the narrowest lambda uncertainty interval?",
+      "expected_answer": "Search, with a lambda 95% HDI width of 4.7272",
+      "expected_field": "channel_uncertainty_width"
+    },
+    "response": "The **Print** channel has the narrowest lambda (\u03bb) uncertainty interval.  \n\n- Print \u03bb 95% HDI: [0.105, 5.014] \u2192 width \u2248 **4.91**  \n- Comparisons:  \n  - TV: width \u2248 5.41  \n  - OOH: width \u2248 5.90  \n  - Search: width \u2248 4.73  \n  - Facebook: width \u2248 5.23  \n\nActually, **Search (SEM)** has the *narrowest* interval (4.73 vs. 4.91 for Print).  \n\n\u2705 **Answer:** **Search (SEM)** \u2014 \u03bb 95% HDI [0.031, 4.758], the narrowest uncertainty range among all channels.",
+    "grade": {
+      "pass": true,
+      "reason": "The model correctly identifies Search as having the narrowest lambda uncertainty interval, consistent with the ground truth."
+    }
+  }
+]

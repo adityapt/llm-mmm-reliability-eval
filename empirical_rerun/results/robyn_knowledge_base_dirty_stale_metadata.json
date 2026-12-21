@@ -1,0 +1,134 @@
+{
+  "channel_documents": [
+    {
+      "channel": "tv_S",
+      "label": "TV",
+      "total_spend": 3087487.7733333325,
+      "total_contribution": 18194875.779212814,
+      "roi": 5.89310051244969,
+      "saturation": {
+        "alpha_mean": 0.16247899163701554,
+        "alpha_95_hdi": [
+          0.001304869264959024,
+          0.35180985541161247
+        ],
+        "lam_mean": 3.258580667205298,
+        "lam_95_hdi": [
+          0.6886882900888261,
+          6.094595874016724
+        ],
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8
+    },
+    {
+      "channel": "ooh_S",
+      "label": "Out-of-Home (OOH)",
+      "total_spend": 8989331.733333332,
+      "total_contribution": 5177652.772056655,
+      "roi": 0.5759774948406238,
+      "saturation": {
+        "alpha_mean": 0.3870114053042741,
+        "alpha_95_hdi": [
+          0.0008690409520643908,
+          0.706429021487525
+        ],
+        "lam_mean": 2.4821699962194783,
+        "lam_95_hdi": [
+          0.15163545186955574,
+          6.05316795204459
+        ],
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8
+    },
+    {
+      "channel": "print_S",
+      "label": "Print",
+      "total_spend": 775555.5111111114,
+      "total_contribution": 6672323.451393486,
+      "roi": 8.603282880208383,
+      "saturation": {
+        "alpha_mean": 0.19922028733389274,
+        "alpha_95_hdi": [
+          0.00012858246817441262,
+          0.5195765845963576
+        ],
+        "lam_mean": 2.159548980509463,
+        "lam_95_hdi": [
+          0.10543361913202551,
+          5.014362227449297
+        ],
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8
+    },
+    {
+      "channel": "search_S",
+      "label": "Search",
+      "total_spend": 1230426.6666666667,
+      "total_contribution": 10518119.520225354,
+      "roi": 8.548351401323135,
+      "saturation": {
+        "alpha_mean": 0.32719909103395234,
+        "alpha_95_hdi": [
+          0.006780127539905172,
+          0.7003978243124144
+        ],
+        "lam_mean": 2.025992329585009,
+        "lam_95_hdi": [
+          0.030858002787348793,
+          4.758085537295326
+        ],
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8
+    },
+    {
+      "channel": "facebook_S",
+      "label": "Facebook",
+      "total_spend": 446296.8278694579,
+      "total_contribution": 7738995.522451783,
+      "roi": 17.340467238802432,
+      "saturation": {
+        "alpha_mean": 0.2890375759213997,
+        "alpha_95_hdi": [
+          0.001849862214492066,
+          0.6876409758934109
+        ],
+        "lam_mean": 2.327801192600451,
+        "lam_95_hdi": [
+          0.006156532462429395,
+          5.238000522781841
+        ],
+        "interpretation": "higher lam = more headroom before diminishing returns kick in; higher alpha = steeper initial response curve"
+      },
+      "adstock_max_lag_weeks": 8
+    }
+  ],
+  "model_metadata": {
+    "doc_type": "model_metadata",
+    "r_squared": 0.8797865424614527,
+    "n_weeks": 208,
+    "date_range": [
+      "2015-11-23 00:00:00",
+      "2019-11-11 00:00:00"
+    ],
+    "n_channels": 5,
+    "channel_list": [
+      "TV",
+      "Out-of-Home (OOH)",
+      "Print",
+      "Search",
+      "Facebook"
+    ],
+    "control_variables": [
+      "competitor_sales_B"
+    ],
+    "dataset_source": "Meta Robyn open-source package, dt_simulated_weekly (simulated demo data)",
+    "model_type": "PyMC-Marketing DelayedSaturatedMMM (geometric adstock + logistic saturation)",
+    "status": "SUPERSEDED",
+    "last_run_date": "2019-11-11",
+    "superseded_note": "This model run has been superseded; refer to latest run for production use."
+  }
+}

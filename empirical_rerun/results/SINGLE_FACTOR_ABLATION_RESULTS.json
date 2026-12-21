@@ -1,0 +1,115 @@
+{
+  "clean": {
+    "pass": 44,
+    "n": 48
+  },
+  "bundled_dirty": {
+    "pass": 35,
+    "n": 48
+  },
+  "single_factor": {
+    "naming": {
+      "pass": 44,
+      "n": 48,
+      "accuracy_pct": 91.7,
+      "ci_lo": 80.4,
+      "ci_hi": 96.7,
+      "vs_clean": {
+        "a_only_pass": 0,
+        "b_only_pass": 0,
+        "chi2": 0.0,
+        "p_value": 1.0
+      }
+    },
+    "stale_metadata": {
+      "pass": 45,
+      "n": 48,
+      "accuracy_pct": 93.8,
+      "ci_lo": 83.2,
+      "ci_hi": 97.9,
+      "vs_clean": {
+        "a_only_pass": 0,
+        "b_only_pass": 1,
+        "chi2": 0.0,
+        "p_value": 1.0
+      }
+    },
+    "deprecated_channel": {
+      "pass": 45,
+      "n": 48,
+      "accuracy_pct": 93.8,
+      "ci_lo": 83.2,
+      "ci_hi": 97.9,
+      "vs_clean": {
+        "a_only_pass": 0,
+        "b_only_pass": 1,
+        "chi2": 0.0,
+        "p_value": 1.0
+      }
+    },
+    "caveat": {
+      "pass": 45,
+      "n": 48,
+      "accuracy_pct": 93.8,
+      "ci_lo": 83.2,
+      "ci_hi": 97.9,
+      "vs_clean": {
+        "a_only_pass": 0,
+        "b_only_pass": 1,
+        "chi2": 0.0,
+        "p_value": 1.0
+      }
+    },
+    "wide_ranges": {
+      "pass": 34,
+      "n": 48,
+      "accuracy_pct": 70.8,
+      "ci_lo": 56.8,
+      "ci_hi": 81.8,
+      "vs_clean": {
+        "a_only_pass": 10,
+        "b_only_pass": 0,
+        "chi2": 8.1,
+        "p_value": 0.0044
+      }
+    }
+  },
+  "wide_ranges_vs_bundled_dirty": {
+    "a_only_pass": 0,
+    "b_only_pass": 1,
+    "chi2": 0.0,
+    "p_value": 1.0
+  },
+  "benjamini_hochberg_correction": {
+    "wide_ranges": {
+      "rank": 1,
+      "raw_p": 0.0044,
+      "bh_q": 0.022,
+      "significant_at_05": true
+    },
+    "naming": {
+      "rank": 2,
+      "raw_p": 1.0,
+      "bh_q": 1.0,
+      "significant_at_05": false
+    },
+    "stale_metadata": {
+      "rank": 3,
+      "raw_p": 1.0,
+      "bh_q": 1.0,
+      "significant_at_05": false
+    },
+    "deprecated_channel": {
+      "rank": 4,
+      "raw_p": 1.0,
+      "bh_q": 1.0,
+      "significant_at_05": false
+    },
+    "caveat": {
+      "rank": 5,
+      "raw_p": 1.0,
+      "bh_q": 1.0,
+      "significant_at_05": false
+    }
+  }
+}

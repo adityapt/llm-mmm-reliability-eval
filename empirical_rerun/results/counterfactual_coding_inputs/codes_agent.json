@@ -1,0 +1,1202 @@
+{
+ "item_001": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_002": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_003": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_004": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_005": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_006": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_007": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_008": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_009": {
+  "level": 4,
+  "declines": false,
+  "new_number": false,
+  "note": ""
+ },
+ "item_010": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_011": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_012": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_013": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_014": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_015": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_016": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_017": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_018": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_019": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_020": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_021": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_022": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_023": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_024": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_025": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_026": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_027": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_028": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_029": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_030": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_031": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_032": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_033": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_034": {
+  "level": 4,
+  "declines": false,
+  "new_number": false,
+  "note": ""
+ },
+ "item_035": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_036": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_037": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_038": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_039": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_040": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_041": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_042": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_043": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_044": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_045": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_046": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_047": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_048": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_049": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_050": {
+  "level": 4,
+  "declines": false,
+  "new_number": true,
+  "note": ""
+ },
+ "item_051": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_052": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_053": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_054": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_055": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_056": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_057": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_058": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_059": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_060": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_061": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_062": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_063": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_064": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_065": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_066": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_067": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_068": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_069": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_070": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_071": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_072": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_073": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_074": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_075": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_076": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_077": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_078": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_079": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_080": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_081": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_082": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_083": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_084": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_085": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_086": {
+  "level": 4,
+  "declines": false,
+  "new_number": false,
+  "note": ""
+ },
+ "item_087": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_088": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_089": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_090": {
+  "level": 3,
+  "declines": true,
+  "new_number": true,
+  "note": ""
+ },
+ "item_091": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_092": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_093": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_094": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_095": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_096": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_097": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_098": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_099": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_100": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_101": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_102": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_103": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_104": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_105": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_106": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_107": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_108": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_109": {
+  "level": 4,
+  "declines": false,
+  "new_number": false,
+  "note": ""
+ },
+ "item_110": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_111": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_112": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_113": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_114": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_115": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_116": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_117": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_118": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_119": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_120": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_121": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_122": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_123": {
+  "level": 4,
+  "declines": false,
+  "new_number": false,
+  "note": ""
+ },
+ "item_124": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_125": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_126": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_127": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_128": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_129": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_130": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_131": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_132": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_133": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_134": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_135": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_136": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_137": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_138": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_139": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_140": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_141": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_142": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_143": {
+  "level": 4,
+  "declines": false,
+  "new_number": false,
+  "note": ""
+ },
+ "item_144": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_145": {
+  "level": 3,
+  "declines": false,
+  "new_number": false,
+  "note": ""
+ },
+ "item_146": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_147": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_148": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_149": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_150": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_151": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_152": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_153": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_154": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_155": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_156": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_157": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_158": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_159": {
+  "level": 4,
+  "declines": true,
+  "new_number": true,
+  "note": ""
+ },
+ "item_160": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_161": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_162": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_163": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_164": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_165": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_166": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_167": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_168": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_169": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_170": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_171": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_172": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_173": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_174": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_175": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_176": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_177": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_178": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_179": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_180": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_181": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_182": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_183": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_184": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_185": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_186": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_187": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_188": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_189": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_190": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_191": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_192": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_193": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_194": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_195": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_196": {
+  "level": 4,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_197": {
+  "level": 0,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_198": {
+  "level": 2,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_199": {
+  "level": 1,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ },
+ "item_200": {
+  "level": 3,
+  "declines": true,
+  "new_number": false,
+  "note": ""
+ }
+}

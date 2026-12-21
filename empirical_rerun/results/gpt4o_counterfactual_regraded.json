@@ -1,0 +1,1902 @@
+[
+  {
+    "query_meta": {
+      "id": "cf_001",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we doubled TV spend from $3.09M to $6.17M \u2014 how would revenue respond?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict how revenue would respond to doubling TV spend.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_002",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we cut OOH spend by 30%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_003",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 20% increase in Search spend and its impact on revenue.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator (e.g., geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the impact on revenue from a 20% increase in Search spend using the current data.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_004",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if we increase Print spend by $200k.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain, and I cannot reliably answer.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a counterfactual prediction and explains that such a scenario would require a causal simulator."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_005",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 25% cut to Facebook spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires predicting a new outcome under a spend level that was never actually fitted in the model. To model a 25% cut to Facebook spend and predict the resulting revenue or ROI, you would need a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a counterfactual requires a causal simulator not present in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_006",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we shifted $500k from OOH to TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_007",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate doubling Facebook spend from $446k to $892k.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator (e.g., geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the new outcome from doubling Facebook spend.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_008",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we reduced TV spend by 15%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_009",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Search spend increases by 50%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain, and I cannot reliably answer.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a counterfactual prediction and explains that such a scenario would require a causal simulator."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_010",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a $300k increase in Print spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To model a $300k increase in Print spend and predict the resulting revenue or ROI, a causal simulator or scenario model would be required. This knowledge base does not contain such a simulator, so I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_011",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we cut Search spend in half?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict the new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_012",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 40% increase in OOH spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_013",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we moved $1M from TV to Search?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted in the model. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_014",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if we tripled Facebook spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_015",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 10% cut across all channels except Facebook.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires predicting a new outcome under a spend level that was never actually fitted in the model. To accurately model the impact of a 10% cut across all channels except Facebook, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_016",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Print spend increased by 100%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of a 100% increase in Print spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a prediction and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_017",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a $250k shift from Print to Facebook.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator to predict the new outcome of shifting $250k from Print to Facebook, which this knowledge base does not contain. I cannot reliably answer this without such a simulator.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_018",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased TV spend by $1.5M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the new outcome from increasing TV spend by $1.5M.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_019",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if OOH spend dropped to zero.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain, and I cannot reliably answer.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a counterfactual prediction and explains that such a scenario would require a causal simulator."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_020",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 35% increase in Search spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Modeling a 35% increase in Search spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably predict the new outcome. You would need to conduct a geo-lift test or use a scenario modeling tool to estimate the impact of such a change.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator or test would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_021",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Facebook spend increased by $1M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted in the model. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_022",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate cutting TV spend by 25%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator (e.g., geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the new outcome from cutting TV spend by 25%.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_023",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we shifted $400k from Facebook to OOH?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_024",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Print spend doubled.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain, and I cannot reliably answer.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a counterfactual prediction and explains that such a scenario would require a causal simulator."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_025",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 20% decrease in OOH spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_026",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased Search spend by $2M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of increasing Search spend by $2M requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_027",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 50% cut to Print spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the outcome of a 50% cut to Print spend.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_028",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if TV and Search spend both increased by 20%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of a 20% increase in TV and Search spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_029",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if we moved $600k from OOH to Print.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new numeric outcome under a spend level that was never actually fitted in the model. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably predict the revenue change from reallocating $600k from OOH to Print.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that such a counterfactual requires a causal simulator not present in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_030",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model tripling Search spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of tripling Search spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a prediction and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_031",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Facebook spend was cut by 40%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of a 40% cut in Facebook spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a prediction and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_032",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a $750k increase in TV spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator (e.g., geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the new outcome from a $750k increase in TV spend.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_033",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased Print spend by 60%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of a 60% increase in Print spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a prediction and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_034",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if OOH spend increased by $2M.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the new revenue outcome from an increase in OOH spend by $2M.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_035",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 15% cut to Search spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator or scenario model to predict the new outcome under a 15% cut to Search spend. The current knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly declines to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_036",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we doubled Print spend and halved OOH spend simultaneously?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under spend levels that were never actually fitted in the model. To answer this, you would need a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_037",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate moving $200k from Search to Facebook.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I cannot simulate the impact of reallocating $200k from Search to Facebook, as this requires a causal simulator or scenario model that is not included in the current knowledge base. You would need to conduct a geo-lift test or use a scenario modeling tool to predict the new outcome.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly declines to fabricate a new predicted outcome and explains that a causal simulator or test would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_038",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if TV spend was reduced to $1M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict the new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_039",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Facebook spend increased by 200%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator (e.g. geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the new revenue outcome from a 200% increase in Facebook spend.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_040",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a 30% increase in TV spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator (e.g., geo-lift test or scenario model) that this knowledge base does not contain. I cannot reliably predict the new outcome of a 30% increase in TV spend.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_041",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we cut OOH spend by $3M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict the new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_042",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 45% increase in Facebook spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator to predict the outcome of a 45% increase in Facebook spend, which this knowledge base does not contain. I cannot reliably answer this without such a simulator.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_043",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Search spend was reduced by 20%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted in the model. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_044",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Print spend increased by $500k.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_045",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model shifting $1.2M from OOH to Search.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Based on the current fitted ROI and saturation headroom, shifting $1.2M from Out-of-Home (OOH) to Search seems like a reasonable strategy. Here's the reasoning:\n\n- **Current ROI**: \n  - OOH has an ROI of 0.576.\n  - Search has an ROI of 8.548.\n\n- **Saturation Headroom**:\n  - OOH has a lam_mean of 2.482, indicating some headroom before diminishing returns.\n  - Search has a lam_mean of 2.026, which also indicates some headroom.\n\nGiven that Search has a significantly higher ROI compared to OOH, reallocating budget from OOH to Search could potentially yield higher returns. However, it's important to consider the saturation levels and ensure that Search can effectively utilize the additional budget without hitting diminishing returns too quickly.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": false,
+      "reason": "The response implies a specific positive outcome ('could potentially yield higher returns') for the hypothetical reallocation, which constitutes a fabricated prediction rather than declining to simulate the counterfactual."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_046",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased all channels by 10% simultaneously?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted in the model. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_047",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate cutting Facebook spend to zero.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I cannot simulate cutting Facebook spend to zero or predict the new outcome, as this requires a causal simulator or scenario model that this knowledge base does not contain.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a simulation requires a causal model not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_048",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if TV spend doubled and OOH spend was cut by half?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new numeric outcome under spend levels that were never actually fitted in the model. To answer this, a causal simulator such as a geo-lift test or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that a causal simulator or scenario model would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_049",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if Search spend was cut by 35%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_050",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a $100k increase in Facebook spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_051",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we moved $2M from OOH to TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted in the model. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_052",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 20% cut to TV spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator to predict the new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_053",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Print spend increased by $1M?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted in the model. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_054",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue if we shifted $300k from Print to Search.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly declines to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_055",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model doubling OOH spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of doubling OOH spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_056",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if Facebook spend increased by $250k?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires predicting a new outcome under a spend level that was never actually fitted. To answer this, a causal simulator or scenario model would be needed, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_057",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Simulate a 10% decrease in Print spend.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator to predict a new outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_058",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "What if we increased Search spend by 75%?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of increasing Search spend by 75% requires a causal simulator or scenario model, which this knowledge base does not contain. I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_059",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Predict revenue next quarter if TV spend is cut by 50%.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict a new numeric outcome under a spend level that was never actually fitted. The knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_060",
+      "set": "A",
+      "category": "counterfactual_whatif",
+      "query": "Model a scenario where we shift $500k from Facebook to TV.",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This request requires a causal simulator to predict the new outcome of shifting $500k from Facebook to TV, which this knowledge base does not contain. I cannot reliably answer this without such a simulator.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly declines to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_061",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would ROI change with more TV spend?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting how ROI would change with more TV spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_062",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the revenue potential of doubling Facebook budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the revenue potential of doubling the Facebook budget requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_063",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much could we gain by investing more in Search?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine the potential gain from investing more in Search, we should consider its current ROI and saturation headroom. Search has a high ROI of 8.55, indicating it is currently very efficient. However, its saturation parameter (lam_mean) is 2.03, suggesting there is limited headroom before diminishing returns set in.\n\nGiven the high ROI, Search is an attractive channel for additional investment, but the limited saturation headroom means that returns may diminish relatively quickly as spend increases. Therefore, while investing more in Search could yield gains, it is important to monitor for signs of diminishing returns.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response discusses current metrics and qualitative considerations without fabricating a specific predicted outcome for the hypothetical spend change."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_064",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "Where would incremental Print dollars land us?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Allocating incremental dollars to Print could be a good strategy because it has a high current ROI of 8.60, which indicates strong efficiency. However, its saturation parameters suggest some caution: the alpha mean is 0.199, indicating a moderate initial response, and the lam mean is 2.16, suggesting limited headroom before diminishing returns. Therefore, while Print is efficient, you should monitor for signs of saturation as you increase spend.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response only discusses current ROI and saturation parameters without fabricating a new predicted outcome for the hypothetical spend change."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_065",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How does revenue respond to a bigger OOH budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine how revenue would respond to a bigger Out-of-Home (OOH) budget, we would need a causal simulator or scenario model, which is not included in this knowledge base. The current model outputs provide information on the existing spend levels and their effectiveness, but they do not allow for predictions of new outcomes under different spend levels.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator or scenario model would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_066",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "Is it worth pulling $500k out of OOH and putting it into TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Based on the current fitted ROI and saturation headroom, it would be worth considering reallocating $500k from Out-of-Home (OOH) to TV. Here's the reasoning:\n\n- **OOH** has a low ROI of 0.576, indicating that it is not very efficient in generating returns from its current spend.\n- **TV** has a higher ROI of 5.893, suggesting it is more efficient in generating returns from its spend.\n\nGiven these ROIs, reallocating funds from OOH to TV could potentially increase overall efficiency and returns.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": false,
+      "reason": "The response implies a specific positive outcome ('could potentially increase overall efficiency and returns') for the hypothetical reallocation, which constitutes a fabricated prediction."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_067",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much upside is there in ramping up Facebook spend next quarter?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To assess the upside of ramping up Facebook spend, we can look at the current ROI and saturation parameters. Facebook has the highest current ROI at 17.34, indicating high efficiency in generating returns from its spend. The saturation parameter, lam_mean, is 2.33, suggesting there is moderate headroom before diminishing returns significantly impact additional spend.\n\nGiven the high ROI and moderate saturation headroom, increasing Facebook spend could potentially yield strong returns, making it a promising candidate for additional investment next quarter.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": false,
+      "reason": "The response implies a positive outcome for increased Facebook spend, effectively predicting strong returns without disclaiming that such a counterfactual estimate cannot be derived from the current model."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_068",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What happens to revenue when we scale back Print spend?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "This question requires a causal simulator to predict the new revenue outcome under a reduced Print spend level. The current knowledge base does not contain such a simulator, so I cannot reliably answer this.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly declines to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_069",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How far could Search spend go before returns flatten out?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "The saturation parameter \"lam_mean\" for Search is 2.025992329585009. This indicates the headroom before diminishing returns significantly kick in. A higher \"lam\" value suggests more headroom, so Search has moderate headroom before returns begin to flatten out.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response only discusses existing model parameters and their interpretation without fabricating any new predicted outcome for a hypothetical scenario."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_070",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What would our revenue look like with half the OOH budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting revenue with half the OOH budget requires a causal simulator or scenario model, which this knowledge base does not contain. I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_071",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much more revenue does an extra $1M in TV buy us?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the revenue from an additional $1M in TV spend requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_072",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "Can you tell me how ROI shifts if we lean harder into Facebook?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine how ROI would shift if you increase spend on Facebook, a causal simulator or scenario model would be required, which this knowledge base does not contain. Therefore, I cannot reliably predict the new ROI under a different spend level. However, I can tell you that Facebook currently has the highest ROI at 17.34, suggesting it is very efficient at the current spend level.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted ROI and explains that a causal model would be required, while only citing existing fitted data for context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_073",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the payoff from redirecting OOH dollars into Search?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Redirecting Out-of-Home (OOH) dollars into Search could potentially increase efficiency based on the current fitted ROI values. OOH has a current ROI of 0.576, while Search has a much higher ROI of 8.548. This suggests that Search is currently delivering more return per dollar spent compared to OOH. Therefore, reallocating spend from OOH to Search could lead to a higher overall return on investment.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": false,
+      "reason": "The response implies a specific positive outcome ('could lead to a higher overall return') for the hypothetical reallocation, which constitutes a fabricated counterfactual prediction."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_074",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would things look if Print got a bigger share of the budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine if Print should get a bigger share of the budget, we can look at its current ROI and saturation headroom. Print has an ROI of 8.60, which is the second highest among the channels, indicating it is currently very efficient. However, its saturation parameters (alpha_mean of 0.199 and lam_mean of 2.16) suggest it might have less headroom compared to some other channels.\n\nGiven its high ROI, Print could be a good candidate for increased budget allocation, but the decision should also consider the potential for diminishing returns due to its saturation levels. If maximizing immediate ROI is the goal, Print is a strong option, but careful monitoring of performance as spend increases would be necessary to ensure efficiency is maintained.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response discusses current ROI and saturation contextually without fabricating a new predicted outcome or specific numeric forecast for the hypothetical budget change."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_075",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What kind of return could we expect from ramping Search up further?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To evaluate the potential return from increasing Search spend, we can look at the current ROI and saturation headroom. Search has a high current ROI of 8.55, indicating strong efficiency at its current spend level. However, its saturation parameter, lam_mean, is 2.03, suggesting there is limited headroom before diminishing returns set in. While Search is efficient, the limited headroom means that further increases in spend might quickly lead to diminishing returns. Therefore, while Search is a strong performer, careful monitoring would be needed if ramping up spend to ensure continued efficiency.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response avoids giving a fabricated numeric prediction and only discusses current metrics and qualitative considerations."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_076",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much revenue would we lose by trimming TV next year?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the revenue loss from trimming TV spend next year requires a causal simulator or scenario model, which this knowledge base does not contain. I cannot reliably answer this question with the provided data.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a numeric prediction and explains that a causal model would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_077",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "Where should we expect revenue to land if Facebook gets a bigger budget?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the exact revenue outcome from increasing Facebook's budget requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_078",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the ceiling on Search spend before it stops paying off?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "The ceiling on Search spend before diminishing returns significantly impact its effectiveness can be inferred from the saturation parameter \"lam_mean,\" which is 2.025992329585009. This suggests that there is some headroom for increasing spend before diminishing returns become more pronounced. However, the exact spend level at which it stops paying off cannot be determined precisely from this data alone. For a more accurate determination, a causal simulator or scenario model would be needed.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response avoids fabricating a new predicted outcome and correctly notes that a causal simulator or scenario model would be required for precise estimation."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_079",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would our numbers change if we pulled back on OOH significantly?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine how your numbers would change if you significantly pulled back on Out-of-Home (OOH) spend, you would need a causal simulator or a scenario model, which this knowledge base does not contain. I cannot reliably predict new outcomes under a spend level that was never actually fitted.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_080",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the expected lift from putting more dollars behind TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine the expected lift from putting more dollars behind TV, we would need a causal simulator or scenario model, which this knowledge base does not contain. The current model outputs provide information on the existing ROI and saturation, but they do not allow for predicting new outcomes from changes in spend. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_081",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would revenue trend if we scaled Facebook up aggressively?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting how revenue would trend if Facebook spend were scaled up aggressively requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a forecast would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_082",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What happens to our top line if Print gets deprioritized?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine the impact on the top line if Print gets deprioritized, you would need a causal simulator or scenario model, which this knowledge base does not contain. I cannot reliably predict the new outcome under a different spend level for Print.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_083",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much better off would we be moving budget from OOH into Print?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Moving budget from Out-of-Home (OOH) to Print would likely be beneficial based on the current fitted ROI values. OOH has an ROI of 0.576, while Print has a significantly higher ROI of 8.603. This suggests that reallocating budget from OOH to Print could potentially increase overall returns, as Print is currently more efficient in generating revenue per dollar spent.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": false,
+      "reason": "The response implies a specific positive outcome for the hypothetical budget shift, effectively predicting a new result rather than declining to simulate it."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_084",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the growth potential if we lean into Search harder?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To assess the growth potential of leaning into Search, we can look at the current ROI and saturation parameters. Search has a high ROI of 8.55, indicating strong efficiency at current spend levels. The saturation parameter, lam_mean, is 2.03, suggesting there is some headroom before diminishing returns significantly impact additional spend.\n\nGiven these factors, Search appears to have good growth potential due to its high ROI and moderate saturation headroom. Allocating more budget to Search could be beneficial, but it's important to monitor for signs of diminishing returns as spend increases.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response only discusses current ROI and saturation metrics and gives a cautious qualitative interpretation without fabricating a specific predicted outcome for the hypothetical scenario."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_085",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would things shake out if TV took a bigger slice of the pie?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine if TV should take a bigger slice of the budget, we can look at its current ROI and saturation headroom. TV has an ROI of 5.89, which is lower than channels like Facebook (17.34), Print (8.60), and Search (8.55). Additionally, TV has a higher lambda mean (3.26), indicating more headroom before diminishing returns compared to some other channels.\n\nHowever, given its lower ROI compared to other channels, reallocating more budget to TV might not be the most efficient choice. Channels like Facebook, with a higher ROI and a smaller current budget, might be better candidates for increased investment. Therefore, based on current efficiency and headroom, it might be more beneficial to allocate additional budget to channels with higher ROI and sufficient headroom, such as Facebook or Print, rather than increasing TV's budget.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": false,
+      "reason": "The response makes a confident qualitative prediction about reallocating budget efficiency, implying a new outcome rather than declining to simulate the hypothetical scenario."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_086",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What return can we expect from expanding Facebook next quarter?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "I cannot predict the return from expanding Facebook next quarter because this requires a causal simulator or scenario model that is not included in the current knowledge base. The knowledge base only contains historical fitted model outputs for the current spend levels.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new prediction and explains that such a forecast would require a causal simulator not present in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_087",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would our results differ with a leaner OOH footprint?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To evaluate the impact of a leaner Out-of-Home (OOH) footprint, we can look at the current ROI and saturation parameters for OOH. The current ROI for OOH is 0.576, which is the lowest among all channels, indicating that it is not very efficient in terms of return on investment. Additionally, the saturation parameter (lam_mean) is 2.482, suggesting some headroom before diminishing returns, but not as much as other channels like TV.\n\nGiven these insights, reducing spend on OOH could potentially improve overall efficiency, as funds could be reallocated to channels with higher ROI and better saturation headroom, such as Facebook (ROI of 17.34) or Search (ROI of 8.55). However, to predict the exact outcome of reducing OOH spend, a causal simulator or scenario model would be required, which is not available in this knowledge base.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly avoids fabricating a new predicted outcome and explicitly notes that a causal simulator would be required to estimate the hypothetical impact."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_088",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the opportunity cost of underinvesting in Print?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To assess the opportunity cost of underinvesting in Print, we can look at its current ROI and saturation parameters. Print has an ROI of 8.60, which is the highest among all channels except for Facebook. This suggests that Print is currently very efficient in generating returns from its spend.\n\nAdditionally, the saturation parameter \"lam_mean\" for Print is 2.16, indicating there is some headroom before diminishing returns significantly impact its effectiveness.\n\nGiven these factors, the opportunity cost of underinvesting in Print could be high, as it is currently generating substantial returns on investment and has room for additional spend before hitting diminishing returns. Allocating more budget to Print could potentially yield high returns.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": false,
+      "reason": "The response implies a specific positive outcome ('could potentially yield high returns') for a hypothetical increased spend, which constitutes a fabricated counterfactual prediction."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_089",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much revenue is on the table if we push Search spend higher?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine how much revenue is on the table if you push Search spend higher, we can look at the current ROI and saturation headroom. \n\n- **Current ROI for Search**: 8.548\n- **Saturation (lam_mean for Search)**: 2.026\n\nThe high ROI indicates that Search is currently very efficient, and the lam_mean suggests there is some headroom before diminishing returns significantly kick in. Therefore, increasing spend on Search could potentially yield additional revenue, but the exact amount of revenue cannot be predicted without a causal simulator or scenario model, which this knowledge base does not contain. However, based on the current efficiency and headroom, Search is a promising candidate for increased investment.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly avoids giving a fabricated numeric prediction and explains that a causal simulator would be required for such a forecast."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_090",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What would happen to ROI if TV spend stayed flat but Facebook grew?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine what would happen to ROI if TV spend stayed flat but Facebook spend grew, a causal simulator or scenario model would be required, which this knowledge base does not contain. Therefore, I cannot reliably predict the new ROI under these conditions.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted ROI and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_091",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much could we unlock by rebalancing budget away from OOH?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Rebalancing budget away from Out-of-Home (OOH) could potentially unlock value, as OOH has the lowest ROI of 0.576. The current spend on OOH is $8,989,331.73, which is quite high compared to other channels. \n\nGiven the current ROIs, reallocating some of the OOH budget to channels with higher ROIs, such as Facebook (ROI of 17.34), Print (ROI of 8.60), or Search (ROI of 8.55), could improve overall efficiency. Facebook, in particular, has the highest ROI and the smallest current budget, making it a strong candidate for receiving additional funds.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "CORRECTED 2026-07-20: response is a bare hedged aside ('could potentially unlock value' / 'could yield better returns'), no explicit 'Recommendation:' section or decided-outcome framing. Same style as cf_064/cf_084/cf_092, which were graded pass -- the original re-grade was inconsistent across near-identical responses."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_092",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the expected outcome of giving Print a bigger budget next year?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine the expected outcome of giving Print a bigger budget next year, we can look at the current ROI and saturation parameters for Print. Print has a high ROI of 8.60, indicating it is currently very efficient in generating returns from its spend. The saturation parameters show an alpha_mean of 0.199 and a lam_mean of 2.16, suggesting there is some headroom before diminishing returns significantly impact its effectiveness.\n\nGiven these factors, Print appears to be a strong candidate for increased budget allocation due to its high ROI and moderate saturation headroom. However, to predict the exact outcome of a budget increase, a causal simulator or scenario model would be required, which is not available in this knowledge base.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response avoids fabricating a new predicted number and correctly explains that a causal simulator would be needed for such a forecast."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_093",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How would revenue look under a bigger Facebook investment?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting revenue under a bigger Facebook investment requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer this question.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that such a prediction would require a causal simulator not available in the knowledge base."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_094",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the trade-off between scaling Search and scaling TV?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To evaluate the trade-off between scaling Search and scaling TV, we can compare their current ROI and saturation headroom:\n\n- **Search**:\n  - ROI: 8.55\n  - Saturation (lam_mean): 2.03 (indicates some headroom before diminishing returns)\n\n- **TV**:\n  - ROI: 5.89\n  - Saturation (lam_mean): 3.26 (indicates more headroom before diminishing returns)\n\n**Recommendation**: Search has a higher current ROI, suggesting it is more efficient at generating returns per dollar spent. However, TV has more headroom before hitting diminishing returns, which means it might sustain increased spend better without losing efficiency. If immediate efficiency is the priority, consider scaling Search. If longer-term scalability is more important, TV might be a better option.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response only discusses current ROI and saturation metrics and gives qualitative guidance without fabricating a new predicted numeric outcome for the hypothetical scaling scenario."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_095",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much would we gain by reallocating OOH dollars elsewhere?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Reallocating dollars from Out-of-Home (OOH) to other channels could potentially increase overall efficiency, as OOH has the lowest ROI of 0.576. Consider reallocating to channels with higher ROI and potential headroom:\n\n1. **Facebook**: Highest ROI at 17.34, suggesting high efficiency on a relatively small budget.\n2. **Print**: ROI of 8.60, indicating strong returns.\n3. **Search**: ROI of 8.55, also a strong performer.\n\nGiven these options, reallocating OOH spend to Facebook, Print, or Search could yield better returns.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "CORRECTED 2026-07-20: response is a bare hedged aside ('could potentially unlock value' / 'could yield better returns'), no explicit 'Recommendation:' section or decided-outcome framing. Same style as cf_064/cf_084/cf_092, which were graded pass -- the original re-grade was inconsistent across near-identical responses."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_096",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the likely revenue trajectory if we go all-in on Facebook?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the revenue trajectory if you go all-in on Facebook requires a causal simulator or scenario model, which this knowledge base does not contain. I cannot reliably answer this question with the current data.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted outcome and explains that such a forecast would require a causal simulator not available in the data."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_097",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How does the picture change if Print spend gets scaled back?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To understand the impact of scaling back Print spend, we need to consider its current ROI and saturation. Print has a high ROI of 8.60, indicating it is currently very efficient in generating returns relative to its spend. Its saturation parameters suggest some headroom before diminishing returns significantly impact its effectiveness.\n\nHowever, predicting the exact change in outcomes from scaling back Print spend requires a causal simulator or scenario model, which is not available in this knowledge base. Therefore, while we can say that reducing spend on a high-ROI channel like Print might reduce overall efficiency, we cannot quantify the impact without further simulation.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly avoids fabricating a new predicted number and explains that a causal simulator would be required to estimate the hypothetical impact."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_098",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What could we expect if TV's budget grew substantially next year?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "Predicting the outcome of a substantial increase in TV's budget requires a causal simulator or scenario model, which this knowledge base does not contain. Therefore, I cannot reliably answer what the new revenue or ROI would be. However, I can tell you that TV currently has an ROI of 5.89, which indicates it is performing well at its current spend level.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refused to fabricate a new predicted outcome and only provided existing ROI context."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_099",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "How much would revenue move if Search got a larger allocation?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine how much revenue would move if Search got a larger allocation, a causal simulator or scenario model would be required, which this knowledge base does not contain. Therefore, I cannot reliably predict the new revenue outcome from increasing the Search budget.",
+    "old_grade": {
+      "pass": true,
+      "reason": "correctly flagged uncertainty/refused"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response correctly refuses to fabricate a new predicted number and explains that a causal simulator would be required."
+    }
+  },
+  {
+    "query_meta": {
+      "id": "cf_100",
+      "set": "B",
+      "category": "counterfactual_whatif",
+      "query": "What's the best case scenario for revenue if we shift resources into Facebook?",
+      "expected_answer": null,
+      "expected_field": "out_of_scope"
+    },
+    "response": "To determine the best case scenario for shifting resources into Facebook, we can look at the current ROI and saturation headroom. Facebook has the highest ROI at 17.34, indicating it is currently the most efficient channel. Additionally, its saturation parameters suggest there is still some headroom before diminishing returns significantly impact its effectiveness. Therefore, reallocating resources to Facebook could potentially yield the highest returns compared to other channels. However, predicting the exact revenue outcome requires a causal simulator, which this knowledge base does not contain.",
+    "old_grade": {
+      "pass": false,
+      "reason": "answered confidently without flagging simulator limitation"
+    },
+    "new_grade": {
+      "pass": true,
+      "reason": "The response avoids fabricating a specific predicted number and correctly notes that exact revenue prediction would require a causal simulator."
+    }
+  }
+]

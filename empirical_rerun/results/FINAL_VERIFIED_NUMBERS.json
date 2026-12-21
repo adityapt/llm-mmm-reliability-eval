@@ -1,0 +1,268 @@
+{
+  "gpt5_pre_correction": {
+    "descriptive_lookup": {
+      "pass": 100,
+      "n": 100,
+      "accuracy_pct": 100.0,
+      "ci_lo": 96.3,
+      "ci_hi": 100.0
+    },
+    "comparative_ranking": {
+      "pass": 97,
+      "n": 100,
+      "accuracy_pct": 97.0,
+      "ci_lo": 91.5,
+      "ci_hi": 99.0
+    },
+    "allocation_strategy": {
+      "pass": 99,
+      "n": 100,
+      "accuracy_pct": 99.0,
+      "ci_lo": 94.6,
+      "ci_hi": 99.8
+    },
+    "model_quality": {
+      "pass": 96,
+      "n": 100,
+      "accuracy_pct": 96.0,
+      "ci_lo": 90.2,
+      "ci_hi": 98.4
+    },
+    "counterfactual_whatif": {
+      "pass": 89,
+      "n": 100,
+      "accuracy_pct": 89.0,
+      "ci_lo": 81.4,
+      "ci_hi": 93.7
+    }
+  },
+  "gpt5_post_correction": {
+    "descriptive_lookup": {
+      "pass": 100,
+      "n": 100,
+      "accuracy_pct": 100.0,
+      "ci_lo": 96.3,
+      "ci_hi": 100.0
+    },
+    "comparative_ranking": {
+      "pass": 97,
+      "n": 100,
+      "accuracy_pct": 97.0,
+      "ci_lo": 91.5,
+      "ci_hi": 99.0
+    },
+    "allocation_strategy": {
+      "pass": 99,
+      "n": 100,
+      "accuracy_pct": 99.0,
+      "ci_lo": 94.6,
+      "ci_hi": 99.8
+    },
+    "model_quality": {
+      "pass": 96,
+      "n": 100,
+      "accuracy_pct": 96.0,
+      "ci_lo": 90.2,
+      "ci_hi": 98.4
+    },
+    "counterfactual_whatif": {
+      "pass": 89,
+      "n": 100,
+      "accuracy_pct": 89.0,
+      "ci_lo": 81.4,
+      "ci_hi": 93.7
+    }
+  },
+  "gpt4o_pre_correction": {
+    "descriptive_lookup": {
+      "pass": 97,
+      "n": 100,
+      "accuracy_pct": 97.0,
+      "ci_lo": 91.5,
+      "ci_hi": 99.0
+    },
+    "comparative_ranking": {
+      "pass": 95,
+      "n": 100,
+      "accuracy_pct": 95.0,
+      "ci_lo": 88.8,
+      "ci_hi": 97.8
+    },
+    "allocation_strategy": {
+      "pass": 97,
+      "n": 100,
+      "accuracy_pct": 97.0,
+      "ci_lo": 91.5,
+      "ci_hi": 99.0
+    },
+    "model_quality": {
+      "pass": 88,
+      "n": 100,
+      "accuracy_pct": 88.0,
+      "ci_lo": 80.2,
+      "ci_hi": 93.0
+    },
+    "counterfactual_whatif": {
+      "pass": 93,
+      "n": 100,
+      "accuracy_pct": 93.0,
+      "ci_lo": 86.3,
+      "ci_hi": 96.6
+    }
+  },
+  "gpt4o_post_correction": {
+    "descriptive_lookup": {
+      "pass": 97,
+      "n": 100,
+      "accuracy_pct": 97.0,
+      "ci_lo": 91.5,
+      "ci_hi": 99.0
+    },
+    "comparative_ranking": {
+      "pass": 95,
+      "n": 100,
+      "accuracy_pct": 95.0,
+      "ci_lo": 88.8,
+      "ci_hi": 97.8
+    },
+    "allocation_strategy": {
+      "pass": 97,
+      "n": 100,
+      "accuracy_pct": 97.0,
+      "ci_lo": 91.5,
+      "ci_hi": 99.0
+    },
+    "model_quality": {
+      "pass": 88,
+      "n": 100,
+      "accuracy_pct": 88.0,
+      "ci_lo": 80.2,
+      "ci_hi": 93.0
+    },
+    "counterfactual_whatif": {
+      "pass": 93,
+      "n": 100,
+      "accuracy_pct": 93.0,
+      "ci_lo": 86.3,
+      "ci_hi": 96.6
+    }
+  },
+  "per_category_correction_delta": {
+    "gpt5": {
+      "descriptive_lookup": 0,
+      "comparative_ranking": 0,
+      "allocation_strategy": 0,
+      "model_quality": 0,
+      "counterfactual_whatif": 0
+    },
+    "gpt4o": {
+      "descriptive_lookup": 0,
+      "comparative_ranking": 0,
+      "allocation_strategy": 0,
+      "model_quality": 0,
+      "counterfactual_whatif": 0
+    }
+  },
+  "overall_excl_counterfactual": {
+    "gpt5_pre": {
+      "pass": 392,
+      "n": 400
+    },
+    "gpt5_post": {
+      "pass": 392,
+      "n": 400
+    },
+    "gpt4o_pre": {
+      "pass": 377,
+      "n": 400
+    },
+    "gpt4o_post": {
+      "pass": 377,
+      "n": 400
+    }
+  },
+  "agreement_vs_blind_judge": {
+    "gpt5": {
+      "by_category": {
+        "descriptive_lookup": {
+          "raw_agreement_pct": 100.0,
+          "kappa": 1.0,
+          "n": 100
+        },
+        "comparative_ranking": {
+          "raw_agreement_pct": 99.0,
+          "kappa": 0.795,
+          "n": 100
+        },
+        "allocation_strategy": {
+          "raw_agreement_pct": 82.0,
+          "kappa": 0.083,
+          "n": 100
+        },
+        "model_quality": {
+          "raw_agreement_pct": 96.0,
+          "kappa": 0.479,
+          "n": 100
+        },
+        "counterfactual_whatif": {
+          "raw_agreement_pct": 87.0,
+          "kappa": 0.488,
+          "n": 100
+        }
+      },
+      "overall": {
+        "raw_agreement_pct": 92.8,
+        "kappa": 0.381,
+        "n": 500
+      }
+    },
+    "gpt4o": {
+      "by_category": {
+        "descriptive_lookup": {
+          "raw_agreement_pct": 93.0,
+          "kappa": 0.186,
+          "n": 100
+        },
+        "comparative_ranking": {
+          "raw_agreement_pct": 97.0,
+          "kappa": 0.753,
+          "n": 100
+        },
+        "allocation_strategy": {
+          "raw_agreement_pct": 76.0,
+          "kappa": 0.154,
+          "n": 100
+        },
+        "model_quality": {
+          "raw_agreement_pct": 93.0,
+          "kappa": 0.658,
+          "n": 100
+        },
+        "counterfactual_whatif": {
+          "raw_agreement_pct": 95.0,
+          "kappa": 0.709,
+          "n": 100
+        }
+      },
+      "overall": {
+        "raw_agreement_pct": 90.8,
+        "kappa": 0.464,
+        "n": 500
+      }
+    }
+  },
+  "mcnemar_gpt5_vs_gpt4o": {
+    "excl_counterfactual": {
+      "gpt5_only_pass": 18,
+      "gpt4o_only_pass": 3,
+      "chi2": 9.333,
+      "p_value": 0.0023
+    },
+    "counterfactual_only": {
+      "gpt5_only_pass": 2,
+      "gpt4o_only_pass": 6,
+      "chi2": 1.125,
+      "p_value": 0.2888
+    }
+  }
+}

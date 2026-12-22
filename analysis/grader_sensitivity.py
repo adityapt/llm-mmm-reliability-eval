@@ -10,6 +10,8 @@ and enter the 400-query totals with their numeric-matcher result in every column
 import json, collections, math
 R = "empirical_rerun/results/"; OUT = "analysis/outputs/"
 CATS = ["comparative_ranking", "allocation_strategy", "model_quality", "counterfactual_whatif"]
+# GPT-4o what-if: the reported grade is the LLM re-grade, not the old keyword verdict stored in the main results file
+REGRADE_4O = {x["query_meta"]["id"]: x["new_grade"]["pass"] for x in json.load(open("empirical_rerun/results/gpt4o_counterfactual_regraded.json"))}
 MODELS = {"GPT-5": ("blind_independent_regrade_claude.json", "robyn_main_eval_results_gpt5.json"),
           "GPT-4o": ("blind_independent_regrade_claude_gpt4o.json", "robyn_main_eval_results.json")}
 
@@ -31,7 +33,7 @@ for model, (rf, of) in MODELS.items():
     tot = {"original": sum(desc), "independent": sum(desc), "final": sum(desc)}
     for cat in CATS:
         it = [x for x in reg if x["category"] == cat]
-        o = [bool(x["original_grade"]["pass"]) for x in it]; i = [bool(x["blind_verdict"]["pass"]) for x in it]; f = [bool(cur[x["id"]]) for x in it]
+        o = [bool(x["original_grade"]["pass"]) for x in it]; i = [bool(x["blind_verdict"]["pass"]) for x in it]; f = [bool(REGRADE_4O[x["id"]] if model == "GPT-4o" and cat == "counterfactual_whatif" else cur[x["id"]]) for x in it]
         po, k, ac1 = agree(o, i); c = collections.Counter(zip(o, i))
         out[model]["categories"][cat] = {"n": len(it), "pass_original": sum(o), "pass_independent": sum(i), "pass_final": sum(f),
             "agreement_original_vs_independent_pct": round(100 * po), "kappa": None if k is None else round(k, 2), "gwet_ac1": None if ac1 is None else round(ac1, 2),

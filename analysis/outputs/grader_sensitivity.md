@@ -11,7 +11,7 @@ Verdicts on the same responses under three graders: original automated grader, b
 | GPT-4o | comparative_ranking | 100 | 94 | 93 | 95 | 97% | 0.75 | 0.97 | 1 | 2 |
 | GPT-4o | allocation_strategy | 100 | 73 | 97 | 97 | 76% | 0.15 | 0.68 | 24 | 0 |
 | GPT-4o | model_quality | 100 | 86 | 91 | 88 | 93% | 0.66 | 0.91 | 6 | 1 |
-| GPT-4o | counterfactual_whatif | 100 | 91 | 90 | 77 | 95% | 0.71 | 0.94 | 2 | 3 |
+| GPT-4o | counterfactual_whatif | 100 | 91 | 90 | 93 | 95% | 0.71 | 0.94 | 2 | 3 |
 
 400 in-scope queries (descriptive uses the numeric matcher in every column; what-if excluded):
 

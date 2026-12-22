@@ -20,6 +20,7 @@ cf = [r for r in res if r["query_meta"]["category"] == "counterfactual_whatif"]
 assert len(cf) == 100 and sum(r["grade"]["pass"] for r in cf) == 89
 files = ["empirical_rerun/results/robyn_main_eval_results_gpt5.json", "empirical_rerun/results/robyn_main_eval_results.json",
          "empirical_rerun/results/robyn_knowledge_base.json"]
+subprocess.run([sys.executable, S + "paper_statistics.py"], check=True)
 json.dump({"python": platform.python_version(), "input_sha256": {f: hashlib.sha256(open(f, "rb").read()).hexdigest() for f in files}},
           open(O / "reproduce_all_manifest.json", "w"), indent=1)
 print("ALL CHECKS PASSED: 392/400 (98.0%), 318/325 (97.8%) excluding KB-parameter queries, GPT-5 what-if 89/100, GPT-4o 377/400; grader sensitivity 375/392/392 (GPT-5 original/independent/final); effect sizes 83.3, 20.8 and 23.3 pp")

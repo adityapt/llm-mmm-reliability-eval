@@ -8,6 +8,7 @@ Data, prompts, saved model responses, grades and analysis scripts for an evaluat
 - `empirical_rerun/human_review/`: the packet given to the human reviewer and the completed review of 40 responses.
 - `empirical_rerun/scripts/`: the scripts that built the knowledge base, ran the evaluation, graded and re-graded.
 - `analysis/`: scripts that recompute headline numbers from the saved files with no API calls (`reproduce_all.py`), a sensitivity check that excludes queries depending on two knowledge-base parameter descriptions (`kb_dependency_sensitivity.py`), a grader sensitivity analysis that compares the original automated grader, the blind independent Claude re-grade and the reported grades (`grader_sensitivity.py`), and effect sizes (risk differences, odds ratios, Cohen's h) for the main contrasts (`effect_sizes.py`).
+  `paper_statistics.py` recomputes the tables, statistical tests and in-text counts from the saved files and compares each with the value printed in the paper. `make_figures.py` draws Figures 1-4 into `analysis/figures/` (needs matplotlib and Pillow).
 
 ## Reproduce the numbers without API calls
 Run from the repository root (needs Python 3 and the standard library only):
@@ -15,6 +16,12 @@ Run from the repository root (needs Python 3 and the standard library only):
     python3 analysis/reproduce_all.py
 
 It recomputes the sensitivity analysis and asserts GPT-5 392/400 in-scope queries, 318/325 excluding parameter-dependent queries, GPT-4o 377/400, and GPT-5 89/100 on the what-if queries, plus the grader sensitivity totals (GPT-5 375, 392 and 392 of 400 under the original grader, the independent re-grade and the reported grades). It also writes `analysis/outputs/reproduce_all_manifest.json` with SHA-256 hashes of the input files.
+
+To redraw the figures (run after the command above):
+
+    python3 analysis/make_figures.py
+
+The MCMC diagnostics quoted in the paper (divergences, R-hat, tree depth) come from the posterior draws file, which is not included.
 
 ## Re-running the model calls
 The scripts read their API keys from environment variables (names are at the top of each script: for example `OPENAI_BASE_URL`, `OPENAI_API_KEY_MAIN_GPT5`, `OPENAI_API_KEY_JUDGE_GPT5`, `ANTHROPIC_API_KEY`) and load an optional `empirical_rerun/.env` file, which is not included. Scripts are run from the repository root.
